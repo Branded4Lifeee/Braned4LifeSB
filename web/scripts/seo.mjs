@@ -22,9 +22,10 @@ const places = {};
 let made = 0;
 for (const a of json('art.json')) {
   const n = String(a.n).padStart(3, '0');
-  // The large pictures come from a download that may fail; a chapter without one keeps the site's own card.
-  const from = join(data, 'art/hero', `${n}.webp`);
-  if (!existsSync(from)) continue;
+  // The full pictures come from a download that may fail, and only some are in
+  // the app itself; a chapter without either keeps the site's own card.
+  const from = [join(data, 'pictures/art', `${a.n}.webp`), join(data, 'pictures/art', `${n}.webp`), join(data, 'art/hero', `${n}.webp`)].find(existsSync);
+  if (!from) continue;
   const to = join(data, 'art/og', `${n}.jpg`);
   if (!existsSync(to)) {
     await sharp(from)
