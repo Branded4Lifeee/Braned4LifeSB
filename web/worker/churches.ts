@@ -20,7 +20,7 @@ import { isAdmin, type AccessEnv } from './siege/access';
 
 export interface ChurchesEnv extends AccessEnv { DB?: D1Database; ASSETS: { fetch(r: Request): Promise<Response> } }
 const TILE = /^-?\d{1,2}_-?\d{1,3}$/;
-const ID = /^[nwr]\d{1,15}$/;
+const ID = /^[nwra]\d{1,15}$/;
 interface Off { id: string; tile: string; name: string; lat: number; lon: number; at: number }
 
 const plain = (s: string) => s.toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g, '');

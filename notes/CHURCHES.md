@@ -17,6 +17,9 @@ The phone asks for squares of one degree (`GET /way/churches/39_-105`, worker/ch
 - Kind of church: the map's own word, else read from the name (`KINDS` in tool/build_churches.py). The town is the address's own, else the nearest one on the map. Nobody checked any of it.
 - Left out by the owner (2027-01-01, "Remove both as i dont view those on christian"): Latter-day Saints and Jehovah's Witnesses, known by denomination, name, operator or website (`OUT_*` in tool/build_churches.py).
 
+## Adding one by hand
+A church the public map does not have goes into tool/churches/added.txt as a line in the files' own form, with the next number after `a`, and the same line into its tile in web/public/churches. Take the details from the church's own site.
+
 ## Building it again (a few times a year)
 Needs Rust, Python with shapely, and about 100 GB of download, 15 to 20 minutes; nothing big is kept.
 1. Put the date of the newest planet file (bucket osm-pds on Amazon S3) and its size at the top of tool/churches/src/main.rs, then `cargo build --release`.

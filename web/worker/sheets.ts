@@ -169,7 +169,7 @@ function told(raw: unknown, kind: Kind): Data {
   }
   // A group meets where its leader says, and only to those the leader says it to.
   if (kind.secret && out.what !== 'church') for (const f of ['place', 'osm', 'proof', 'site', 'denom']) delete out[f];
-  if (out.osm && !/^[nwr]\d{1,15}$/.test(String(out.osm))) delete out.osm;
+  if (out.osm && !/^[nwra]\d{1,15}$/.test(String(out.osm))) delete out.osm;
   if (out.site && !/^https?:\/\/[^\s"'<>]+$/.test(String(out.site))) delete out.site;
   return out;
 }

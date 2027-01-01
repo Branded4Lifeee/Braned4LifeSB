@@ -240,7 +240,7 @@
           <div class="top"><span class="name">${esc(w.title)}</span><span class="badge">${a.what === 'church' ? 'church' : 'group'}</span></div>
           <p class="words">${esc(a.words || '')}</p>
           <div class="quiet">${esc([a.area, a.when, a.place].filter(Boolean).join(' · '))}</div>
-          ${a.what === 'church' ? `<div class="quiet">${a.osm ? 'Says “this is my church” about one from the public map. ' : ''}How to check it: ${esc(a.proof || 'not said')}</div>${a.site ? `<div class="quiet">Website: ${esc(a.site)}</div>` : ''}${a.osm ? `<a href="https://www.openstreetmap.org/${{ n: 'node', w: 'way', r: 'relation' }[a.osm[0]]}/${esc(a.osm.slice(1))}" target="_blank" rel="noopener">See it on the public map</a>` : ''}` : `<div class="quiet">Where they meet (only for people they say yes to): ${esc(a.meet || 'not said')}</div>`}
+          ${a.what === 'church' ? `<div class="quiet">${a.osm ? 'Says “this is my church” about one from the public map. ' : ''}How to check it: ${esc(a.proof || 'not said')}</div>${a.site ? `<div class="quiet">Website: ${esc(a.site)}</div>` : ''}${a.osm && a.osm[0] !== 'a' ? `<a href="https://www.openstreetmap.org/${{ n: 'node', w: 'way', r: 'relation' }[a.osm[0]]}/${esc(a.osm.slice(1))}" target="_blank" rel="noopener">See it on the public map</a>` : ''}` : `<div class="quiet">Where they meet (only for people they say yes to): ${esc(a.meet || 'not said')}</div>`}
           <div class="row"><button>Put it on the map</button><button>No</button></div>
           <p class="error" hidden></p>`;
         const [yes, no] = li.querySelectorAll('.row button');
@@ -265,7 +265,7 @@
         const li = document.createElement('li');
         li.innerHTML = `
           <div class="top"><span class="name">${esc(o.name)}</span><span class="badge">${o.tile ? 'by an admin' : 'by the church'}</span></div>
-          <a href="https://www.openstreetmap.org/${{ n: 'node', w: 'way', r: 'relation' }[o.id[0]]}/${esc(o.id.slice(1))}" target="_blank" rel="noopener">See it on the public map</a>
+          ${o.id[0] === 'a' ? '' : `<a href="https://www.openstreetmap.org/${{ n: 'node', w: 'way', r: 'relation' }[o.id[0]]}/${esc(o.id.slice(1))}" target="_blank" rel="noopener">See it on the public map</a>`}
           <div class="row"><button>Put it back</button></div>
           <p class="error" hidden></p>`;
         act(li, li.querySelector('.row button'), () => send(o.id));

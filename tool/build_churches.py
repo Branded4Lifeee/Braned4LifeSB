@@ -160,6 +160,10 @@ def main(scan, atlas):
         tiles[tile].append('|'.join(row).rstrip('|'))
         count['kept'] += 1; count[f'kind {row[4]}'] += 1
         for f, n in ((5, 'street'), (6, 'town'), (9, 'phone'), (10, 'site'), (11, 'times'), (12, 'wheelchair'), (13, 'language')): count[f'has {n}'] += bool(row[f])
+    # Churches the public map does not have, written in by hand, in the lines' own form.
+    for l in (Path(__file__).parent / 'churches/added.txt').read_text(encoding='utf-8').splitlines():
+        f = l.split('|')
+        tiles[f'{math.floor(float(f[2]))}_{math.floor(float(f[3]))}'].append(l); count['kept'] += 1; count['added by hand'] += 1
     shutil.rmtree(OUT, ignore_errors=True); OUT.mkdir(parents=True)
     for t, rows in tiles.items(): (OUT / f'{t}.txt').write_text('\n'.join(sorted(rows, key=lambda r: r.split('|')[0])) + '\n', encoding='utf-8')
     for k, n in count.most_common(): print(f'{n:8} {k}')
