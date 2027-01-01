@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.24.0 (2027-01-01)
+- Churches nearby: find a church in the United States by city or where you are, how far, denomination, town, language, name, and whether service times or a phone number are known. It is under Groups and churches near you, Churches on the way, and needs a connection.
+- This is my church: if you speak for a church on the list, say so, and it is looked at before it changes.
+- Pictures of a verse carry the address branded4life.net.
+- Screening room: a long painting name no longer covers the button that changes the theme.
+
 ## 2.23.1 (2026-12-27)
 - Who then is this? plays in the app. It said the film could not be fetched.
 

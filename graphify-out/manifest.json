@@ -186,9 +186,9 @@
     "semantic_hash": ""
   },
   "lib/app_info_screen.dart": {
-    "mtime": 1798670858.4645784,
-    "seen": 1798811999.4742248,
-    "ast_hash": "8edd55c94abb120001a5db8a0c751912",
+    "mtime": 1798818669.0938678,
+    "seen": 1798818682.3552003,
+    "ast_hash": "5d9699888c18c2c2963b6de3d7cc23ee",
     "semantic_hash": ""
   },
   "lib/art/art_block.dart": {
@@ -1290,9 +1290,9 @@
     "semantic_hash": ""
   },
   "pubspec.yaml": {
-    "mtime": 1798670858.4838226,
-    "seen": 1798811999.4746788,
-    "ast_hash": "88673bc939624e16ee8d09c75cdd26c6",
+    "mtime": 1798818669.0916603,
+    "seen": 1798818682.3614836,
+    "ast_hash": "5c97d168a9bf843ca261a07a1a505d55",
     "semantic_hash": ""
   },
   "test/account_test.dart": {
@@ -3426,9 +3426,9 @@
     "semantic_hash": ""
   },
   "CHANGELOG.md": {
-    "mtime": 1798670857.860609,
-    "seen": 1798811999.4763062,
-    "ast_hash": "aa0c92867000236a20495fc6239ddd4e",
+    "mtime": 1798818669.1320007,
+    "seen": 1798818682.3883758,
+    "ast_hash": "446746902aa0ecc1bd0fb883b4f01922",
     "semantic_hash": ""
   },
   "README.md": {
@@ -3630,9 +3630,9 @@
     "semantic_hash": ""
   },
   "notes/HANDOFF.md": {
-    "mtime": 1798818106.1636689,
-    "seen": 1798818118.882254,
-    "ast_hash": "06e1bfea05a2c61ab95501c6fe0836d8",
+    "mtime": 1798818669.1326902,
+    "seen": 1798818682.3900027,
+    "ast_hash": "a26d6e70807e50143ea9b4570a01981f",
     "semantic_hash": ""
   },
   "notes/HELPLINES.md": {
