@@ -1,5 +1,5 @@
 import { expect, it, vi } from 'vitest';
-import { placesApi, placesIn } from '../worker/places';
+import { addressesIn, placesApi, placesIn } from '../worker/places';
 import { partsIn, routeApi } from '../worker/route';
 import { mapStyle, WANTS } from '../src/rooms/mapstyle';
 import { SIGNS } from '../src/rooms/mapicons';
@@ -83,18 +83,24 @@ it('draws each look of the map with layers of their own names, and a sign for al
   for (const k of Object.values(WANTS).flat()) expect(SIGNS).toHaveProperty(k);
 });
 
-it('finds places and addresses without saying who asks, and leaves houses of worship to our own list', async () => {
-  const f = (p: object) => ({ geometry: { coordinates: [-105.27, 40.01] }, properties: p });
-  const answer = { features: [f({ name: 'Joe’s', street: 'Pearl Street', housenumber: '10', city: 'Boulder', state: 'Colorado', postcode: '80302', countrycode: 'US', country: 'United States', osm_value: 'cafe' }), f({ name: 'A hall', osm_value: 'place_of_worship' }), f({ street: 'Hauptstraße', housenumber: '5', city: 'Ulm', countrycode: 'DE', country: 'Deutschland', osm_value: 'house' }), f({}), {}] };
+it('finds places and addresses without saying who asks, and only asks everywhere when told to', async () => {
+  const f = (p: object, address: object) => ({ lat: '40.01', lon: '-105.27', ...p, address });
+  const answer = [f({ name: 'Joe’s', type: 'cafe' }, { road: 'Pearl Street', house_number: '10', city: 'Boulder', state: 'Colorado', postcode: '80302', country: 'United States', country_code: 'us' }), f({ name: 'A hall', type: 'place_of_worship' }, {}), f({ type: 'house' }, { road: 'Hauptstraße', house_number: '5', city: 'Ulm', country: 'Deutschland', country_code: 'de' }), {}];
   expect(placesIn(answer)).toEqual([{ name: 'Joe’s', area: '10 Pearl Street, Boulder, Colorado 80302', what: 'cafe', lat: 40.01, lon: -105.27 }, { name: 'Hauptstraße 5', area: 'Ulm, Deutschland', what: 'house', lat: 40.01, lon: -105.27 }]);
+  const census = { result: { addressMatches: [{ matchedAddress: '12 N MAIN ST NW, SALEM, OR, 97301', coordinates: { x: -123, y: 44.9 } }] } };
+  expect(addressesIn(census)).toEqual([{ name: '12 N Main St NW', area: 'Salem, OR 97301', what: 'house', lat: 44.9, lon: -123 }]);
   const asked: { url: string; headers: Record<string, string> }[] = [];
-  vi.stubGlobal('fetch', async (url: string, o: { headers: Record<string, string> }) => { asked.push({ url, headers: o.headers }); return Response.json(answer); });
-  const ask = (q: string) => placesApi(new Request(`https://x/places?${q}`, { headers: { 'cf-connecting-ip': '9.9.9.9', cookie: 's=1' } }));
-  expect((await ask('q=joe&n=40.01234,-105.27654&l=de')).status).toBe(200);
-  expect(asked[0].url).toMatch(/q=joe&lat=40\.01&lon=-105\.28$/);
+  vi.stubGlobal('fetch', async (url: string, o: { headers: Record<string, string> }) => { asked.push({ url, headers: o.headers }); return Response.json(/census/.test(url) ? census : answer); });
+  const ask = async (q: string) => { asked.length = 0; const r = await placesApi(new Request(`https://x/places?${q}`, { headers: { 'cf-connecting-ip': '9.9.9.9', cookie: 's=1' } })); return { status: r.status, places: ((await r.json()) as any).places }; };
+  expect(await ask('q=joes coffee')).toEqual({ status: 200, places: [] });
+  expect(asked).toEqual([]);
+  expect((await ask('q=12 main st salem')).places).toHaveLength(1);
+  expect(asked.map((x) => new URL(x.url).host)).toEqual(['geocoding.geo.census.gov']);
+  expect((await ask('q=joe&go=1&n=40.01234,-105.27654&l=de')).places).toHaveLength(2);
+  expect(asked[0].url).toMatch(/search\?q=joe&.*accept-language=de&viewbox=-105\.50,40\.15,/);
   expect(Object.keys(asked[0].headers)).toEqual(['user-agent']);
   expect((await ask('at=40.01234,-105.27654')).status).toBe(200);
-  expect(asked[1].url).toContain('/reverse?');
+  expect(asked[0].url).toContain('/reverse?');
   expect((await ask('q=j')).status).toBe(404);
   vi.unstubAllGlobals();
 });

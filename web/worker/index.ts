@@ -207,7 +207,7 @@ export default {
     if (path === `${APP}api/problems` || path.startsWith(`${APP}api/problems/`)) return problemsApi(request, path.slice(`${APP}api/problems`.length), env as never);
     if (path === `${APP}api/vault` || path.startsWith(`${APP}api/vault/`)) return vaultApi(request, path.slice(`${APP}api/vault`.length), env as never);
     if (path === `${APP}api/sheets` || path.startsWith(`${APP}api/sheets/`)) return sheetsApi(request, path.slice(`${APP}api/sheets`.length), env as never, Date.now(), (p) => ctx.waitUntil(p));
-    if (path === `${APP}api/way/places`) return request.method !== 'GET' ? new Response(null, { status: 404 }) : (await tooMany(env, 'places', request)) ? TOO_MANY() : placesApi(request);
+    if (path === `${APP}api/way/places`) return request.method !== 'GET' ? new Response(null, { status: 404 }) : (await tooMany(env, 'places', request)) ? TOO_MANY() : placesApi(request, () => tooMany(env, 'placesAll', new Request(request.url, { headers: { 'cf-connecting-ip': 'all' } })), (p) => ctx.waitUntil(p));
     if (path === `${APP}api/way/route`) return request.method !== 'GET' ? new Response(null, { status: 404 }) : (await tooMany(env, 'route', request)) ? TOO_MANY() : routeApi(request);
     if (path.startsWith(`${APP}api/way/churches/`)) return (await tooMany(env, request.method === 'GET' ? 'churches' : 'way', request)) ? TOO_MANY() : churchesApi(request, path.slice(`${APP}api/way/churches`.length), env as never);
     if (path.startsWith(`${APP}api/way/`)) return (await tooMany(env, 'way', request)) ? TOO_MANY() : wayApi(request, path.slice(`${APP}api/way`.length), env.ASSETS, ctx);

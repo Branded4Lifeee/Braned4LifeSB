@@ -49,8 +49,10 @@
   const WHAT: Record<string, string> = { fuel: msg('Gas station'), charging_station: msg('Charging station'), restaurant: msg('Restaurant'), fast_food: msg('Fast food'), cafe: msg('Coffee'), bar: msg('Bar'), bakery: msg('Bakery'), grocery: msg('Groceries'), supermarket: msg('Groceries'), shop: msg('Shop'), lodging: msg('Hotel'), hotel: msg('Hotel'), motel: msg('Motel'), campsite: msg('Campground'), camp_site: msg('Campground'), car: msg('Repair'), car_repair: msg('Repair'), hospital: msg('Hospital'), pharmacy: msg('Pharmacy'), doctors: msg('Doctor'), park: msg('Park'), school: msg('School'), college: msg('College'), library: msg('Library'), museum: msg('Museum'), police: msg('Police'), fire_station: msg('Fire station'), post: msg('Post office'), bank: msg('Bank'), parking: msg('Parking'), toilets: msg('Toilets'), airport: msg('Airport'), cemetery: msg('Cemetery'), city: msg('Town'), town: msg('Town'), village: msg('Town') };
   const whatOf = (k: string) => (WHAT[k] ? t(WHAT[k]) : '');
   const two = () => document.documentElement.lang.slice(0, 2);
-  function seek() {
-    clearTimeout(wait); none = false;
+  let wide = $state(false), chosen = $state('');
+  /** While typing: our towns and churches, what the map has at hand, and addresses. With [all], every place there is. */
+  function seek(all = false) {
+    clearTimeout(wait); none = false; if (!all) wide = false;
     const q = words.trim();
     if (q.length < 2) { got = []; seeking = false; return; }
     seeking = true;
@@ -59,25 +61,28 @@
       const [churches, towns, places] = await Promise.all([
         q.length < 3 ? [] : named(q, '', close ? mid : null).then((x) => x.list, () => [] as Church[]),
         host.api('GET', `/way/towns?q=${encodeURIComponent(q)}&c=${host.country ?? 'US'}`).then((r) => (r?.data?.towns ?? []) as Stop[], () => []),
-        host.api('GET', `/way/places?q=${encodeURIComponent(q)}&l=${two()}${close && mid ? `&n=${mid.lat.toFixed(2)},${mid.lon.toFixed(2)}` : ''}`).then((r) => (r?.data?.places ?? []) as Thing[], () => []),
+        !all && !/^\d+\S*\s+\S/.test(q) ? [] : host.api('GET', `/way/places?q=${encodeURIComponent(q)}&l=${two()}${all ? '&go=1' : ''}${close && mid ? `&n=${mid.lat.toFixed(1)},${mid.lon.toFixed(1)}` : ''}`).then((r) => (r?.data?.places ?? []) as Thing[], () => []),
       ]);
       if (mine !== turn || q !== words.trim()) return;
+      if (close && mid) places.sort((a, b) => far(mid, a) - far(mid, b));
+      const hand = (atlas?.known(q) ?? []).map((x) => ({ ...x, area: '' }));
       const cities = towns.slice(0, 2).map((x) => ({ stop: { ...x, what: 'city' } }));
-      const rest = places.filter((p) => !cities.some((c) => c.stop.name === p.name && far(c.stop, p) < 15)).map((p) => ({ stop: p }));
-      got = [...cities, ...churches.slice(0, rest.length ? 3 : 6).map((c) => ({ church: c, stop: { ...stopOf(c), what: '' } })), ...rest].slice(0, 9);
-      none = !got.length; seeking = false;
-    }, 350);
+      const rest = [...places, ...hand.filter((h) => !places.some((p) => far(p, h) < 0.1))].filter((p) => !cities.some((c) => c.stop.name === p.name && far(c.stop, p) < 15)).map((p) => ({ stop: p }));
+      const ours = churches.slice(0, rest.length ? 3 : 6).map((c) => ({ church: c, stop: { ...stopOf(c), what: '' } }));
+      got = (all || places.length ? [...rest, ...cities, ...ours] : [...cities, ...rest.slice(0, 4), ...ours]).slice(0, 10);
+      wide = all; none = all && !got.length; seeking = false;
+    }, all ? 0 : 350);
   }
   function choose(x: { church?: Church; stop: Thing }) {
-    words = x.stop.name; got = []; want = '';
+    words = chosen = x.stop.name; got = []; want = '';
     (document.activeElement as HTMLElement | null)?.blur();
     if (x.church) { picked = x.church; thing = null; } else { thing = x.stop; picked = null; }
     atlas?.go(x.stop, x.stop.what === 'city' ? 12 : 16);
   }
-  function clear() { words = ''; got = []; none = false; seeking = false; turn++; }
+  function clear() { words = chosen = ''; got = []; none = false; seeking = false; turn++; }
   /** Tapped on the map, or a pin set down: what stands there. */
   async function seen(p: Spot & { name: string; what: string }) {
-    picked = null;
+    picked = null; got = []; chosen = words;
     const it: Thing = { lat: p.lat, lon: p.lon, name: p.name || t('This place'), area: '', what: p.what };
     thing = it;
     const r = await host.api('GET', `/way/places?at=${p.lat.toFixed(5)},${p.lon.toFixed(5)}&l=${two()}`).catch(() => null);
@@ -202,11 +207,11 @@
   {#if !driving}<div class="seg" role="group" aria-label={t('What do you want to see?')}><button aria-pressed={tab === 'map'} onclick={() => (tab = 'map')}>{t('Map')}</button><button aria-pressed={tab === 'list'} onclick={() => (tab = 'list')}>{t('Search and lists')}</button><button aria-pressed={tab === 'road'} onclick={() => (tab = 'road')}>{t('My road')}{plan.stops.length ? ` (${plan.stops.length})` : ''}</button></div>{/if}
 
   <div class="chart" class:full={driving || tall} class:away={tab === 'list' && !driving}>
-    <Atlas bind:this={atlas} at={open} kind={wish.kind} picked={picked ?? thing} {want} {tall} {seen} whereAmI={toMe} grow={() => (tall = !tall)} {parts} stops={tab === 'road' || driving ? plan.stops : []} {me} {driving} pick={(c) => { picked = c; thing = null; got = []; }} />
+    <Atlas bind:this={atlas} at={open} kind={wish.kind} picked={picked ?? thing} {want} {tall} {seen} whereAmI={toMe} grow={() => (tall = !tall)} {parts} stops={tab === 'road' || driving ? plan.stops : []} {me} {driving} pick={(c) => { picked = c; thing = null; got = []; chosen = words; }} />
     {#if !driving && tab === 'map'}
       <div class="find">
-        <div class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13z M15.5 15.5 21 21" /></svg><input type="search" bind:value={words} oninput={seek} onkeydown={(e) => { if (e.key === 'Enter' && got[0]) choose(got[0]); }} aria-label={t('Search the map')} placeholder={t('A place, an address or a church')} autocomplete="off" enterkeyhint="search" />{#if words}<button aria-label={t('Clear')} onclick={clear}>×</button>{/if}</div>
-        {#if got.length || none || seeking}<ul class="hits">{#each got as x, i (i)}<li><button onclick={() => choose(x)}><strong>{x.stop.name}</strong><span>{[x.church ? t('Church') : whatOf(x.stop.what), x.stop.area].filter(Boolean).join(' · ')}</span></button></li>{/each}{#if none}<li class="no" role="status">{t('Nothing found.')}</li>{:else if seeking && !got.length}<li class="no" role="status">{t('One moment…')}</li>{/if}</ul>
+        <div class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13z M15.5 15.5 21 21" /></svg><input type="search" bind:value={words} oninput={() => seek()} onkeydown={(e) => { if (e.key === 'Enter') { seek(true); e.currentTarget.blur(); } }} aria-label={t('Search the map')} placeholder={t('A place, an address or a church')} autocomplete="off" enterkeyhint="search" />{#if words}<button aria-label={t('Clear')} onclick={clear}>×</button>{/if}</div>
+        {#if got.length || none || seeking || (words.trim().length > 1 && words !== chosen)}<ul class="hits">{#each got as x, i (i)}<li><button onclick={() => choose(x)}><strong>{x.stop.name}</strong><span>{[x.church ? t('Church') : whatOf(x.stop.what), x.stop.area].filter(Boolean).join(' · ')}</span></button></li>{/each}{#if !wide && !seeking}<li><button class="all" onclick={() => seek(true)}>{t('Search every place for “{words}”', { words: words.trim() })}</button></li>{/if}{#if none}<li class="no" role="status">{t('Nothing found.')}</li>{:else if seeking && !got.length}<li class="no" role="status">{t('One moment…')}</li>{/if}</ul>
         {:else}<div class="quick" role="group" aria-label={t('Show all of')}>{#each WANTED as [k, n] (k)}<button aria-pressed={want === k} onclick={() => (want = want === k ? '' : k)}>{t(n)}</button>{/each}</div>{/if}
       </div>
       {#if picked || thing}
@@ -271,7 +276,7 @@
   .foot { position: absolute; z-index: 2; bottom: 0; inset-inline: 0; padding: 12px 16px max(12px, env(safe-area-inset-bottom)); background: rgb(13 11 8 / 0.94); color: #f6ecd8; } .foot .line { margin: 10px 0 0; } .foot .btn { min-height: 58px; font-size: 1.1rem; } .foot .btn.soft { color: #f2cf86; border-color: #6d5a38; } .sums { display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; gap: 8px; } .sums span { display: grid; font-size: 0.8rem; color: #b3a68c; } .sums b { font: 700 1.25rem var(--ui-font); color: #f6ecd8; font-variant-numeric: tabular-nums; } .blind { margin: 0 0 8px; color: #ff9d7a; }
   .find { position: absolute; z-index: 3; top: max(10px, env(safe-area-inset-top)); inset-inline: 10px; max-width: 460px; } .find .box { display: flex; align-items: center; height: 50px; padding: 0 6px 0 14px; border-radius: 25px; background: #fff; color: #202124; box-shadow: 0 2px 8px rgb(0 0 0 / 0.35); } .find .box svg { flex: none; width: 22px; height: 22px; fill: none; stroke: #5f6368; stroke-width: 2; stroke-linecap: round; } .find input { flex: 1; min-width: 0; height: 100%; margin: 0; padding: 0 10px; border: 0; outline: 0; background: none; color: inherit; font: 400 1.05rem var(--ui-font); box-shadow: none; } .find input::-webkit-search-cancel-button { display: none; } .find input::placeholder { color: #6b7075; } .find .box:focus-within { outline: 3px solid #1a73e8; } .find .box button { flex: none; width: 44px; height: 44px; border: 0; background: none; color: #5f6368; font-size: 1.5rem; cursor: pointer; }
   .find .quick { display: flex; flex-wrap: nowrap; gap: 8px; margin: 8px -10px 0; padding: 2px 10px 8px; overflow-x: auto; scrollbar-width: none; } .find .quick button { flex: none; min-height: 40px; padding: 0 15px; border: 0; border-radius: 20px; background: #fff; color: #202124; box-shadow: 0 1px 4px rgb(0 0 0 / 0.35); font: 500 0.95rem var(--ui-font); cursor: pointer; } .find .quick button[aria-pressed='true'] { background: #1a73e8; color: #fff; }
-  .hits { max-height: 46vh; margin: 8px 0 0; overflow-y: auto; border-radius: 18px; background: #fff; color: #202124; box-shadow: 0 4px 16px rgb(0 0 0 / 0.35); } .hits button { display: block; width: 100%; min-height: 56px; padding: 8px 18px; border: 0; border-bottom: 1px solid #e8eaed; background: none; color: inherit; text-align: start; font: 400 1rem var(--ui-font); cursor: pointer; } .hits strong { display: block; font-weight: 600; overflow-wrap: anywhere; } .hits span { color: #5f6368; font-size: 0.88rem; } .no { padding: 16px 18px; }
+  .hits { max-height: 46vh; margin: 8px 0 0; overflow-y: auto; border-radius: 18px; background: #fff; color: #202124; box-shadow: 0 4px 16px rgb(0 0 0 / 0.35); } .hits button { display: block; width: 100%; min-height: 56px; padding: 8px 18px; border: 0; border-bottom: 1px solid #e8eaed; background: none; color: inherit; text-align: start; font: 400 1rem var(--ui-font); cursor: pointer; } .hits strong { display: block; font-weight: 600; overflow-wrap: anywhere; } .hits span { color: #5f6368; font-size: 0.88rem; } .hits .all { color: #1558b0; font-weight: 600; } .no { padding: 16px 18px; }
   .sheet { position: absolute; z-index: 3; bottom: max(10px, env(safe-area-inset-bottom)); inset-inline: 10px; max-width: 460px; padding: 16px 18px; border-radius: 22px; background: #fff; color: #202124; box-shadow: 0 4px 20px rgb(0 0 0 / 0.45); } .sheet .big { display: block; padding-inline-end: 40px; } .sheet p { margin: 4px 0 0; color: #5f6368; line-height: 1.4; } .shut2 { position: absolute; top: 8px; inset-inline-end: 8px; width: 44px; height: 44px; border: 0; border-radius: 50%; background: none; color: #5f6368; font-size: 1.6rem; cursor: pointer; } .acts { display: flex; gap: 8px; margin: 14px -18px 0; padding: 0 18px; overflow-x: auto; scrollbar-width: none; } .acts > * { flex: none; display: inline-flex; align-items: center; min-height: 46px; padding: 0 18px; border: 1px solid #c4d7f5; border-radius: 23px; background: none; color: #1558b0; font: 600 0.98rem var(--ui-font); text-decoration: none; cursor: pointer; } .acts .go { border-color: #1a73e8; background: #1a73e8; color: #fff; }
   .big { font: 600 1.45rem/1.2 var(--reading-font); overflow-wrap: anywhere; } .tip { margin-bottom: 0; } .there { border-color: var(--accent); margin-bottom: 16px; }
   ol, ul { list-style: none; margin: 0 0 14px; padding: 0; } ol li { display: grid; grid-template-columns: 34px 1fr auto; gap: 10px; align-items: center; min-height: 60px; border-bottom: 1px solid var(--line); } ol div { min-width: 0; } ol strong, .pass strong { display: block; font: 600 1.12rem/1.25 var(--reading-font); overflow-wrap: anywhere; } ol div span, .pass span { color: var(--muted); font-size: 0.9rem; } .n { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; border: 2px solid #ff6a33; font-weight: 700; } .act { display: flex; gap: 2px; } .act button { width: 44px; height: 44px; border: 0; background: none; color: var(--text); font-size: 1.3rem; cursor: pointer; }

@@ -1,5 +1,8 @@
 # Changelog
 
+## 2.26.1 (2027-01-01)
+- The search on the map finds addresses while you type, and shops and places by name, the nearest first. Before, it found only towns and churches.
+
 ## 2.26.0 (2027-01-01)
 - The map in the church directory is a full map: streets, road numbers, buildings, shops, parks, hills and house numbers. Switch between day, night and satellite, and turn on 3D for hills and buildings. It fills the screen at a tap.
 - Search on the map for a place, an address, a town or a church, and go there.

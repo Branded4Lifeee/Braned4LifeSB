@@ -176,6 +176,18 @@
     if (driving !== was) { was = driving; loose = false; map.resize(); if (!driving) { map.easeTo({ bearing: 0, pitch: deep ? 55 : 0, padding: { top: 0, bottom: 0, left: 0, right: 0 }, duration: 0 }); } }
   });
   $effect(() => { void tall; map?.resize(); });
+  /** Shops and places by their name among those the map has at hand: no one is asked. */
+  export function known(q: string): Seen[] {
+    if (!map?.getSource('land')) return [];
+    const flat = (s: string) => s.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/[’']/g, ''), want = flat(q).split(/\s+/).filter(Boolean), seen2 = new Set<string>(), out: (Seen & { off: number })[] = [], c = map.getCenter();
+    for (const f of map.querySourceFeatures('land', { sourceLayer: 'poi', filter: ['all', ['has', 'name'], ['!=', ['get', 'class'], 'place_of_worship']] as never })) {
+      const name = String(f.properties['name:latin'] ?? f.properties.name), is = flat(name);
+      if (!want.every((w) => is.includes(w)) || f.geometry.type !== 'Point') continue;
+      const [lon, lat] = f.geometry.coordinates, key = `${name}${lat.toFixed(3)}${lon.toFixed(3)}`;
+      if (!seen2.has(key)) { seen2.add(key); out.push({ name, what: String(f.properties.class ?? ''), lat, lon, off: Math.hypot(lat - c.lat, lon - c.lng) }); }
+    }
+    return out.sort((a, b) => a.off - b.off).slice(0, 5).map(({ off: _, ...x }) => x);
+  }
   export const zoom = () => map?.getZoom() ?? 0;
   export const middle = (): Spot | null => { const c = map?.getCenter(); return c ? { lat: c.lat, lon: c.lng } : null; };
   export function go(p: Spot, zoom = 14) { map?.easeTo({ center: [p.lon, p.lat], zoom, duration: host.calm ? 0 : 900 }); }
@@ -207,7 +219,7 @@
       {#each [['day', t('Day')], ['night', t('Night')], ['above', t('Satellite')]] as [k, n] (k)}<button aria-pressed={look === k} onclick={() => change(k as Look, deep)}><i class={k}></i>{n}</button>{/each}
       <button class="up" aria-pressed={deep} onclick={() => change(look, !deep)}>{t('3D: hills and buildings')}</button>
       {#if look === 'above'}<p>{t('The satellite pictures cover the United States.')}</p>{/if}
-      <p>Terrain Tiles: Mapzen, USGS 3DEP, SRTM, GMTED2010, ETOPO1. Satellite: USGS. Signs: Maki. Search: Photon.</p>
+      <p>Terrain Tiles: Mapzen, USGS 3DEP, SRTM, GMTED2010, ETOPO1. Satellite: USGS. Signs: Maki. Search: © OpenStreetMap, Nominatim, US Census Bureau.</p>
     </div>{/if}
     {#if bar.px}<p class="bar" style:width="{bar.px}px">{bar.says}</p>{/if}
   {/if}
