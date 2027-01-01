@@ -35,6 +35,7 @@ import { filmsApi } from './films';
 import { homeTick, sheetsApi, tidySheets } from './sheets';
 import { wayApi } from './way';
 import { circleApi } from './circle';
+import { openApi } from './open';
 import { pairsApi, pairsTick, tidyPairs } from './pairs';
 
 export { Room } from './room';
@@ -42,6 +43,7 @@ export { LiveRoom } from './liveroom';
 export { CallRoom } from './callroom';
 export { SiegeJob } from './siege/job';
 export { OnAir } from './onair';
+export { OpenRoom } from './openroom';
 
 interface Env {
   ASSETS: Fetcher;
@@ -56,6 +58,8 @@ interface Env {
   CALLS?: DurableObjectNamespace;
   /** The live hour of the radio (worker/onair.ts). */
   ONAIR?: DurableObjectNamespace<OnAir>;
+  /** The open rooms (worker/openroom.ts). */
+  OPEN?: DurableObjectNamespace;
   /** Sends notifications to the Android app (worker/push.ts). */
   FIREBASE_SERVICE_ACCOUNT?: string;
   /** Siege's Bible database (worker/siege). Missing until the Website workflow has loaded it. */
@@ -195,6 +199,7 @@ export default {
     if (path === `${APP}api/said` || path.startsWith(`${APP}api/said/`)) return saidApi(request, path.slice(`${APP}api/said`.length), env as never, (p) => ctx.waitUntil(p));
     if (path === `${APP}api/pulpit` || path.startsWith(`${APP}api/pulpit/`)) return pulpitApi(request, path.slice(`${APP}api/pulpit`.length), env as never);
     if (path.startsWith(`${APP}api/live/`)) return liveApi(request, path.slice(`${APP}api/live`.length), env as never, (p) => ctx.waitUntil(p));
+    if (path === `${APP}api/open` || path.startsWith(`${APP}api/open/`)) return openApi(request, path.slice(`${APP}api/open`.length), env as never, (p) => ctx.waitUntil(p));
     if (path === `${APP}api/problems` || path.startsWith(`${APP}api/problems/`)) return problemsApi(request, path.slice(`${APP}api/problems`.length), env as never);
     if (path === `${APP}api/vault` || path.startsWith(`${APP}api/vault/`)) return vaultApi(request, path.slice(`${APP}api/vault`.length), env as never);
     if (path === `${APP}api/sheets` || path.startsWith(`${APP}api/sheets/`)) return sheetsApi(request, path.slice(`${APP}api/sheets`.length), env as never, Date.now(), (p) => ctx.waitUntil(p));

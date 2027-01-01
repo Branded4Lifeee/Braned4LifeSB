@@ -9,10 +9,12 @@
 //   GET  /messages            admin: reported messages
 //   POST /messages/<id>       admin: { remove } take the message away too, or only close the report
 import { currentSession, fail, json, overLimit, sha256, type D1Database } from './account';
+import { REPORTED, type OpenEnv } from './open';
 import { isAdmin, type AccessEnv } from './siege/access';
 
 export interface ProblemsEnv extends AccessEnv {
   DB?: D1Database;
+  OPEN?: OpenEnv['OPEN'];
   FILES?: {
     put(key: string, value: ArrayBuffer, options?: { httpMetadata?: { contentType?: string } }): Promise<unknown>;
     get(key: string): Promise<{ body: ReadableStream | null } | null>;
@@ -114,13 +116,13 @@ export async function problemsApi(request: Request, rest: string, env: ProblemsE
     const rows = await db
       .prepare(
         `SELECT r.id, r.text, r.reason, r.at, r.n, a.name AS author, w.name AS reporter, c.kind, c.title,
-          EXISTS (SELECT 1 FROM convo_messages m WHERE m.n = r.n AND m.convo = r.convo) AS there
+          (EXISTS (SELECT 1 FROM convo_messages m WHERE m.n = r.n AND m.convo = r.convo) OR EXISTS (SELECT 1 FROM open_posts o WHERE o.n = r.n AND r.convo = 'open:' || o.room)) AS there, r.convo
          FROM reports r LEFT JOIN users a ON a.id = r.author LEFT JOIN users w ON w.id = r.reporter LEFT JOIN convos c ON c.id = r.convo
          WHERE r.done IS NULL ORDER BY r.at DESC LIMIT 200`,
       )
       .bind()
-      .all<{ id: number; text: string; reason: string; at: number; n: number; author: string | null; reporter: string | null; kind: string | null; title: string | null; there: number }>();
-    return json({ reports: rows.results.map((r) => ({ ...r, there: !!r.there })) });
+      .all<{ id: number; text: string; reason: string; at: number; n: number; author: string | null; reporter: string | null; kind: string | null; title: string | null; there: number; convo: string }>();
+    return json({ reports: rows.results.map(({ convo, ...r }) => ({ ...r, ...(convo.startsWith(REPORTED) ? { kind: 'open', title: convo.slice(REPORTED.length) } : {}), there: !!r.there })) });
   }
   if (parts[0] === 'messages' && /^\d+$/.test(parts[1] ?? '') && method === 'POST') {
     const b = (await request.json().catch(() => null)) as { remove?: unknown } | null;
@@ -128,7 +130,11 @@ export async function problemsApi(request: Request, rest: string, env: ProblemsE
     if (!r) return fail('Not found', 404);
     // The daily tidying takes its picture or sound out of the files.
     if (b?.remove === true) await db.prepare('DELETE FROM convo_messages WHERE n = ? AND convo = ?').bind(r.n, r.convo).run();
-    await db.prepare('UPDATE reports SET done = ? WHERE convo = ? AND n = ? AND (id = ? OR ? = 1)').bind(now, r.convo, r.n, Number(parts[1]), b?.remove === true ? 1 : 0).run();
+    // In an open room, one the owner lets stand is shown again, whoever hid it.
+    const open = r.convo.startsWith(REPORTED);
+    if (open) await db.prepare(b?.remove === true ? 'DELETE FROM open_posts WHERE n = ?' : 'UPDATE open_posts SET hidden = 0 WHERE n = ?').bind(r.n).run();
+    if (open && b?.remove === true && env.OPEN) await env.OPEN.get(env.OPEN.idFromName(r.convo.slice(REPORTED.length))).fetch(new Request('https://open/tell', { method: 'POST', body: JSON.stringify({ t: 'gone', n: r.n }) })).catch(() => {});
+    await db.prepare('UPDATE reports SET done = ? WHERE convo = ? AND n = ? AND (id = ? OR ? = 1)').bind(now, r.convo, r.n, Number(parts[1]), b?.remove === true || open ? 1 : 0).run();
     return json({ ok: true });
   }
   return fail('Not found', 404);

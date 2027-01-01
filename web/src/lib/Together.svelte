@@ -90,6 +90,14 @@
     {#if unread.count}<span class="count">{unread.count > 99 ? '99+' : unread.count}</span>{/if}
   </button>
 
+  <button class="messages" onclick={() => openLive('open')}>
+    <span class="glyph" aria-hidden="true">✦</span>
+    <span class="words">
+      <strong>{t('Open rooms')}</strong>
+      <span>{t('Read a chapter a day with everyone, pray and ask. Any time.')}</span>
+    </span>
+  </button>
+
   <button class="messages" onclick={() => openLive(null)}>
     <span class="glyph" aria-hidden="true">●</span>
     <span class="words">

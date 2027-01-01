@@ -108,6 +108,7 @@
       <h2>Messages and live together</h2>
       <ul>
         <li><strong>Messages.</strong> What you write, record or send in a group or private conversation, photos and videos too, is stored so its members can see it, until you take it back or delete your account. It is private to the conversation but not locked with a code of yours. When a message has a web address in it, this site's server looks at that page once to make its card. Reported messages are kept for us to read. A Siege answer you send someone is stored as a message, and so is their reply.</li>
+        <li><strong>Open rooms.</strong> These are public. What you write there can be read by anyone, without an account, with your name beside it, until you take it back or delete your account. Saying that you have read a day's chapter keeps only a scrambled mark of your device, to count readers. Messages that people report are kept for us to read, and one that several people report is hidden until we have.</li>
         <li><strong>Calls.</strong> Voice and video go straight between the phones or browsers in the call, or through a relay where a network needs one, and are never recorded or kept. To connect, the others' devices may see your internet address. The conversation keeps a note that there was a call and how long it was.</li>
         <li><strong>Prayer circles and prayer pairs.</strong> Who is in your prayer circle, and who asked you into theirs, is kept in your account until you or they end it. In prayer pairs, what you ask prayer for, when you last prayed and what changed are kept for five weeks, and only that week's partner sees them. Turning pairs off deletes them at once.</li>
         <li><strong>Problem reports.</strong> If you use “Something’s wrong”, we get what the form shows you: your words, the page, the version, the kind of device, its last few errors, and a picture if you add one. It carries no name or account, only a scrambled mark of the device to count reports. Reports are deleted after six months.</li>
@@ -168,6 +169,7 @@
       <h2>What you write and share</h2>
       <ul>
         <li>Your notes, prayers and studies stay yours. Keeping them in your account only lets this site store them and show them back to you, and to the people you choose to share them with.</li>
+        <li>What you write in the open rooms can be read by everyone. Be kind there, and leave out links, addresses and phone numbers. We may remove what breaks these terms, and stop an account from writing there.</li>
         <li>What you send in Messages is seen by that conversation. When you share something by a link, such as a study, a reading list or a group reading plan, anyone with the link can open it. Share only what you are happy for others to see, and leave out other people's private details.</li>
         <li>Don't share anything unlawful, hateful, threatening, sexual, or that you do not have the right to share. Shared things that break this may be removed.</li>
       </ul>

@@ -321,7 +321,7 @@
       for (const r of reports) {
         const li = document.createElement('li');
         li.innerHTML = `
-          <div class="top"><span class="name">${esc(r.author || 'Someone')}</span><span class="badge">${r.kind === 'group' ? esc(r.title) : r.kind ? 'private' : 'shared page'}</span></div>
+          <div class="top"><span class="name">${esc(r.author || 'Someone')}</span><span class="badge">${r.kind === 'open' ? 'open room · ' + esc(r.title) : r.kind === 'group' ? esc(r.title) : r.kind ? 'private' : 'shared page'}</span></div>
           <p class="words">${esc(r.text)}</p>
           <div class="quiet">Why: ${esc(r.reason)} · from ${esc(r.reporter || 'someone')} · ${day(r.at)}${r.there || !r.n ? '' : ' · already taken back'}</div>
           <div class="row"><button>Close</button>${r.there ? '<button>Remove the message</button>' : ''}</div>

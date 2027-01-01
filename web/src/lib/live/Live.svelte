@@ -104,6 +104,7 @@
   {:else if kind === 'gift'}{#await import('./Gift.svelte') then { default: Page }}<Page {id} {books} {go} {open} />{/await}
   {:else if kind === 'pass'}{#await import('./Pass.svelte') then { default: Page }}<Page {id} {books} {go} {open} />{/await}
   {:else if kind === 'night'}{#await import('./Night.svelte') then { default: Page }}<Page {id} {books} {go} {open} />{/await}
+  {:else if kind === 'open'}{#await import('./Open.svelte') then { default: Page }}<Page {id} {books} {go} {open} {openAccount} />{/await}
   {:else if kind === 'hour'}{#await import('./Hour.svelte') then { default: Page }}<Page {books} {go} />{/await}
   {:else if kind === 'story'}{#await import('./Story.svelte') then { default: Page }}<Page {id} {books} {go} {open} />{/await}
   {:else if kind === 'church'}{#await import('./ChurchPage.svelte') then { default: Page }}<Page {id} {open} />{/await}
@@ -125,6 +126,7 @@
       <p>{t('One room, every phone in it. Type the code on the screen to come in.')}</p>
       <form class="line" onsubmit={join}><input class="code" bind:value={code} maxlength="60" placeholder="ABCDE" aria-label={t('Room code')} autocomplete="off" autocapitalize="characters" /><button class="go">{t('Come in')}</button></form>
     </header>
+    <button class="row openrooms" onclick={() => open('open')}><strong>{t('Open rooms')}</strong><span>{t('Read a chapter a day with everyone, pray and ask. Any time.')}</span></button>
     <h2>{t('Someone beside you')}</h2>
     <ul class="tiles">{#each BESIDE.filter(([k]) => appKnows || k !== 'pray') as [k, name, under, icon] (k)}<li><button class="tile" onclick={() => open(k)}><svg viewBox="0 0 24 24" aria-hidden="true"><path d={icon} /></svg><strong>{t(name)}</strong><span>{t(under)}</span></button></li>{/each}</ul>
     <h2>{t('Start a room')}</h2>

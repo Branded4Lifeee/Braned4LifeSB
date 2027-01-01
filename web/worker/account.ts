@@ -21,6 +21,7 @@ import { APP_CERTS } from './app-cert';
 import { serveCopy, deleteAll, type Env as FilesEnv } from './sync';
 import { forgetUser, exportUser, type MemoryFiles } from './siege/memory';
 import { forgetMessages, exportMessages, tidyMessages } from './messages';
+import { forgetOpen, exportOpen, tidyOpen } from './open';
 import { forgetThings, exportThings } from './things';
 import { exportCoins } from './coins';
 import { forgetPush } from './push';
@@ -84,7 +85,7 @@ const MAX_PASSKEYS = 10;
 const MAX_SESSIONS = 20;
 
 /** Requests per hour from one address, by action. */
-export const LIMITS: Record<string, number> = { register: 10, login: 30, change: 120, email: 10, emailTo: 5, notes: 600, oauth: 30, syncPut: 600, share: 60, group: 30, chat: 240, message: 600, msgGroup: 20, msgJoin: 30, voice: 120, push: 60, live: 600, liveOpen: 400, room: 30, roomLook: 300, media: 120, call: 30, coins: 300, tale: 60, taleLook: 600, problem: 20, circle: 60, pairs: 200, said: 60, talk: 300, sheet: 20, sheetLine: 200, riding: 4000, way: 300, sentIn: 20, vote: 10, praying: 6, vault: 600 };
+export const LIMITS: Record<string, number> = { register: 10, login: 30, change: 120, email: 10, emailTo: 5, notes: 600, oauth: 30, syncPut: 600, share: 60, group: 30, chat: 240, message: 600, msgGroup: 20, msgJoin: 30, voice: 120, push: 60, live: 600, liveOpen: 400, room: 30, roomLook: 300, media: 120, call: 30, coins: 300, tale: 60, taleLook: 600, problem: 20, circle: 60, pairs: 200, said: 60, talk: 300, sheet: 20, sheetLine: 200, riding: 4000, way: 300, sentIn: 20, vote: 10, praying: 6, vault: 600, openPost: 60, openAmen: 300, openReport: 30, openRead: 120 };
 
 /** Where an account's notes are kept in the R2 bucket. */
 const notesAt = (user: string) => `notes/${user}/`;
@@ -169,6 +170,7 @@ export async function tidy(db: D1Database, now: number) {
     db.prepare('DELETE FROM users WHERE seen < ?').bind(gone),
   ]);
   await tidyMessages(db);
+  await tidyOpen(db);
 }
 
 export interface Session {
@@ -565,7 +567,7 @@ export async function account(request: Request, rest: string, env: Env, now = Da
       }
     }
     const siege = await exportUser(db, env.FILES as unknown as MemoryFiles | undefined, session.user).catch(() => null);
-    const messages = await exportMessages(db, session.user).catch(() => null);
+    const messages = await Promise.all([exportMessages(db, session.user), exportOpen(db, session.user)]).then((all) => all.flat(), () => null);
     return json(
       { what: 'Your Branded 4 Life account', made: new Date(now).toISOString(), ...data, notes, siege, messages, together: await exportThings(db, session.user).catch(() => null), coins: await exportCoins(db, session.user).catch(() => null) },
       200,
@@ -580,6 +582,7 @@ export async function account(request: Request, rest: string, env: Env, now = Da
     if (env.FILES) await forgetVault(env.FILES, session.user);
     await forgetUser(db, env.FILES as unknown as MemoryFiles | undefined, session.user);
     await forgetMessages(db, session.user);
+    await forgetOpen(db, session.user);
     await forgetThings(db, session.user);
     await forgetPush(db, session.user);
     await db.batch([
