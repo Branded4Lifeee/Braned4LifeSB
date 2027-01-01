@@ -3,6 +3,7 @@
   // friends and churches do together. Addresses are /live/<kind>-<id>.
   import './live.css';
   import { untrack } from 'svelte';
+  import { at } from '../base';
   import { t, msg } from '../i18n/index.svelte';
   import type { Book } from '../data';
   import type { Place } from '../settings.svelte';
@@ -29,6 +30,11 @@
   const signedIn = $derived(accountState.status === 'in');
   /** Pages that are about an account's own things. */
   const needs = $derived(kind === 'group' || kind === 'bible' || kind === 'notify' || kind === 'pray' || kind === 'pairs' || kind === 'voices' || (kind === 'sermon' && !id) || (!id && ['gift', 'night', 'church', 'story', 'season'].includes(kind ?? '')) || (kind === 'season'));
+
+  // Where a note to an admin leads, in the app and on the site. The page itself checks who it is.
+  $effect(() => {
+    if (kind === 'admin') location.replace(at('admin') + (id ? `#${id}` : ''));
+  });
 
   let code = $state('');
   let problem = $state('');
@@ -94,7 +100,8 @@
   {#if page}<button class="back" onclick={() => open(null)}><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.8" /></svg>{t('Live together')}</button>
   {:else if !inApp}<button class="back" onclick={back}><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.8" /></svg>{t('Together')}</button>{/if}
 
-  {#if needs && !signedIn}
+  {#if kind === 'admin'}<p class="quiet">{t('Loading…')}</p>
+  {:else if needs && !signedIn}
     {#if accountState.status === 'unknown'}<p class="quiet">{t('Loading…')}</p>
     {:else}<header class="hero"><h1>{t('This one needs an account')}</h1><p>{t('So it belongs to you, and your group knows who is who. Live rooms, debates and the prayer hour need none.')}</p><button class="go" onclick={openAccount}>{t('Sign in or make an account')}</button></header>{/if}
   {:else if kind === 'tv'}{#key id}{#await import('./TvRemote.svelte') then { default: TvRemote }}<TvRemote code={id?.toUpperCase() ?? ''} {books} open={(c) => open(`tv-${c}`)} />{/await}{/key}

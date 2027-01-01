@@ -4,15 +4,16 @@ import { at } from '../base';
 import { msg } from '../i18n/msg';
 import { ask } from './api';
 
-export interface Prefs { messages: boolean; groups: boolean; nudges: boolean; hour: boolean }
-export const push = $state({ on: false, blocked: false, prefs: { messages: true, groups: true, nudges: true, hour: false } as Prefs });
+export interface Prefs { messages: boolean; groups: boolean; nudges: boolean; hour: boolean; admin: boolean }
+export const push = $state({ on: false, blocked: false, admin: false, prefs: { messages: true, groups: true, nudges: true, hour: false, admin: true } as Prefs });
 
 export const canPush = () => typeof window !== 'undefined' && 'serviceWorker' in navigator && 'PushManager' in window && 'Notification' in window;
 const bytes = (s: string) => Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0));
 const worker = async () => (await navigator.serviceWorker.getRegistration(at(''))) ?? null;
 
 export async function loadPush() {
-  const got = await ask<{ prefs: Prefs }>('GET', 'push');
+  const got = await ask<{ prefs: Prefs; admin?: boolean }>('GET', 'push');
+  push.admin = !!got.admin;
   push.prefs = got.prefs;
   if (!canPush()) return;
   push.blocked = Notification.permission === 'denied';

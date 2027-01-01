@@ -23,6 +23,7 @@
     ['groups', t('Groups'), t('Live rooms, the serve board and the relay')],
     ['nudges', t('A friend has gone quiet'), t('Only friends who asked you to look out for them')],
     ['hour', t('The prayer hour'), t('Each day at noon')],
+    ...(push.admin ? [['admin', t('For the admin'), t('Reports, and what waits for your yes')] as [keyof Prefs, string, string]] : []),
   ]);
   let tested: { kind: string; answer: string }[] | null = $state(null);
   async function test() {

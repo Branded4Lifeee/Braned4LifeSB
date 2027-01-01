@@ -35,6 +35,7 @@ import { filmsApi } from './films';
 import { homeTick, sheetsApi, tidySheets } from './sheets';
 import { wayApi } from './way';
 import { circleApi } from './circle';
+import { adminTick } from './admintell';
 import { openApi } from './open';
 import { pairsApi, pairsTick, tidyPairs } from './pairs';
 
@@ -267,6 +268,7 @@ export default {
     const at = new Date(event.scheduledTime);
     await sendQueued(db, env as never, event.scheduledTime);
     await pairsTick(db, env as never, event.scheduledTime).catch(() => {});
+    await adminTick(db, env as never, event.scheduledTime).catch(() => {});
     await homeTick(db, env as never, event.scheduledTime).catch(() => {});
     if (at.getUTCMinutes() % 30 === 0) await noon(db, env as never, event.scheduledTime);
     if (at.getUTCHours() === 16 && at.getUTCMinutes() === 7) {

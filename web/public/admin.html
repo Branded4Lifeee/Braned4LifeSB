@@ -458,7 +458,9 @@
       show(list, q);
     };
     for (const b of tabs.children) b.onclick = () => pick(b.dataset.tab);
-    pick('reports');
+    // A notification opens the tab it is about.
+    const asked = location.hash.slice(1);
+    pick([...tabs.children].some((b) => b.dataset.tab === asked) ? asked : 'reports');
   }
   start();
 </script>

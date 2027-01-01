@@ -19,12 +19,15 @@ On the website at /StudyBible/live/open, in Together and in Live together. The a
 
 - Anyone reads. Writing needs an account (13 and over, as the terms say). 60 messages an hour.
 - No links, email addresses or phone numbers, no pictures, and no way to message a stranger from here.
-- Block works both ways. Three different people reporting a message hides it until the owner has looked: admin page, Reports. "Close" there shows it again.
+- Block works both ways. Three different people reporting a message hides it until the owner has looked: admin page, Reports. "Close" there shows it again. The admins get a notification (below).
 - An admin (SIEGE_ADMINS) who is signed in can remove any message and stop an account, from the ⋯ under the message.
 - Words that sound like danger show the writer the helplines (`needsUrgentHelp`).
 
+## Telling the admins
+
+`worker/admintell.ts`, asked for by the owner on 2027-01-01. Each minute it counts what waits on the admin page: reports from the open rooms, other reported messages and pages, problem reports, groups and listings, photos and recordings sent in. When there is more of a kind than before, every admin with notifications on gets one note, at most one per kind in five minutes. It opens `live/admin-<tab>`, which goes on to the admin page (so apps already out can open it). Admins have a switch for it under Notifications. The notes never carry what was written.
+
 ## Not done
 
-- Nobody is told when something is reported; the owner has to look at the admin page.
 - No room by language: everyone writes in the same one.
 - Messages (groups and private) still asks every 4 seconds.

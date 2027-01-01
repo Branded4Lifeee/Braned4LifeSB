@@ -182,7 +182,7 @@ describe('notifications', () => {
     const { db, env, token, live, talk, id } = await setup();
     expect((await vapid(db as never)).open).toBe((await vapid(db as never)).open);
     const ask = (method: string, path: string, body?: unknown) => pushApi(new Request('https://x', { method, headers: { authorization: `Bearer ${token('Ann')}` }, body: body ? JSON.stringify(body) : undefined }), path, env, NOW);
-    expect(((await (await ask('PATCH', '', { hour: true, zone: -420 })).json()) as { prefs: unknown }).prefs).toEqual({ messages: true, groups: true, nudges: true, hour: true });
+    expect(((await (await ask('PATCH', '', { hour: true, zone: -420 })).json()) as { prefs: unknown }).prefs).toEqual({ messages: true, groups: true, nudges: true, hour: true, admin: true });
     expect((await ask('PUT', '/device', { kind: 'web', address: 'https://evil.example/', p256dh: 'x', auth: 'y' })).status).toBe(400);
     const link = (await talk('Ben', 'GET', '/me')).data.code;
     const convo = (await talk('Ann', 'POST', '/direct', { code: link })).data.convo.id;

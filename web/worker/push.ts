@@ -4,6 +4,7 @@
 // signed with a key the server makes for itself the first time (RFC 8292).
 // The Android app: Firebase Cloud Messaging, once FIREBASE_SERVICE_ACCOUNT is
 // set. What goes through Firebase never carries the words of a message.
+import { isAdmin, type AccessEnv } from './siege/access';
 import { currentSession, fail, json, overLimit, random, readBody, type D1Database } from './account';
 
 export interface PushEnv {
@@ -11,7 +12,7 @@ export interface PushEnv {
   FIREBASE_SERVICE_ACCOUNT?: string;
 }
 
-export type Topic = 'messages' | 'groups' | 'nudges' | 'hour';
+export type Topic = 'messages' | 'groups' | 'nudges' | 'hour' | 'admin';
 export interface Note {
   title: string;
   body: string;
@@ -253,10 +254,10 @@ export async function forgetPush(db: D1Database, user: string) {
   await db.batch([db.prepare('DELETE FROM push_devices WHERE user = ?').bind(user), db.prepare('DELETE FROM push_prefs WHERE user = ?').bind(user)]);
 }
 
-const PREFS = ['messages', 'groups', 'nudges', 'hour'] as const;
+const PREFS = ['messages', 'groups', 'nudges', 'hour', 'admin'] as const;
 async function prefs(db: D1Database, user: string) {
-  const p = await db.prepare('SELECT messages, groups, nudges, hour FROM push_prefs WHERE user = ?').bind(user).first<Record<Topic, number>>();
-  return { messages: p ? !!p.messages : true, groups: p ? !!p.groups : true, nudges: p ? !!p.nudges : true, hour: p ? !!p.hour : false };
+  const p = await db.prepare('SELECT messages, groups, nudges, hour, admin FROM push_prefs WHERE user = ?').bind(user).first<Record<Topic, number>>();
+  return { messages: p ? !!p.messages : true, groups: p ? !!p.groups : true, nudges: p ? !!p.nudges : true, hour: p ? !!p.hour : false, admin: p ? !!p.admin : true };
 }
 
 /** Answers /StudyBible/api/push…; [rest] is the path after "push". */
@@ -268,7 +269,7 @@ export async function pushApi(request: Request, rest: string, env: PushEnv, now 
   const session = await currentSession(db, request, now);
   if (!session) return fail('Sign in to get notifications.', 401);
   const me = session.user;
-  if (rest === '' && method === 'GET') return json({ key: (await vapid(db)).open, phone: !!firebase(env), prefs: await prefs(db, me) });
+  if (rest === '' && method === 'GET') return json({ key: (await vapid(db)).open, phone: !!firebase(env), prefs: await prefs(db, me), admin: await isAdmin(db, env as AccessEnv, me) });
   if (method !== 'GET' && (await overLimit(db, 'push', request, now, me))) return fail('Too many changes. Wait an hour and try again.', 429);
   const body = await readBody(request);
   if (!body) return fail('That did not work. Try again.', 400);
@@ -277,7 +278,7 @@ export async function pushApi(request: Request, rest: string, env: PushEnv, now 
     const next = { ...(await prefs(db, me)) };
     for (const k of PREFS) if (typeof body[k] === 'boolean') next[k] = body[k];
     const zone = typeof body.zone === 'number' && Math.abs(body.zone) <= 840 ? Math.round(body.zone) : 0;
-    await db.prepare('INSERT OR REPLACE INTO push_prefs (user, messages, groups, nudges, hour, zone) VALUES (?, ?, ?, ?, ?, ?)').bind(me, ...PREFS.map((k) => (next[k] ? 1 : 0)), zone).run();
+    await db.prepare('INSERT OR REPLACE INTO push_prefs (user, messages, groups, nudges, hour, admin, zone) VALUES (?, ?, ?, ?, ?, ?, ?)').bind(me, ...PREFS.map((k) => (next[k] ? 1 : 0)), zone).run();
     return json({ prefs: next });
   }
   // A test note to each of your devices, saying what each push service answered.
