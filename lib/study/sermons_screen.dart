@@ -12,7 +12,6 @@ import '../device/note_lock.dart';
 import '../data/bible_repository.dart';
 import '../i18n/i18n.dart';
 import '../prayer/prayer_journal_screen.dart';
-import '../device/device.dart';
 import '../settings.dart';
 import '../share/share_links.dart';
 import '../ui/gallery.dart';
@@ -298,7 +297,6 @@ class _SermonEditorState extends State<SermonEditor> {
     _save();
     if (_text.text.trim().isEmpty) return;
     final messenger = ScaffoldMessenger.of(context);
-    final device = DeviceScope.of(context);
     setState(() => _linking = true);
     try {
       final title = _title.text.trim().isEmpty ? 'Untitled' : _title.text.trim();

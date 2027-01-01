@@ -15,7 +15,6 @@ import '../account/account_screen.dart';
 import '../account/account_service.dart';
 import '../data/bible_repository.dart';
 import '../data/user_data.dart';
-import '../device/device.dart';
 import '../i18n/i18n.dart';
 import '../moments/stage.dart';
 import '../page/look.dart';

@@ -355,7 +355,7 @@ class _YourYearScreenState extends State<YourYearScreen> {
                 label: const Text('Share my year'),
                 onPressed: () => showShareSheet(
                   context,
-                  device: device!,
+                  device: device,
                   creation: Creation(y.summary(), text: y.summary()),
                 ),
               ),

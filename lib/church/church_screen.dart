@@ -3,7 +3,6 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 
 import '../data/bible_repository.dart';
-import '../device/device.dart';
 import '../i18n/i18n.dart';
 import '../settings.dart';
 import '../share/share_links.dart';
@@ -220,7 +219,6 @@ class _ServiceScreenState extends State<ServiceScreen> {
   Future<void> _share() async {
     _save();
     final messenger = ScaffoldMessenger.of(context);
-    final device = DeviceScope.of(context);
     final body = s.toShare();
     if ((body['items'] as List).isEmpty) {
       messenger.showSnackBar(
