@@ -4,12 +4,14 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#0a0604" />
-    <meta name="description" content="Branded 4 Life: a free study Bible, in your browser and on Android. Nobody should have to pay to learn about God." />
+    <meta name="description" content="Branded 4 Life is a free study Bible for your browser and Android, with no ads: 232 books, a guide to each, maps, and the Hebrew, Aramaic and Greek under every verse." />
     <link rel="canonical" href="https://branded4life.net/" />
     <link rel="alternate" hreflang="en" href="https://branded4life.net/" />
     <link rel="alternate" hreflang="es" href="https://branded4life.net/es" />
+    <link rel="alternate" hreflang="de" href="https://branded4life.net/de" />
+    <link rel="alternate" hreflang="fr" href="https://branded4life.net/fr" />
     <link rel="alternate" hreflang="x-default" href="https://branded4life.net/" />
-    <title>Branded 4 Life</title>
+    <title>Branded 4 Life Study Bible: free, with 232 books and the original languages</title>
     <meta property="og:title" content="Branded 4 Life Study Bible" />
     <meta property="og:description" content="Nobody should have to pay to learn about God. A free study Bible in your browser and on Android." />
     <meta property="og:image" content="https://branded4life.net/StudyBible/icons/social.jpg" />
@@ -18,12 +20,15 @@
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="/StudyBible/icons/favicon.png" type="image/png" />
     <link rel="apple-touch-icon" href="/StudyBible/icons/apple-touch-icon.png" />
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "Branded 4 Life", "alternateName": ["Branded4Life", "Branded 4 Life Study Bible"], "url": "https://branded4life.net/"}, {"@type": "Organization", "name": "Branded 4 Life", "url": "https://branded4life.net/", "logo": "https://branded4life.net/StudyBible/icons/icon-512.png", "email": "help@branded4life.net"}, {"@type": ["WebApplication", "MobileApplication"], "name": "Branded 4 Life Study Bible", "url": "https://branded4life.net/StudyBible/", "applicationCategory": "ReferenceApplication", "operatingSystem": "Any, Android", "browserRequirements": "Requires JavaScript", "downloadUrl": "https://branded4life.net/download/android", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "image": "https://branded4life.net/StudyBible/icons/social.jpg"}]}</script>
     <link rel="preload" as="image" href="/StudyBible/data/art/hero/092.webp" />
     <script>
-      if (location.pathname === '/' && /^es\b/i.test(navigator.language || '')) {
+      if (location.pathname === '/') {
         try {
+          const lang = (/^(es|de|fr)\b/i.exec(navigator.language || '') || [])[1];
           if (location.search === '?en') sessionStorage.setItem('b4l.front', 'en');
-          if (sessionStorage.getItem('b4l.front') !== 'en' && !['en', 'de', 'fr', 'it', 'vi'].includes(localStorage.getItem('b4l.lang'))) location.replace('/es');
+          const chosen = localStorage.getItem('b4l.lang');
+          if (lang && sessionStorage.getItem('b4l.front') !== 'en' && (!chosen || chosen === lang.toLowerCase())) location.replace('/' + lang.toLowerCase());
         } catch {}
       }
     </script>
@@ -160,11 +165,20 @@
 
       footer { border-top: 1px solid rgb(243 196 106 / 0.12); }
       footer .wrap { display: flex; align-items: center; flex-wrap: wrap; justify-content: space-between; gap: 16px; padding-top: 30px; padding-bottom: 40px; color: var(--dim); font-size: 0.92rem; }
-      footer .links { gap: 22px; }
+      footer .links { gap: 10px 22px; flex-wrap: wrap; }
+
+      .what { display: grid; gap: 14px; max-width: 820px; padding-block: clamp(56px, 10vh, 110px) 0; }
+      .what h2 { margin: 0; font-family: var(--serif); font-weight: 400; font-size: clamp(2rem, 4.4vw, 3.1rem); line-height: 1.06; letter-spacing: -0.02em; }
+      .what p { margin: 0; color: var(--mist); font-size: 1.12rem; line-height: 1.65; }
+      .what a { text-decoration: underline; text-underline-offset: 4px; }
+      .band h3 { margin: 28px 0 0; font-size: 1.05rem; color: var(--gold); font-weight: 400; }
+      .band ol { margin: 10px 0 0; padding-left: 1.3em; color: var(--mist); font-size: 1.02rem; line-height: 1.6; }
+      .band li + li { margin-top: 6px; }
+      .band code { overflow-wrap: anywhere; color: var(--ivory); }
       footer a { color: var(--mist); }
 
       @media (max-width: 860px) {
-        .links a:not(.keep) { display: none; }
+        .top .links a:not(.keep) { display: none; }
         .burger { display: flex; }
         .pillar { grid-template-columns: 1fr; }
         .pillar:nth-child(even) .pic { order: 0; }
@@ -230,6 +244,12 @@
         <div class="reveal"><b>0</b><span>price and ads</span></div>
       </section>
 
+      <section class="wrap what reveal" aria-labelledby="what-title">
+        <h2 id="what-title">What are the 232 books?</h2>
+        <p>The 66 books most Bibles have, the 15 of the Apocrypha, and 151 older writings from around them: 1 Enoch, Jubilees, the Apostolic Fathers, and early gospels, acts and letters.</p>
+        <p>Each one says plainly which Bibles include it, so you always know what you are reading. <a href="/StudyBible/guides">Who wrote each book, and when</a></p>
+      </section>
+
       <section class="wrap day" aria-labelledby="day-label">
         <span class="label" id="day-label">Verse of the day</span>
         <a id="verse" href="/StudyBible/" style="color: inherit">
@@ -270,8 +290,16 @@
           <div>
             <h2>The same Bible on your phone</h2>
             <p>Read and study in the Android app with no connection. It puts a verse on your home screen and reads aloud in the car. Sign in if you like, and your notes follow you between the app and this site.</p>
-            <p class="note">The app installs from the file; your phone may ask you to allow installs from your browser.</p>
+            <h3>Putting it on an Android phone</h3>
+            <ol>
+              <li>Tap Download for Android, and open the file when it is done.</li>
+              <li>Your phone may warn you, because the app comes straight from this site and not from a store. Allow installs from your browser.</li>
+              <li>Tap Install. You can turn that permission off again afterwards.</li>
+            </ol>
+            <h3>On an iPhone, iPad or computer</h3>
+            <p class="note">Open the study Bible in your browser, then choose Add to Home Screen or Install from the share button or the menu. To keep the books for when you have no connection, tap You, then Use it offline.</p>
             <p class="note">Not sure which file? The button works on every phone. To choose yourself: <a href="/download/android/arm64">newer phones (64-bit)</a>, <a href="/download/android/arm32">older phones (32-bit)</a> or <a href="/download/android">any phone (universal)</a>.</p>
+            <p class="note" id="check" hidden>To check the file is ours, compare its SHA-256 fingerprint: <code></code></p>
           </div>
           <div class="buttons">
             <a class="btn main" href="/download/android" data-app>Download for Android</a>
@@ -284,7 +312,7 @@
     <footer>
       <div class="wrap">
         <span>Branded 4 Life · free, with no ads</span>
-        <div class="links"><a href="/StudyBible/privacy">Privacy</a><a href="/StudyBible/terms">Terms</a><a href="/StudyBible/about">Sources and credits</a><a href="/es" lang="es" hreflang="es">Español</a></div>
+        <div class="links"><a href="/StudyBible/guides">Book guides</a><a href="/StudyBible/dictionary">Bible dictionary</a><a href="/StudyBible/privacy">Privacy</a><a href="/StudyBible/terms">Terms</a><a href="/StudyBible/about">Sources and credits</a><a href="/es" lang="es" hreflang="es">Español</a><a href="/de" lang="de" hreflang="de">Deutsch</a><a href="/fr" lang="fr" hreflang="fr">Français</a></div>
       </div>
     </footer>
 
@@ -298,11 +326,22 @@
         solid();
         addEventListener('scroll', solid, { passive: true });
 
+        // The fingerprint of the file the button gives.
+        let kind = 'any', prints = null;
+        const fingerprint = () => {
+          if (!prints || !prints[kind]) return;
+          const at = document.getElementById('check');
+          at.querySelector('code').textContent = prints[kind];
+          at.hidden = false;
+        };
+        fetch('/download/android/check').then((r) => (r.ok ? r.json() : null)).then((c) => { prints = c && c.sha256; fingerprint(); }).catch(() => {});
         // A phone that says it is 64-bit gets the smaller file made for it. One
         // that does not say gets the file that works on every phone.
         navigator.userAgentData?.getHighEntropyValues?.(['architecture', 'bitness']).then((is) => {
           if (is.platform !== 'Android' || is.architecture !== 'arm' || is.bitness !== '64') return;
           for (const a of document.querySelectorAll('a[data-app]')) a.href = '/download/android/arm64';
+          kind = 'arm64';
+          fingerprint();
         }).catch(() => {});
 
         // Phone menu.

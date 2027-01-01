@@ -408,7 +408,7 @@ void paintArt(Canvas canvas, ArtDesign design, {ui.Image? photo}) {
   final name = TextPainter(
     textDirection: TextDirection.ltr,
     text: TextSpan(
-      text: 'Branded 4 Life Study Bible',
+      text: 'Branded 4 Life · branded4life.net',
       style: TextStyle(
         fontFamily: 'Spectral',
         fontSize: 26,

@@ -5,6 +5,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { about, addressOf, openPages } from '../worker/names';
 import { isAppPage } from '../worker/routes';
+import { slug } from '../src/lib/slug';
 
 describe('search engines', () => {
   const pages = openPages();
@@ -29,5 +30,21 @@ describe('search engines', () => {
       const to = l.split(' ')[1];
       expect(to === '/StudyBible/' || isAppPage(to), l).toBe(true);
     }
+  });
+  const data = (p: string) => JSON.parse(readFileSync(join(__dirname, '..', 'public', 'data', p), 'utf8'));
+  it('each book has a guide at an address of its own, which is no other book’s code', () => {
+    const books = data('books.json') as { code: string; name: string }[];
+    const guides = data('guides.json') as Record<string, unknown>;
+    const ends = books.map((b) => slug(b.name));
+    expect(new Set(ends).size).toBe(books.length);
+    for (const b of books) {
+      expect(guides[b.code], b.code).toBeTruthy();
+      expect(isAppPage(`/StudyBible/guides/${slug(b.name)}`)).toBe(true);
+      const other = books.find((o) => o.code.toLowerCase() === slug(b.name));
+      if (other) expect(other.code).toBe(b.code);
+    }
+  });
+  it('each dictionary entry is found by the first letter of its address', () => {
+    for (const [term, , shard] of data('dict/terms.json') as string[][]) expect(slug(term)[0], term).toBe(shard);
   });
 });

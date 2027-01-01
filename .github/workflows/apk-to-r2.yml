@@ -50,7 +50,7 @@ jobs:
             echo "::notice::Release $tag has no APK."
             exit 0
           fi
-          have=$(npx wrangler r2 object get "$BUCKET/android/latest.json" --remote --pipe 2>/dev/null | jq -r '.tag + ":" + (.assetid | tostring)' 2>/dev/null || true)
+          have=$(npx wrangler r2 object get "$BUCKET/android/latest.json" --remote --pipe 2>/dev/null | jq -r 'if .sha256.any then .tag + ":" + (.assetid | tostring) else "" end' 2>/dev/null || true)
           # The tag alone is not enough: a rebuilt release can reuse a version number.
           if [ "$have" = "$tag:$assetid" ]; then
             echo "The website already has $tag."
@@ -58,11 +58,14 @@ jobs:
           fi
           npx wrangler r2 bucket create "$BUCKET" >/dev/null 2>&1 || true
           # The smaller APKs, one for each kind of phone (releases after 1.14.0 have them).
+          sums='{}'
           for kind in arm64-v8a armeabi-v7a; do
             rm -f kind.apk
             if gh release download "$tag" --repo "$GITHUB_REPOSITORY" --pattern "branded-4-life-$kind.apk" --output kind.apk; then
               npx wrangler r2 object put "$BUCKET/android/branded-4-life-$kind.apk" --remote --file kind.apk \
                 --content-type application/vnd.android.package-archive
+              name=arm64; [ "$kind" = armeabi-v7a ] && name=arm32
+              sums=$(jq -c --arg k "$name" --arg v "$(sha256sum kind.apk | cut -d' ' -f1)" '.[$k] = $v' <<< "$sums")
             else
               npx wrangler r2 object delete "$BUCKET/android/branded-4-life-$kind.apk" --remote || true
             fi
@@ -71,6 +74,8 @@ jobs:
           size=$(stat -c %s app.apk)
           npx wrangler r2 object put "$BUCKET/android/branded-4-life.apk" --remote --file app.apk \
             --content-type application/vnd.android.package-archive
-          printf '{"tag":"%s","asset":"%s","assetid":%s,"size":%s,"copied":"%s"}' "$tag" "$asset" "$assetid" "$size" "$(date -u +%FT%TZ)" > latest.json
+          # The website shows the SHA-256 beside the download (/download/android/check).
+          sums=$(jq -c --arg v "$(sha256sum app.apk | cut -d' ' -f1)" '.any = $v' <<< "$sums")
+          printf '{"tag":"%s","asset":"%s","assetid":%s,"size":%s,"copied":"%s","sha256":%s}' "$tag" "$asset" "$assetid" "$size" "$(date -u +%FT%TZ)" "$sums" > latest.json
           npx wrangler r2 object put "$BUCKET/android/latest.json" --remote --file latest.json --content-type application/json
           echo "### Copied $tag ($asset, $size bytes) to the website" >> "$GITHUB_STEP_SUMMARY"

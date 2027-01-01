@@ -2,7 +2,10 @@
   import { t as tr } from '../i18n/index.svelte';
   // Dictionary (lib/study/dictionary_screen.dart): Easton's and Smith's.
   import { dictionary, entryBody, type Entry } from '../search';
+  import { slug } from '../slug';
 
+  /** The end of /dictionary/<term>, for a link straight to one entry. */
+  let { opened: asked = null }: { opened?: string | null } = $props();
   let query = $state('');
   let entries: Entry[] = $state([]);
   let opened: Record<string, string> = $state({});
@@ -10,6 +13,16 @@
     const q = query;
     dictionary(q, 120).then((e) => {
       if (q === query) entries = e;
+    });
+  });
+  $effect(() => {
+    const want = asked?.toLowerCase();
+    if (!want) return;
+    dictionary(want[0], Infinity).then(async (all) => {
+      const found = all.filter((e) => slug(e.term) === want);
+      if (!found.length) return;
+      query = found[0].term;
+      for (const e of found) if (opened[key(e)] === undefined) await toggle(e);
     });
   });
   const key = (e: Entry) => `${e.source}|${e.term}`;

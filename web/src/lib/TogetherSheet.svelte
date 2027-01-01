@@ -9,6 +9,7 @@
   import { together, startRoom, joinRoom, leaveRoom, roomLink, myName, setMyName } from './together/together.svelte';
   import { RoomCodeError } from './together/code';
   import { makeShare } from './shares';
+  import Qr from './live/Qr.svelte';
 
   let { open = $bindable(false), place, books, go }: { open: boolean; place: Place; books: Book[]; go: (p: Place) => void } = $props();
 
@@ -17,6 +18,8 @@
   let typed = $state('');
   let problem = $state('');
   let copied = $state('');
+  /** The link as a square code, for people in the same room. */
+  let scan = $state('');
   const where = (b: number, c: number) => `${books.find((x) => x.id === b)?.name ?? ''} ${c}`;
 
   async function start() {
@@ -51,7 +54,7 @@
   }
   // Made ahead, so sending is still within the tap (share sheets need that).
   $effect(() => {
-    if (open && together.code && place) void link();
+    if (open && together.code && place) void link().then((l) => (scan = l));
   });
   async function send() {
     const url = await link();
@@ -102,6 +105,7 @@
       <button class="primary" onclick={send}>{copied === 'link' ? t('Link copied') : t('Send the link')}</button>
       <button class="plain" onclick={copyCode}>{copied === 'code' ? t('Copied') : t('Copy the code')}</button>
     </div>
+    {#if scan}<div class="qr"><Qr link={scan} label={t('Code to join')} /></div>{/if}
     <p class="quiet" role="status">
       {#if together.status === 'joining'}{t('Joining…')}
       {:else if together.status === 'lost'}{t('Connection lost. Trying again…')}
@@ -138,6 +142,7 @@
 <style>
   h2 { font-family: var(--heading-font), serif; color: var(--accent); margin: 0 0 var(--space-3); }
   .quiet { color: var(--muted); }
+  .qr { max-width: 200px; margin: var(--space-3) auto; }
   .small { font-size: 0.85rem; }
   .field { display: grid; gap: var(--space-1); margin: var(--space-3) 0; }
   .field span { font-size: 0.9rem; color: var(--muted); }

@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { expect, it } from 'vitest';
 // @ts-expect-error a build script without types
-import { spanish } from '../scripts/landing.mjs';
+import { translated } from '../scripts/landing.mjs';
 import { quoted, setLarge } from '../src/rooms/print/poster';
 
 const wide = (s: string) => s.length * 60;
@@ -21,11 +21,13 @@ it('quotes a verse that has quotation marks in it', () => {
   expect(quoted('And he said, “Come')).toBe('“And he said, Come”');
 });
 
-it('makes the Spanish front page from the English one', () => {
+it.each(['es', 'de', 'fr'])('makes the front page in %s from the English one', (lang) => {
   const page = readFileSync('landing/index.html', 'utf8');
-  const es = spanish(page, JSON.parse(readFileSync('scripts/landing.es.json', 'utf8'))) as string;
-  expect(es).toContain('<html lang="es">');
+  const out = translated(page, lang, JSON.parse(readFileSync(`scripts/landing.${lang}.json`, 'utf8'))) as string;
+  expect(out).toContain(`<html lang="${lang}">`);
+  expect(out).toContain(`<link rel="canonical" href="https://branded4life.net/${lang}" />`);
+  expect(out.match(/hreflang="en">English/g)).toHaveLength(3);
   // No sentence is left in English.
-  const body = es.slice(es.indexOf('<body'), es.indexOf('<script>', es.indexOf('<body')));
+  const body = out.slice(out.indexOf('<body'), out.indexOf('<script>', out.indexOf('<body')));
   expect(body).not.toMatch(/>[^<]*\b(the|your|with|every)\b[^<]*</);
 });

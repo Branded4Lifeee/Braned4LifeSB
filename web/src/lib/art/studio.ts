@@ -257,7 +257,7 @@ export async function paint(canvas: HTMLCanvasElement, d: Design): Promise<void>
   ctx.fillStyle = ink;
   ctx.font = `400 26px ${FACES.serif}`;
   ctx.textAlign = 'center';
-  ctx.fillText('Branded 4 Life Study Bible', W / 2, H - 70);
+  ctx.fillText('Branded 4 Life · branded4life.net', W / 2, H - 70);
   ctx.globalAlpha = 1;
 }
 

@@ -1,7 +1,7 @@
 {
   "words": [
-    ["Branded 4 Life: a free study Bible, in your browser and on Android. Nobody should have to pay to learn about God.", "Branded 4 Life: una Biblia de estudio gratis, en tu navegador y en Android. Nadie debería tener que pagar para aprender de Dios."],
-    ["<title>Branded 4 Life</title>", "<title>Branded 4 Life en español: una Biblia de estudio gratis</title>"],
+    ["Branded 4 Life is a free study Bible for your browser and Android, with no ads: 232 books, a guide to each, maps, and the Hebrew, Aramaic and Greek under every verse.", "Branded 4 Life es una Biblia de estudio gratis para tu navegador y Android, sin anuncios: 232 libros, una guía de cada uno, mapas, y el hebreo, el arameo y el griego debajo de cada versículo."],
+    ["<title>Branded 4 Life Study Bible: free, with 232 books and the original languages</title>", "<title>Branded 4 Life: Biblia de estudio gratis, con 232 libros y los idiomas originales</title>"],
     ["content=\"Branded 4 Life Study Bible\"", "content=\"Branded 4 Life, Biblia de estudio gratis\""],
     ["Nobody should have to pay to learn about God. A free study Bible in your browser and on Android.", "Nadie debería tener que pagar para aprender de Dios. Una Biblia de estudio gratis en tu navegador y en Android."],
     ["icons/social.jpg", "icons/social-es.jpg"],
@@ -41,7 +41,6 @@
     ["<strong>Pray</strong><small>Daily prayer, seasons, comfort", "<strong>Ora</strong><small>Oración diaria, temporadas, consuelo"],
     ["The same Bible on your phone", "La misma Biblia en tu teléfono"],
     ["Read and study in the Android app with no connection. It puts a verse on your home screen and reads aloud in the car. Sign in if you like, and your notes follow you between the app and this site.", "Lee y estudia en la app para Android sin conexión. Pone un versículo en tu pantalla de inicio y lee en voz alta en el auto. Si inicias sesión, tus notas te siguen entre la app y este sitio."],
-    ["The app installs from the file; your phone may ask you to allow installs from your browser.", "La app se instala desde el archivo; tu teléfono puede pedirte permiso para instalar desde el navegador."],
     ["Not sure which file? The button works on every phone. To choose yourself: ", "¿No sabes qué archivo? El botón sirve para todos los teléfonos. Para elegir tú: "],
     [">newer phones (64-bit)<", ">teléfonos nuevos (64 bits)<"],
     [">older phones (32-bit)</a> or ", ">teléfonos viejos (32 bits)</a> o "],
@@ -51,9 +50,23 @@
     ["free, with no ads", "gratis y sin anuncios"],
     [">Privacy</a>", ">Privacidad</a>"],
     [">Terms</a>", ">Condiciones</a>"],
-    [">Sources and credits</a>", ">Fuentes y créditos</a>"]
+    [">Sources and credits</a>", ">Fuentes y créditos</a>"],
+    [">What are the 232 books?<", ">¿Cuáles son los 232 libros?<"],
+    ["The 66 books most Bibles have, the 15 of the Apocrypha, and 151 older writings from around them: 1 Enoch, Jubilees, the Apostolic Fathers, and early gospels, acts and letters.", "Los 66 libros que tienen casi todas las Biblias, los 15 de los Apócrifos y 151 escritos antiguos de su entorno: 1 Enoc, Jubileos, los Padres Apostólicos, y evangelios, hechos y cartas de los primeros tiempos."],
+    ["Each one says plainly which Bibles include it, so you always know what you are reading.", "Cada uno dice con claridad qué Biblias lo incluyen, para que siempre sepas qué estás leyendo."],
+    [">Who wrote each book, and when<", ">Quién escribió cada libro, y cuándo<"],
+    [">Putting it on an Android phone<", ">Cómo ponerla en un teléfono Android<"],
+    ["Tap Download for Android, and open the file when it is done.", "Toca Descargar para Android y abre el archivo cuando termine."],
+    ["Your phone may warn you, because the app comes straight from this site and not from a store. Allow installs from your browser.", "Tu teléfono puede mostrar un aviso, porque la app viene directamente de este sitio y no de una tienda. Permite instalar desde tu navegador."],
+    ["Tap Install. You can turn that permission off again afterwards.", "Toca Instalar. Después puedes volver a quitar ese permiso."],
+    [">On an iPhone, iPad or computer<", ">En un iPhone, iPad o computadora<"],
+    ["Open the study Bible in your browser, then choose Add to Home Screen or Install from the share button or the menu. To keep the books for when you have no connection, tap You, then Use it offline.", "Abre la Biblia de estudio en tu navegador y elige Añadir a pantalla de inicio o Instalar, en el botón de compartir o en el menú. Para tener los libros cuando no haya conexión, toca Tú y luego Úsalo sin conexión."],
+    ["To check the file is ours, compare its SHA-256 fingerprint: ", "Para comprobar que el archivo es nuestro, compara su huella SHA-256: "],
+    [">Book guides</a>", ">Guías de los libros</a>"],
+    [">Bible dictionary</a>", ">Diccionario bíblico</a>"]
   ],
   "head": "Nadie debería tener que pagar para aprender de Dios.",
+  "english": "This page in English",
   "verses": [
     ["Jehová es mi pastor; nada me faltará.", "Salmo 23:1", "psa/23/1"],
     ["Porque de tal manera amó Dios al mundo, que ha dado á su Hijo unigénito, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna.", "Juan 3:16", "jhn/3/16"],

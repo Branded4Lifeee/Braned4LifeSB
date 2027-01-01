@@ -59,10 +59,10 @@
   let menu = $state(false);
   let searchFor = $state('');
   let failed = $state(false);
-  // The welcome tour waits while someone is reading the privacy notice, the
-  // terms or the credits, or is on a page for a hard moment (/now), so a first visit to those pages shows the page.
-  const READING_ONLY = /^\/(privacy|terms|about|(now|live|life|home|sober|heart|dads|easy|giveout|wear|parish|tongues|riders|giveback)(\/.*)?)\/?$/;
-  let touring = $state((() => { try { if (inApp) return false; return localStorage.getItem('b4l.tour') === 'again' || (!READING_ONLY.test(local(location.pathname)) && !localStorage.getItem('b4l.toured') && !localStorage.getItem('b4l.settings')); } catch { return false; } })());
+  // The welcome tour is for the front of the study Bible. Someone who came by a
+  // link or a search, to a verse, a guide or any other page, sees that page first.
+  const FRONT = /^\/?(today\/?)?$/;
+  let touring = $state((() => { try { if (inApp) return false; return localStorage.getItem('b4l.tour') === 'again' || (FRONT.test(local(location.pathname)) && !localStorage.getItem('b4l.toured') && !localStorage.getItem('b4l.settings')); } catch { return false; } })());
   // a study sent as a link: /mine#b4l-study:... (or any address with
   // that hash). A /s/ link to a list, notes or a plan comes here as #s=<id>.
   const sent = decodeURIComponent(location.hash.slice(1));
@@ -89,7 +89,7 @@
   let pathRoute = $state(pathAt(location.pathname));
   /** The item open in a view that has one: a place on the map, a chart. */
   const subAt = (path: string) => {
-    const m = /^\/(?:today|settings|explore|maps|charts|kinds|compare|retold|guides|topics|articles|learn|aramaic|stories|prayerbook|group|sermons|shared|packs|studies|church|now|discover|listen|page|games|live|world|life|home|daily|sight|make|sober|heart|dads|easy|giveout|wear|parish|tongues|riders|giveback|onair)\/([^/]+)/.exec(local(path))?.[1];
+    const m = /^\/(?:today|settings|explore|maps|charts|kinds|compare|retold|guides|topics|dictionary|articles|learn|aramaic|stories|prayerbook|group|sermons|shared|packs|studies|church|now|discover|listen|page|games|live|world|life|home|daily|sight|make|sober|heart|dads|easy|giveout|wear|parish|tongues|riders|giveback|onair)\/([^/]+)/.exec(local(path))?.[1];
     return m ? decodeURIComponent(m) : null;
   };
   let subKey: string | null = $state(easyStart || subAt(location.pathname));
@@ -584,7 +584,7 @@
     {:else if view === 'packs'}
       {#await import('./lib/Packs.svelte') then { default: Packs }}<Packs {books} go={(p) => go(p, 'pick')} opened={subKey} onopen={(k) => openSub('packs', k)} openPlan={(k) => openPlan(k)} openTheme={(id) => { themeNow = true; openSub('topics', String(id)); }} openMemory={() => show('memory')} />{/await}
     {:else if view === 'dictionary'}
-      {#await import('./lib/study/Dictionary.svelte') then { default: Dictionary }}<Dictionary />{/await}
+      {#await import('./lib/study/Dictionary.svelte') then { default: Dictionary }}<Dictionary opened={subKey} />{/await}
     {:else if view === 'articles'}
       {#await import('./lib/study/Articles.svelte') then { default: Articles }}<Articles {books} go={(p) => go(p, 'pick')} opened={subKey} onopen={(k) => openSub('articles', k)} openChart={(id) => openSub('charts', id)} />{/await}
     {:else if view === 'library'}

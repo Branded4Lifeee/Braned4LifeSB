@@ -212,7 +212,7 @@ const WHAT: Record<Kind, string> = {
  * The page a /s/<id> link opens: its title and a preview card for message
  * apps, then straight on to the study Bible, keeping anything after the #.
  */
-export async function sharePage(request: Request, id: string, env: Env): Promise<Response> {
+export async function sharePage(request: Request, id: string, env: Env, picture?: (book: number, chapter: number) => Promise<string>): Promise<Response> {
   const url = new URL(request.url);
   if (!SHARE_ID.test(id)) return new Response('Not found', { status: 404 });
   const o = await env.FILES.get(`shares/${id}.json`);
@@ -220,7 +220,9 @@ export async function sharePage(request: Request, id: string, env: Env): Promise
   const title = s ? s.title : 'Nothing is shared at this link';
   const description = s ? `${WHAT[s.kind]} on the Branded 4 Life Study Bible, free for everyone.` : 'It may have been taken down by the person who shared it.';
   const to = `/StudyBible/shared/${id}`;
-  const image = `${secure(url.origin)}/StudyBible/icons/social.jpg`;
+  // An invitation to read shows the picture of the chapter it opens.
+  const place = s?.kind === 'friend' ? (s.body as { book?: unknown; chapter?: unknown } | null) : null;
+  const image = place && picture && Number.isInteger(place.book) ? await picture(place.book as number, Number(place.chapter) || 1) : `${secure(url.origin)}/StudyBible/icons/social.jpg`;
   const html = `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)} · Branded 4 Life</title>
 <meta name="description" content="${esc(description)}">

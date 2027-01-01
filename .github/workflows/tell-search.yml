@@ -1,0 +1,27 @@
+name: Tell search engines
+
+# Tells Bing and the engines that share its list which kinds of page are new or
+# changed (web/scripts/tell-search.mjs). Run by hand after publishing them;
+# sending pages that did not change is frowned on. Google reads the site map.
+
+on:
+  workflow_dispatch:
+    inputs:
+      kinds:
+        description: 'Kinds of page: pages guides dictionary chapters'
+        default: 'pages guides'
+
+permissions:
+  contents: read
+
+jobs:
+  tell:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - env:
+          KINDS: ${{ inputs.kinds }}
+        run: node web/scripts/tell-search.mjs $KINDS

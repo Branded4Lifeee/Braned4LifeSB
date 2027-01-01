@@ -4,6 +4,7 @@
   import { load, verseText, type Book } from '../data';
   import type { Place } from '../settings.svelte';
   import { intro as tyndaleIntro, introFacts, TYNDALE_CREDIT, type BookIntro } from '../tyndale';
+  import { slug } from '../slug';
   import TyndaleText from '../TyndaleText.svelte';
 
   let { books, go, opened = null, onopen }: { books: Book[]; go: (p: Place) => void; opened?: string | null; onopen: (k: string | null) => void } = $props();
@@ -11,7 +12,7 @@
   let guides: Record<string, Guide> = $state({});
   load<Record<string, Guide>>('guides.json').then((g) => (guides = g));
   let query = $state('');
-  const book = $derived(books.find((b) => b.code === opened) ?? null);
+  const book = $derived(books.find((b) => b.code.toLowerCase() === opened?.toLowerCase() || slug(b.name) === opened?.toLowerCase()) ?? null);
   const guide = $derived(book ? (guides[book.code] ?? null) : null);
   let texts: string[] = $state([]);
   let full: BookIntro | null = $state(null);
@@ -82,7 +83,7 @@
     {#each sections as section}
       <h2>{section}</h2>
       {#each shown.filter((b) => b.section === section) as b, i (b.id)}
-        <button class="row" style="--i: {i}" onclick={() => onopen(b.code)}><strong>{b.name}</strong><span>{b.intro || b.date}</span></button>
+        <button class="row" style="--i: {i}" onclick={() => onopen(slug(b.name))}><strong>{b.name}</strong><span>{b.intro || b.date}</span></button>
       {/each}
     {/each}
   {/if}

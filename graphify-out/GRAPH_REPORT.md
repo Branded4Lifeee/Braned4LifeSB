@@ -1,31 +1,31 @@
-# Graph Report - Gecko-Bible  (2026-12-27)
+# Graph Report - Gecko-Bible  (2027-01-01)
 
 ## Corpus Check
-- 2082 files · ~3,471,978 words
+- 2090 files · ~3,479,226 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 388 file(s) not represented in the graph (top: .xml 275, .gz 22, .ttf 20)
+- Unclassified: 390 file(s) not represented in the graph (top: .xml 275, .gz 22, .ttf 20)
 
 ## Summary
-- 27378 nodes · 53612 edges · 569 communities (508 shown, 61 thin omitted)
-- Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 1405 edges (avg confidence: 0.85)
+- 27393 nodes · 53684 edges · 579 communities (516 shown, 63 thin omitted)
+- Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 1389 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `00af4f55`
+- Built from commit: `c8757623`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
-- scenery.dart
+- static const
 - Today.svelte
-- books
+- Sermons.svelte
 - shell.dart
 - year_story.dart
 - siege/studio.ts
-- living_panel.dart
-- package:flutter_test/flutter_test.dart
+- Passage
+- dart:io
 - siege/index.ts
-- church_screen.dart
+- together_test.dart
 - Studies.svelte
 - Pack.svelte
 - settings.dart
@@ -34,8 +34,8 @@
 - updates.dart
 - re
 - isoDay
-- lib/Mine.svelte
-- sea
+- App.svelte
+- ark.ts
 - reader_screen.dart
 - messages_api.dart
 - AccountPanel.svelte
@@ -47,28 +47,28 @@
 - make_widgets.py
 - siege_service.dart
 - account_service.dart
-- poster.ts
-- keep
+- Coin.svelte
+- named
 - player.dart
-- House.svelte
+- Bridge.svelte
 - Recap.svelte
 - church_year.dart
 - page/page.dart
 - verse_picture.dart
-- index.svelte.ts
+- Book
 - moments.dart
-- home.dart
-- sync.svelte.ts
-- book_picker.dart
-- dads.ts
 - stage.dart
+- sync.svelte.ts
+- poster.ts
+- dads.ts
+- ../settings.dart
 - Reader.svelte
 - shelves/page.dart
 - siege_brain.dart
 - art_studio.dart
 - siege_screen.dart
 - prayerbook.dart
-- api.ts
+- t
 - Changelog
 - search_screen.dart
 - Branded 4 Life Study Bible handoff
@@ -76,15 +76,15 @@
 - user_data.dart
 - env
 - study_share.dart
-- ../settings.dart
-- numpy
+- tour.dart
+- mix.py
 - voice_test.dart
 - import_josephus.py
 - bcp_print.py
 - journey_screen.dart
 - calendar.dart
 - sermons_screen.dart
-- part-rolldown-runtime-BeOu8PzR.js
+- part-Ref-DtfPNhFf.js
 - make_sounds.py
 - Widgets.kt
 - conversation_screen.dart
@@ -92,77 +92,77 @@
 - home_widgets.dart
 - Begin.svelte
 - Memory.svelte
-- Jericho.svelte
+- Lie.svelte
 - arc_data.dart
-- Ref.svelte
+- Paper.svelte
 - call_screen.dart
-- scroll_view.dart
+- media_widgets.dart
 - sync_code.dart
-- String?
+- picture.dart
 - backup.ts
 - mark_bar.dart
 - group_chat_screen.dart
 - feasts.ts
 - letter_course.dart
-- siege-ask.test.ts
-- D1Database
-- telling.dart
-- check_site.py
-- Today.svelte
+- os
+- OnAir
+- voice_store.dart
+- sys
+- Paths.svelte
 - person_profile.dart
 - greek_sound.dart
-- saving
+- Learn.svelte
 - with
 - stories_screen.dart
 - journeys.dart
 - Phases
 - Search.svelte
 - gravel.dart
-- tools.ts
+- live_page.dart
 - paths_content.dart
 - told_pages.dart
 - Manna.svelte
 - _
 - topics.dart
 - radio_test.dart
-- t
-- meaning.dart
-- dart:math
+- h
+- journal.dart
+- my_studies.dart
 - Connections.svelte
 - dependencies
-- part-sheets.svelte-EjgT7d3F.js
+- part-sheets.svelte-BI-TcJte.js
 - ArtStudio.svelte
-- gallery_screen.dart
+- build_page.py
 - listen_pages.dart
-- keep.test.ts
+- webm.ts
 - things.ts
-- plans_screen.dart
+- today_screen.dart
 - build_web_data.py
 - lyric_text.dart
-- pdf.ts
+- plain.ts
 - prayer_journal_screen.dart
 - siege_courses.dart
 - siege_more_test.dart
 - Wall.svelte
 - apk-to-r2.yml
 - siege_engine.dart
-- part-poster-BacHHgxD.js
-- package:flutter/foundation.dart
+- part-poster-B2cH6rdf.js
+- dart:convert
 - Passkeys.kt
 - Playback
 - picture_palette.dart
-- learn_screen.dart
+- Flyer.svelte
 - tyndale_text.dart
 - Testing Branded 4 Life Study Bible
 - Crew.svelte
-- extras.ts
+- call
 - StatelessWidget
 - Window
 - Desk.svelte
 - theme.dart
 - messages_screen.dart
 - Maps.svelte
-- doors.ts
+- Call.svelte
 - siege_answer.dart
 - daily_light.dart
 - study_repository.dart
@@ -170,55 +170,55 @@
 - grammar.dart
 - Clips.kt
 - render_widget_looks.py
-- part-Recorder-BW4lICzW.js
-- Quizmaker.svelte
+- part-Recorder-DLFunW5w.js
+- sheets.svelte.ts
 - problems.dart
 - sermon_presenter.dart
 - worker/shares.ts
-- import_writings.py
+- Ink.svelte
 - backup.dart
 - shelf_room.dart
-- timeline_screen.dart
+- tv/Play.svelte
 - station.dart
 - sync_service.dart
 - audio.dart
 - voice/voices.dart
 - Courses.svelte
-- threads.ts
+- locale
 - gzip
 - films/kit.ts
 - Source report: 19 additional texts
 - build_charts.py
 - manifest.json
 - memory_screen.dart
-- roomstate.ts
+- push.ts
 - streak.dart
-- ShareProvider
+- File
 - listen.svelte.ts
-- at
+- Siege.svelte
 - Push.kt
-- dart:async
+- radio_screen.dart
 - page-away.js
 - chapter_map.dart
-- dart:convert
+- daily_test.dart
 - grammar.ts
-- brain.ts
+- brainGL.ts
 - games/kit.ts
 - studybible/MainActivity.kt
 - env
-- part-heart-Cy1OIyXS.js
-- paths_screen.dart
+- ref_part_host_cllxj_30_js
+- vault.dart
 - guide.dart
-- svelte
-- Tonight.svelte
+- Bigscreen.svelte
+- Recorder.svelte
 - Callback
 - keep
 - g/rooms.ts
-- word_screen.dart
+- pronounce.dart
 - person.dart
 - listen_screen.dart
 - share_links.dart
-- at
+- Messages.svelte
 - page-wall.js
 - Cleanup-releases.yml
 - rooms_page.dart
@@ -227,7 +227,7 @@
 - build_topics.py
 - Paintings.svelte
 - siege_map.dart
-- part-aloud-BgBZLKSG.js
+- part-aloud-Celh96F5.js
 - listening.dart
 - build_rooms.py
 - kids_home.dart
@@ -236,7 +236,7 @@
 - update_views.dart
 - Check.svelte
 - build_tyndale.py
-- today_screen.dart
+- clip.dart
 - carousel.dart
 - device.dart
 - story_data.dart
@@ -244,7 +244,7 @@
 - station/index.ts
 - sling
 - part-keep.svelte-a8ErnAvb.js
-- push.ts
+- Road groups
 - siege_see.dart
 - study_pdf.dart
 - siege_pages.dart
@@ -262,11 +262,11 @@
 - GroupPanel.svelte
 - cover_screen.dart
 - variants.dart
-- package.json
+- dependencies
 - Optional accounts, share links and talking in groups: design
-- part-sober-CvxpyO7K.js
-- page-deed.js
-- keep
+- part-sober-B50fL2ct.js
+- page-begin.js
+- Onebutton.svelte
 - load_bible
 - inside/lib/main.dart
 - steps
@@ -277,36 +277,36 @@
 - Roar.svelte
 - web_screen.dart
 - ref_part_msg_durml7mp_js
-- build_prayerbook.py
+- Quizmaker.svelte
 - compilerOptions
 - README.md
-- cards.dart
+- List
 - clean.dart
 - helplines.dart
 - Near.svelte
 - _
 - RoomSenses.kt
-- atlas_screen.dart
+- woodsy_test.dart
 - Feature list build (started 2026-12-15)
-- App.svelte
+- svelte
 - voices
-- Pulse.svelte
+- daily_prayer_screen.dart
 - group_chat.dart
-- share_study.dart
-- page-mynotes.js
+- your_year_screen.dart
+- siege_lite.dart
 - steps
 - siege_study.dart
 - voice_sheet.dart
 - word_diff.dart
-- .prepare
+- media.ts
 - path_builder.dart
 - Store listing
-- part-Passed-BqSXjdFM.js
+- LetterCourse.svelte
 - retold.dart
 - bible.dart
 - siege_talk.dart
 - lib/look.dart
-- Ref.svelte
+- rooms/host.ts
 - worker/groups.ts
 - kinds.dart
 - Signing key
@@ -315,15 +315,15 @@
 - Sounds.kt
 - peshitta.dart
 - PlanBuilder.svelte
-- pulpit.svelte.ts
+- msg
 - analysis_options.yaml
 - sections.dart
 - background.js
 - popup.js
-- build_db.py
-- PersonProfile.svelte
-- Prayer.svelte
-- List
+- build_writings.py
+- data.ts
+- messages.svelte.ts
+- group_plans.dart
 - verses.ts
 - Book dates
 - page-films.js
@@ -335,46 +335,46 @@
 - daily_verses.dart
 - steps
 - greek_marks.dart
-- Packs.svelte
-- sky.dart
+- offline/extras.dart
+- Streetcards.svelte
 - HELPLINES.md
 - page-onebutton.js
-- static const
+- daily_light_screen.dart
 - care.ts
-- dart:io
+- offline_extras_test.dart
 - page-remembered.js
-- page-pack.js
+- part-road-Q7FLA-dA.js
 - AGENTS.md
 - Android build: committed android/ folder (2026-12-15)
 - page-english.js
 - Week.svelte
 - sea
 - siege_spar.dart
-- startGravel
+- film.ts
 - _
 - tracks.py
 - fakeD1
 - steps
-- aramaic_screen.dart
-- page-begin.js
+- tell-search.yml
+- page-bigscreen.js
 - Campfire.svelte
 - part-lamejs-DpQffR-J.js
-- TvActivity.kt
+- PorchWidget.kt
 - package:flutter/material.dart
 - hand_over.dart
 - Hear.svelte
-- pairs.dart
+- report_sheet.dart
 - Chords.svelte
 - App vs website: layout and feature gaps (v1.7.5, 2026-12-16)
-- together.test.ts
+- TogetherSheet.svelte
 - open_book.dart
 - list.ts
 - inside/MainActivity.kt
 - Mynotes.svelte
-- Daybreak.svelte
+- report.svelte.ts
 - compare.yml
 - page-draw.js
-- brand.py
+- make_site_art.py
 - Serving.svelte
 - JourneyPlayer.svelte
 - siege/memory.ts
@@ -382,32 +382,32 @@
 - lines
 - steps
 - spoken.dart
-- variants_screen.dart
+- omitted_note.dart
 - steps
-- PrayerBook.svelte
-- sounds.dart
-- restoreBackup
-- lib/Doors.svelte
+- Prayer.svelte
+- Coloring.svelte
+- Then.svelte
+- car.dart
 - inside/pubspec.yaml
 - layout.dart
 - Sky.svelte
 - content.js
 - store.ts
-- Desk.svelte
+- tongue.svelte.ts
 - page/look.dart
-- Walk.svelte
+- Stand.svelte
 - inputs
 - test/nav.dart
 - Quick wins (phase 1 of the owner's ideas list)
 - A smarter page (phase 3 of the owner's ideas list)
-- siege-voice.test.ts
+- gravel.worker.ts
 - Aloud.svelte
 - ears.ts
 - steps
-- h
+- sea.ts
 - v
-- Print.svelte
-- bool get
+- gravel_maker.dart
+- scripture_ref.dart
 - read.dart
 - klove.dart
 - games/letters.ts
@@ -421,20 +421,20 @@
 - People beside you (phase 11 of the ideas list)
 - meaning.ts
 - Sight and sound (phase 13 of the owner's ideas list)
-- scenes.dart
+- sync_screen.dart
 - words.d.ts
 - Tap.svelte
 - scripts
 - Log.svelte
 - rooms/Rooms.svelte
-- dictionary_screen.dart
-- devDependencies
+- brain.ts
+- package.json
 - steps
-- Homebound.svelte
+- Sendbible.svelte
 - _
 - wall.ts
 - Live together (phase 6 of the ideas list)
-- sheets
+- Prayerdesk.svelte
 - Pt
 - State
 - steps
@@ -445,121 +445,131 @@
 - json
 - Rooms (phases 7 and 8 of the owner's ideas list)
 - Films.svelte
-- account.ts
+- worker/index.ts
 - chapter
 - Arena
 - Captain.svelte
-- downloads.dart
+- flashcards.dart
 - siege-job.test.ts
 - AccountServer
 - env
 - PasskeyDevice
-- Tour.svelte
+- index.svelte.ts
 - dart_value
 - export_daily
 - rn
 - Make it and keep it (phase 14)
 - pictures.dart
-- calendar_kinds_test.dart
+- stories_test.dart
 - Golive.svelte
 - Working now
 - share.ts
-- siege_tools.dart
+- build_apocrypha_greek.py
 - on-the-air.yml
 - SOBER.md
-- profile.ts
+- Tide.svelte
 - backdrop.dart
 - Gone.svelte
 - web.yml
 - AppDelegate
 - Ownrally.svelte
-- package:flutter/material.dart
+- package:flutter_test/flutter_test.dart
 - The screening room
-- jericho
+- Shirt.svelte
 - Known issues
 - o
-- daily
+- games_test.dart
 - dart:ui
 - ThankYou.svelte
 - journeys.ts
 - The next 100 ideas, in 10 phases
-- Guides.svelte
+- voice/sounds.ts
 - WalkPray.svelte
 - page-then.js
-- maps_screen.dart
+- Services.svelte
 - page-scenes.js
 - voice.dart
-- room_test.dart
+- memory_typed_test.dart
 - lib/keep.dart
-- make_widget_art.py
+- Court.svelte
 - DADS.md
-- worker/index.ts
-- Timeline.svelte
+- seo.ts
+- Walk.svelte
 - Branded 4 Life Inside (I15): prisons and recovery houses
-- tyndale.ts
-- widget_look.dart
-- Altar.svelte
+- peshitta_screen.dart
+- looks_screen.dart
+- support_card_test.dart
 - publish
 - build.yml
-- shelves_small_test.dart
+- sync_wrap.dart
 - Phase 15: Everywhere
-- heartbeat.dart
-- Bells.svelte
+- games.test.ts
+- put
 - Radio Branded
 - page-campfire.js
 - d
 - films.ts
-- widthOf
+- BrainRenderer
 - SosWidget.kt
 - Spanish
-- CallRoom
-- Temples.svelte
+- return
+- my_studies_test.dart
 - ref_node_fs
 - Give back
 - l
-- vitest
+- kids.ts
 - virtual.d.ts
 - vn
-- String? get
-- room.svelte.ts
+- Vault.svelte
+- original_speech.dart
 - The complete build plan, stage by stage
 - uri
-- sync.ts
-- Working log (keep this current)
+- Whatwas.svelte
+- siege-brain.test.ts
 - t
 - page-walkpray.js
-- writePdf
-- path.ts
-- lite.ts
+- voice.ts
+- refs.dart
+- guide_content.dart
 - rows.dart
 - steps
-- meaning.ts
+- reveal_words.dart
 - CARE.md
 - TOUR.md
-- siege/devotional.ts
-- setup
-- FilmData
-- mini_player.dart
-- readFont
+- prayerbook_test.dart
+- Bookshelf.svelte
+- RingBanner.svelte
+- files
+- Shelter.svelte
 - Coins
 - D1Statement
-- add
-- tyndale.test.ts
+- readWall
+- Mind
 - SiegeServer
-- make_site_data.py
-- RoomLine
+- Voicemsg.svelte
+- cat
 - publish
 - with
 - Heartbeat.svelte
 - changed
 - CutBorder
+- Sound (phase 2 of the owner's ideas list)
+- VoiceRecord.svelte
+- variants_test.dart
 - LaunchImage.imageset/README.md
+- page-plain.js
+- tracts
 - IPHONE.md
-- giveback.ts
+- Sign-up sheets
+- palabra
+- @visibleForTesting
+- LiveWindow
 - vite.config.ts
 - siege/daily.ts
-- DevotionalFiles
-- Member
+- EngineWindow
+- Provider
+- MessagesApi
+- ArtStudioScreen
 
 ## God Nodes (most connected - your core abstractions)
 1. `t()` - 851 edges
@@ -574,45 +584,53 @@
 10. `Place` - 124 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `2026-12-15: Siege` --references--> `stageOf()`  [INFERRED]
-  notes/HANDOFF.md → web/src/lib/siege/brain.ts
 - `New in 0.31.0` --references--> `chaptersSeen()`  [INFERRED]
   notes/HANDOFF.md → web/src/lib/seen.ts
 - `The look and where things live` --references--> `goTo()`  [INFERRED]
   notes/HANDOFF.md → web/src/lib/live/Desk.svelte
-- `Things said a line at a time` --references--> `Teller`  [INFERRED]
-  notes/SOUND.md → web/src/lib/sound/told.svelte.ts
-- `Ko-fi gifts unlock on their own` --references--> `claimGifts()`  [INFERRED]
-  notes/SIEGE.md → web/worker/siege/kofi.ts
+- `Where things are` --references--> `gather()`  [INFERRED]
+  notes/COINS.md → web/src/games/run/coins.ts
+- `The Listen room` --references--> `startSession()`  [INFERRED]
+  notes/SOUND.md → web/src/lib/listen.svelte.ts
+- `History holds sermon plans` --references--> `rememberPlan()`  [INFERRED]
+  notes/SIEGE.md → web/src/lib/siege/siege.svelte.ts
 
 ## Import Cycles
-- 2-file cycle: `web/worker/account.ts -> web/worker/vault.ts -> web/worker/account.ts`
-- 2-file cycle: `web/worker/account.ts -> web/worker/messages.ts -> web/worker/account.ts`
-- 2-file cycle: `web/worker/account.ts -> web/worker/things.ts -> web/worker/account.ts`
 - 2-file cycle: `web/worker/account.ts -> web/worker/coins.ts -> web/worker/account.ts`
+- 2-file cycle: `web/worker/account.ts -> web/worker/messages.ts -> web/worker/account.ts`
 - 2-file cycle: `web/worker/account.ts -> web/worker/oauth.ts -> web/worker/account.ts`
 - 2-file cycle: `web/worker/account.ts -> web/worker/push.ts -> web/worker/account.ts`
+- 2-file cycle: `web/worker/account.ts -> web/worker/things.ts -> web/worker/account.ts`
+- 2-file cycle: `web/worker/account.ts -> web/worker/vault.ts -> web/worker/account.ts`
 - 3-file cycle: `web/worker/account.ts -> web/worker/things.ts -> web/worker/push.ts -> web/worker/account.ts`
 - 3-file cycle: `web/worker/account.ts -> web/worker/messages.ts -> web/worker/push.ts -> web/worker/account.ts`
 - 3-file cycle: `web/worker/siege/mind.ts -> web/worker/siege/model.ts -> web/worker/siege/threads.ts -> web/worker/siege/mind.ts`
 
-## Communities (569 total, 61 thin omitted)
+## Communities (579 total, 63 thin omitted)
 
-### Community 0 - "scenery.dart"
-Cohesion: 0.04
-Nodes (50): _RowPainter, _FlyingBook, _PagePainter, _OverPainter, _ShelfPainter, _WallPainter, _Chart, _Span (+42 more)
+### Community 0 - "static const"
+Cohesion: 0.01
+Nodes (197): AboutScreen, build, _credits, build, centre, color, ConnectScreen, _ConnectScreenState (+189 more)
 
 ### Community 1 - "Today.svelte"
-Cohesion: 0.04
-Nodes (81): groupIdFrom(), all(), { books, go }, finished, noted, opened, read, readIn() (+73 more)
+Cohesion: 0.03
+Nodes (125): fake-indexeddb, daily(), pick(), today(), groupIdFrom(), refresh(), {
+    books,
+    go,
+    opened = null,
+    onopen,
+    openPlan,
+    openTheme,
+    openMemory,
+  }, busy (+117 more)
 
-### Community 2 - "books"
+### Community 2 - "Sermons.svelte"
 Cohesion: 0.02
-Nodes (199): Open decisions, Today and reader in five languages (1.1.0), Done, add(), blankItem(), { books, go, opened = null, onopen, openLive }, changed(), copied (+191 more)
+Nodes (157): Open decisions, Today and reader in five languages (1.1.0), Done, add(), blankItem(), { books, go, opened = null, onopen, openLive }, changed(), copied (+149 more)
 
 ### Community 3 - "shell.dart"
 Cohesion: 0.01
-Nodes (161): build, audio, B4LStudyBibleApp, build, device, homeWidgets, appBuild, AppInfoScreen (+153 more)
+Nodes (151): audio, B4LStudyBibleApp, build, device, homeWidgets, appBuild, AppInfoScreen, appVersion (+143 more)
 
 ### Community 4 - "year_story.dart"
 Cohesion: 0.04
@@ -622,29 +640,29 @@ Nodes (46): _at, bars, best, build, canvas, _card, _clock, createState (+38 more
 Cohesion: 0.07
 Nodes (54): TRIAL, LIMITS, studioAsk(), Confessed, confessedNote(), Course, CourseBody, CourseDay (+46 more)
 
-### Community 6 - "living_panel.dart"
-Cohesion: 0.04
-Nodes (40): build, _choose, _commentary, _contents, createState, didUpdateWidget, _hebrew, label (+32 more)
+### Community 6 - "Passage"
+Cohesion: 0.01
+Nodes (160): DictionaryEntry, _Word, _WordState, book, BookGuideScreen, _BookGuideScreenState, build, createState (+152 more)
 
-### Community 7 - "package:flutter_test/flutter_test.dart"
-Cohesion: 0.02
-Nodes (103): BibleRepository, Charts, DailyLight, Quotes, ReadingPlan, HeatLayout, main, repository (+95 more)
+### Community 7 - "dart:io"
+Cohesion: 0.03
+Nodes (38): DailyLight, _ask, channel, Push, register, session, showing, stop (+30 more)
 
 ### Community 8 - "siege/index.ts"
-Cohesion: 0.05
-Nodes (99): Finishing without the page, Threads and the brain, FADES, call(), tierOf(), lastVerses(), checkAdmin(), checkOpen() (+91 more)
-
-### Community 9 - "church_screen.dart"
 Cohesion: 0.02
-Nodes (75): ChurchScreen, _ChurchScreenState, createState, d, dispose, _fields, first, _icons (+67 more)
+Nodes (199): Courses, Weigh it in Scripture and argue with me (phase 9: B13, B2, B9), Finishing without the page, Follow-up chips (2026-12-15), History holds sermon plans, How Siege describes itself, Rules every step keeps, Siege, Siege lite and offline Siege (+191 more)
+
+### Community 9 - "together_test.dart"
+Cohesion: 0.03
+Nodes (53): VerseTile, api, drop, _ends, fetch, _files, _folder, host (+45 more)
 
 ### Community 10 - "Studies.svelte"
 Cohesion: 0.03
-Nodes (133): share(), books(), { books, onopen }, items, load(), loading, more, problem (+125 more)
+Nodes (114): share(), { books, onopen }, items, load(), loading, more, problem, q (+106 more)
 
 ### Community 11 - "Pack.svelte"
 Cohesion: 0.01
-Nodes (216): qrcode-generator, qrcode-generator@^2.0.4, { link, label }, path, adding, all, form, GO (+208 more)
+Nodes (219): list, times, adding, all, form, GO, home, list (+211 more)
 
 ### Community 12 - "settings.dart"
 Cohesion: 0.01
@@ -656,7 +674,7 @@ Nodes (95): adjacent, allNames, Book, books, canFetch, canons, _carried, carries
 
 ### Community 14 - "Radio.svelte"
 Cohesion: 0.07
-Nodes (41): pause(), retry(), on, { onopen }, along(), away, { books, go }, clock() (+33 more)
+Nodes (42): listen, pause(), retry(), on, { onopen }, along(), away, { books, go } (+34 more)
 
 ### Community 15 - "updates.dart"
 Cohesion: 0.05
@@ -664,19 +682,19 @@ Nodes (35): abi, _address, announce, _announced, _announcedNow, _automatic, _bet
 
 ### Community 16 - "re"
 Cohesion: 0.03
-Nodes (64): plain(), New in 0.25.0, labels_in(), agrees(), main(), mend(), places(), read() (+56 more)
+Nodes (66): New in 0.25.0, main(), suggest(), vocabulary(), abraham(), acts_of_andrew(), acts_of_peter(), _andrew_join() (+58 more)
 
 ### Community 17 - "isoDay"
 Cohesion: 0.01
-Nodes (213): daysTo(), isoDay(), added, at, button(), by, c, changing (+205 more)
+Nodes (227): daysTo(), isoDay(), added, at, button(), by, c, changing (+219 more)
 
-### Community 18 - "lib/Mine.svelte"
-Cohesion: 0.05
-Nodes (63): check(), days, done, later(), now(), { openYours }, addIt(), allAccess (+55 more)
+### Community 18 - "App.svelte"
+Cohesion: 0.01
+Nodes (184): addressOf(), allBooks, ALONE, atHome, book, books, chosen, country (+176 more)
 
-### Community 19 - "sea"
+### Community 19 - "ark.ts"
 Cohesion: 0.06
-Nodes (80): birds(), begin(), bird(), wing(), clampTo(), cloud(), LX(), rock() (+72 more)
+Nodes (78): birds(), bird(), wing(), clampTo(), cloud(), LX(), rock(), build() (+70 more)
 
 ### Community 20 - "reader_screen.dart"
 Cohesion: 0.02
@@ -684,15 +702,15 @@ Nodes (84): _arranged, _art, _asides, at, _atEnd, back, band, build (+76 more)
 
 ### Community 21 - "messages_api.dart"
 Cohesion: 0.02
-Nodes (104): about, answer, api, ask, Asked, AskReply, asks, at (+96 more)
+Nodes (105): about, answer, api, ask, Asked, AskReply, asks, at (+97 more)
 
 ### Community 22 - "AccountPanel.svelte"
 Cohesion: 0.07
-Nodes (65): adult, busy, closeEmail(), code, codeId, confirmDelete, copies, create() (+57 more)
+Nodes (64): @simplewebauthn/browser, adult, busy, closeEmail(), code, codeId, confirmDelete, copies (+56 more)
 
 ### Community 23 - "update_install.dart"
-Cohesion: 0.02
-Nodes (82): _aborted, AndroidInstaller, _apk, cancel, _cancelled, _channel, _client, _conflict (+74 more)
+Cohesion: 0.03
+Nodes (58): _aborted, AndroidInstaller, _apk, cancel, _cancelled, _channel, _client, _conflict (+50 more)
 
 ### Community 24 - "scene.dart"
 Cohesion: 0.03
@@ -700,11 +718,11 @@ Nodes (73): a, angle, area, at, book, box, camera, centred (+65 more)
 
 ### Community 25 - "cast.py"
 Cohesion: 0.05
-Nodes (46): name, align(), _emissions(), _model(), Book, load(), _open(), spanish() (+38 more)
+Nodes (47): jobs, name, align(), _emissions(), _model(), Book, load(), _open() (+39 more)
 
 ### Community 26 - "together.dart"
 Cohesion: 0.03
-Nodes (68): _alphabet, chapter, _check, clean, close, closeCode, code, _connect (+60 more)
+Nodes (71): _alphabet, chapter, _check, clean, close, closeCode, code, _connect (+63 more)
 
 ### Community 27 - "sync_merge.dart"
 Cohesion: 0.02
@@ -722,25 +740,25 @@ Nodes (100): Allowance, answerProposal, ask, at, audiences, busy, card, _changed
 Cohesion: 0.03
 Nodes (68): AccountInfo, AccountReply, AccountStatus, addEmail, addPasskey, _answer, _ask, busy (+60 more)
 
-### Community 31 - "poster.ts"
-Cohesion: 0.01
-Nodes (234): Things to hand out (stage 5 of the 100 ideas), Wear it (stage 6 of the 100 ideas), bare(), clean(), FACE, Inked, inked(), isHebrew() (+226 more)
+### Community 31 - "Coin.svelte"
+Cohesion: 0.05
+Nodes (51): print(), at, done, draw, foot, m, make(), road (+43 more)
 
-### Community 32 - "keep"
+### Community 32 - "named"
 Cohesion: 0.01
-Nodes (200): bare(), FIGHTS, HAD, halfAt(), halfOf(), heard(), Heart, heart() (+192 more)
+Nodes (204): bare(), FIGHTS, HAD, halfAt(), halfOf(), heard(), Heart, heart() (+196 more)
 
 ### Community 33 - "player.dart"
 Cohesion: 0.02
 Nodes (81): active, _at, audio, _begin, book, changeCinema, changeVoice, _checked (+73 more)
 
-### Community 34 - "House.svelte"
-Cohesion: 0.02
-Nodes (123): refAt(), typed(), House, MOST_ROOMS, placesOf(), Room, shareOut(), small() (+115 more)
+### Community 34 - "Bridge.svelte"
+Cohesion: 0.11
+Nodes (16): bad, busy, danger, first, got, LANGS, Letter, mine (+8 more)
 
 ### Community 35 - "Recap.svelte"
-Cohesion: 0.04
-Nodes (74): give(), asking, begin(), choosing, deed, done(), Kept, { open } (+66 more)
+Cohesion: 0.05
+Nodes (56): asking, begin(), choosing, deed, done(), Kept, { open }, read() (+48 more)
 
 ### Community 36 - "church_year.dart"
 Cohesion: 0.03
@@ -754,42 +772,42 @@ Nodes (110): add, all, around, AroundAside, Aside, asidesOf, at, _at (+102 more)
 Cohesion: 0.03
 Nodes (57): _all, _app, _art, bottom, build, canvas, centred, colours (+49 more)
 
-### Community 39 - "index.svelte.ts"
+### Community 39 - "Book"
 Cohesion: 0.01
-Nodes (273): filter, long(), {
+Nodes (289): filter, long(), {
     open = $bindable(false),
     books,
     current,
     go,
-  }, picked, sections, time, Book, cache (+265 more)
+  }, picked, sections, time, Book, { books, go } (+281 more)
 
 ### Community 40 - "moments.dart"
 Cohesion: 0.02
-Nodes (107): about, Acrostic, acrostics, Amount, any, b, bearing, beat (+99 more)
+Nodes (90): about, Acrostic, acrostics, Amount, between, bookDays, bookDone, Breath (+82 more)
 
-### Community 41 - "home.dart"
+### Community 41 - "stage.dart"
 Cohesion: 0.03
-Nodes (70): all, _BookPoster, books, build, _chapters, createState, current, list (+62 more)
+Nodes (55): build, _choose, chosen, createState, _describe, GuideScreen, _GuideScreenState, _link (+47 more)
 
 ### Community 42 - "sync.svelte.ts"
 Cohesion: 0.06
-Nodes (68): loadCopies(), busy, confirmOff, copies, copyCode(), error, join(), { joinCode = '', embedded = false } (+60 more)
+Nodes (66): loadCopies(), busy, confirmOff, copies, copyCode(), error, join(), { joinCode = '', embedded = false } (+58 more)
 
-### Community 43 - "book_picker.dart"
+### Community 43 - "poster.ts"
 Cohesion: 0.10
-Nodes (19): Canon, acceptance, accepts, BookPicker, _BookPickerState, books, _bookTile, build (+11 more)
+Nodes (43): Things to hand out (stage 5 of the 100 ideas), Wear it (stage 6 of the 100 ideas), poster(), slides, around(), backdrop(), bold(), C (+35 more)
 
 ### Community 44 - "dads.ts"
-Cohesion: 0.02
-Nodes (144): Asked, Build, BUILDS, clock(), codeOf(), Dad, dad(), fromCode() (+136 more)
+Cohesion: 0.01
+Nodes (176): Asked, Build, BUILDS, clock(), codeOf(), Dad, dad(), fromCode() (+168 more)
 
-### Community 45 - "stage.dart"
-Cohesion: 0.02
-Nodes (68): build, createState, door, DoorPage, _DoorPageState, ExploreScreen, initState, _left (+60 more)
+### Community 45 - "../settings.dart"
+Cohesion: 0.01
+Nodes (162): Translation, ask, _asked, _asking, build, child, close, createState (+154 more)
 
 ### Community 46 - "Reader.svelte"
 Cohesion: 0.01
-Nodes (232): allNames(), commentary(), crossRefs(), direction(), HeldError, lexicon(), LexiconEntry, load() (+224 more)
+Nodes (158): { art }, failed, sharp, chapter(), direction(), Engraving, Skipped, Verse (+150 more)
 
 ### Community 47 - "shelves/page.dart"
 Cohesion: 0.04
@@ -800,8 +818,8 @@ Cohesion: 0.01
 Nodes (133): a, _along, _apart, _apart2, areas, _at, _blues, _both (+125 more)
 
 ### Community 49 - "art_studio.dart"
-Cohesion: 0.02
-Nodes (84): accent, after, all, ArtBackdrop, ArtDesign, ArtFace, ArtFrame, ArtLayout (+76 more)
+Cohesion: 0.03
+Nodes (60): accent, ArtBackdrop, ArtDesign, ArtFace, ArtFrame, ArtLayout, ArtPaint, artPicture (+52 more)
 
 ### Community 50 - "siege_screen.dart"
 Cohesion: 0.02
@@ -811,25 +829,25 @@ Nodes (78): AnotherLanguage, _AnotherLanguageState, asks, askSiege, AskSiegeButt
 Cohesion: 0.04
 Nodes (52): appointment, available, Canticle, _canticle, canticles, churchDay, citation, close (+44 more)
 
-### Community 52 - "api.ts"
+### Community 52 - "t"
 Cohesion: 0.01
-Nodes (323): when(), whenTime(), actionRow(), active, anywhere(), bookRow(), byId(), choose() (+315 more)
+Nodes (296): actionRow(), active, anywhere(), bookRow(), byId(), choose(), closing, dialog (+288 more)
 
 ### Community 53 - "Changelog"
 Cohesion: 0.02
 Nodes (94): 0.10.0 (2026-12-04), 0.11.0 (2026-12-04), 0.12.0 (2026-12-04), 0.13.0 (2026-12-04), 0.14.0 (2026-12-04), 0.15.0 (2026-12-04), 0.16.0 (2026-12-04), 0.17.0 (2026-12-05) (+86 more)
 
 ### Community 54 - "search_screen.dart"
-Cohesion: 0.04
-Nodes (51): _bookDocs, books, build, createState, dispose, entries, expanded, field (+43 more)
+Cohesion: 0.02
+Nodes (81): _bookDocs, books, build, createState, dispose, entries, expanded, field (+73 more)
 
 ### Community 55 - "Branded 4 Life Study Bible handoff"
-Cohesion: 0.04
-Nodes (54): Before sharing widely, Branded 4 Life Study Bible handoff, Carousel (0.22.0), Christian radio, Commands, Footnotes and poetry layout, Greek for the Apocrypha (0.23.0), Home screen widgets (+46 more)
+Cohesion: 0.03
+Nodes (58): 2026-12-15: Android project committed, 2026-12-15: website and app redesign ("Candlelit, taken further"), 2026-12-16: Messages (groups and private messages), Before sharing widely, Branded 4 Life Study Bible handoff, Carousel (0.22.0), Christian radio, Commands (+50 more)
 
 ### Community 56 - "offline_screen.dart"
-Cohesion: 0.04
-Nodes (55): _again, _all, _bible, _bibles, _biblesToGet, _book, _books, _changed (+47 more)
+Cohesion: 0.02
+Nodes (115): Vault, Account, active, bibleId, done, Download, Downloads, extras (+107 more)
 
 ### Community 57 - "user_data.dart"
 Cohesion: 0.04
@@ -837,19 +855,19 @@ Nodes (50): addItem, backup, book, bookmarked, box, chapter, close, count (+42 m
 
 ### Community 58 - "env"
 Cohesion: 0.05
-Nodes (51): BOOKS, CHOSEN, GH_TOKEN, ONLY, RELEASE, VOICE, if, name (+43 more)
+Nodes (50): BOOKS, CHOSEN, GH_TOKEN, ONLY, RELEASE, VOICE, if, name (+42 more)
 
 ### Community 59 - "study_share.dart"
 Cohesion: 0.04
 Nodes (46): addPlan, addStudy, book, chapter, chapters, copy, data, days (+38 more)
 
-### Community 60 - "../settings.dart"
-Cohesion: 0.02
-Nodes (102): build, _card, ForYou, now, settings, TourPath, _aloud, _ask (+94 more)
-
-### Community 61 - "numpy"
+### Community 60 - "tour.dart"
 Cohesion: 0.05
-Nodes (68): drone(), film(), fire(), hit(), main(), marked(), rain(), ring() (+60 more)
+Nodes (35): TourPath, _aloud, _ask, asking, _at, audio, _begin, build (+27 more)
+
+### Community 61 - "mix.py"
+Cohesion: 0.04
+Nodes (76): cut(), engraving(), gold(), main(), noise(), ramp(), rounded(), save() (+68 more)
 
 ### Community 62 - "voice_test.dart"
 Cohesion: 0.03
@@ -857,27 +875,27 @@ Nodes (59): canSpeak, installed, main, _Phone, repository, said, speak, stop (+5
 
 ### Community 63 - "import_josephus.py"
 Cohesion: 0.07
-Nodes (25): New in 0.32.0, antiquities(), apion(), _apion_books(), _attach(), strip(), take(), bible_references() (+17 more)
+Nodes (26): New in 0.32.0, antiquities(), apion(), _apion_books(), _attach(), strip(), take(), bible_references() (+18 more)
 
 ### Community 64 - "bcp_print.py"
 Cohesion: 0.06
 Nodes (31): Long films, New in 0.27.0, assign_speakers(), Block, block_items(), blocks(), flush_bare(), visit() (+23 more)
 
 ### Community 65 - "journey_screen.dart"
-Cohesion: 0.02
-Nodes (90): _breath, _breathe, build, compact, createState, didChangeDependencies, didUpdateWidget, dispose (+82 more)
+Cohesion: 0.01
+Nodes (166): _beat, build, _close, createState, dispose, _ended, _here, _i (+158 more)
 
 ### Community 66 - "calendar.dart"
 Cohesion: 0.04
 Nodes (45): 0, about, after, autumn, before, _correction, count, date (+37 more)
 
 ### Community 67 - "sermons_screen.dart"
-Cohesion: 0.03
-Nodes (65): at, _bold, createState, date, _delete, dispose, _edit, findRefs (+57 more)
+Cohesion: 0.01
+Nodes (142): build, build, ChurchScreen, _ChurchScreenState, createState, d, dispose, _fields (+134 more)
 
-### Community 68 - "part-rolldown-runtime-BeOu8PzR.js"
+### Community 68 - "part-Ref-DtfPNhFf.js"
 Cohesion: 0.02
-Nodes (27): v(), y(), I(), o(), A(), j(), k(), O() (+19 more)
+Nodes (24): I(), o(), A(), j(), k(), O(), P(), ok() (+16 more)
 
 ### Community 69 - "make_sounds.py"
 Cohesion: 0.10
@@ -888,100 +906,110 @@ Cohesion: 0.11
 Nodes (34): another(), anotherMemory(), B4LWidget, content(), ContinueWidget, draw(), drawFade(), drawMemory() (+26 more)
 
 ### Community 71 - "conversation_screen.dart"
-Cohesion: 0.01
-Nodes (129): _About, _add, api, ask, _AskCard, _AskCardState, _attach, bible (+121 more)
+Cohesion: 0.03
+Nodes (73): _About, _add, api, ask, _AskCard, _AskCardState, _attach, bible (+65 more)
 
 ### Community 72 - "account_screen.dart"
 Cohesion: 0.04
 Nodes (39): account, AccountAvatar, accountColours, AccountScreen, _AccountScreenState, _adult, build, _closeEmail (+31 more)
 
 ### Community 73 - "home_widgets.dart"
-Cohesion: 0.03
-Nodes (62): at, book, cards, channel, collectTicks, content, _dayCard, _daysAhead (+54 more)
+Cohesion: 0.04
+Nodes (51): at, book, cards, channel, collectTicks, content, _dayCard, _daysAhead (+43 more)
 
 ### Community 74 - "Begin.svelte"
-Cohesion: 0.05
-Nodes (63): askAt(), Deed, deedsFor(), DeedState, NO_DEEDS, Place, wordsIn(), after() (+55 more)
+Cohesion: 0.02
+Nodes (111): askAt(), Deed, deedsFor(), DeedState, NO_DEEDS, Place, setHost(), House (+103 more)
 
 ### Community 75 - "Memory.svelte"
 Cohesion: 0.05
-Nodes (48): all, bare(), { books, go }, checked, checkTyped(), current(), due, filled (+40 more)
+Nodes (49): all, bare(), { books, go }, checked, checkTyped(), current(), due, filled (+41 more)
 
-### Community 76 - "Jericho.svelte"
+### Community 76 - "Lie.svelte"
 Cohesion: 0.02
-Nodes (153): endSound(), gone, play(), shake(), sound(), spoken(), stopSpoken(), wait() (+145 more)
+Nodes (146): endSound(), gone, play(), shake(), sound(), spoken(), stopSpoken(), wait() (+138 more)
 
 ### Community 77 - "arc_data.dart"
-Cohesion: 0.03
-Nodes (58): arcBackground, ArcBook, ArcData, ArcDrawing, arcHeightOfHalfSpan, ArcKind, back, base (+50 more)
+Cohesion: 0.05
+Nodes (42): arcBackground, ArcBook, ArcData, ArcDrawing, arcHeightOfHalfSpan, ArcKind, back, base (+34 more)
 
-### Community 78 - "Ref.svelte"
+### Community 78 - "Paper.svelte"
 Cohesion: 0.01
-Nodes (176): LARGE, openRef(), state, at, l, s, ask(), bad (+168 more)
+Nodes (183): refAt(), typed(), at, bad, book(), busy, l, pic (+175 more)
 
 ### Community 79 - "call_screen.dart"
 Cohesion: 0.03
 Nodes (67): _addTracks, api, _bar, began, _begin, big, build, CallScreen (+59 more)
 
-### Community 80 - "scroll_view.dart"
-Cohesion: 0.08
-Nodes (22): _book, build, _columns, createState, dispose, initState, _ink, _leave (+14 more)
+### Community 80 - "media_widgets.dart"
+Cohesion: 0.04
+Nodes (43): api, began, call, CallNoteView, caption, clockOf, convo, createState (+35 more)
 
 ### Community 81 - "sync_code.dart"
-Cohesion: 0.03
-Nodes (54): b64url, cipher, codeCheck, fromB64url, _gcm, _key, lockCode, nonce (+46 more)
+Cohesion: 0.05
+Nodes (42): _alphabet, auth, _b64url, bits, _check, cipher, clean, code (+34 more)
 
-### Community 82 - "String?"
-Cohesion: 0.02
-Nodes (87): build, _Help, HelpButton, lines, of, updateShouldNotify, view, _asset (+79 more)
+### Community 82 - "picture.dart"
+Cohesion: 0.05
+Nodes (40): _asset, keepAsks, keepFound, keepVerse, open, openKeep, tapPlaceIn, _verses (+32 more)
 
 ### Community 83 - "backup.ts"
-Cohesion: 0.08
-Nodes (36): BackupData, BackupError, damaged(), isInt(), isStr(), Kept, KeptService, list() (+28 more)
+Cohesion: 0.06
+Nodes (52): Not done, One-time setup on a phone (owner), Putting the add-on in the stores (owner, on a phone), Running it, To check on a phone, Web version: where it stands, alpha(), BackupData (+44 more)
 
 ### Community 84 - "mark_bar.dart"
-Cohesion: 0.05
-Nodes (38): OriginalLanguage, answers, _Big, _colorHighlight, createState, dispose, folder, folders (+30 more)
+Cohesion: 0.02
+Nodes (91): OriginalLanguage, about, aramaic, AramaicPassage, aramaicPassages, AramaicScreen, AramaicWord, build (+83 more)
 
 ### Community 85 - "group_chat_screen.dart"
-Cohesion: 0.03
-Nodes (68): _at, build, createState, openPath, path, PathsPage, StepPage, _StepPageState (+60 more)
+Cohesion: 0.04
+Nodes (42): TvActivity, WebViewClient, api, _Bubble, build, _composer, createState, day (+34 more)
 
 ### Community 86 - "feasts.ts"
-Cohesion: 0.06
-Nodes (53): date, evening, failed, { go }, isToday, light, MONTHS, now (+45 more)
+Cohesion: 0.08
+Nodes (36): date, evening, failed, { go }, isToday, light, MONTHS, now (+28 more)
 
 ### Community 87 - "letter_course.dart"
-Cohesion: 0.05
-Nodes (41): build, checking, _clear, _count, covered, createState, done, _finished (+33 more)
+Cohesion: 0.02
+Nodes (84): Engraving, engravings, hero, heroNumbers, key, number, passage, thumbnail (+76 more)
 
-### Community 88 - "siege-ask.test.ts"
+### Community 88 - "os"
+Cohesion: 0.06
+Nodes (16): chapter(), text(), check(), lemma(), number(), place(), quote(), uses() (+8 more)
+
+### Community 89 - "OnAir"
+Cohesion: 0.21
+Nodes (4): GoLiveEnv, Env, Host, OnAir
+
+### Community 90 - "voice_store.dart"
 Cohesion: 0.04
-Nodes (49): Speed (owner, 2026-12-23: "siege is slow really all around"), ask(), call(), modelLog(), person(), setup(), ask(), env() (+41 more)
+Nodes (41): at, ChapterTimings, end, filled, length, of, ord, read (+33 more)
 
-### Community 89 - "D1Database"
+### Community 91 - "sys"
 Cohesion: 0.07
-Nodes (43): body, bucket(), setup(), call(), list(), D1Database, sha256(), FilmsEnv (+35 more)
+Nodes (21): Page, build(), check_end(), load_books(), open_db(), parse_entries(), resolve(), main() (+13 more)
 
-### Community 90 - "telling.dart"
-Cohesion: 0.03
-Nodes (64): answerSteps, at, beds, bible, _command, cuts, dispose, ended (+56 more)
-
-### Community 92 - "Today.svelte"
-Cohesion: 0.03
-Nodes (97): { art }, failed, sharp, Engraving, FeastDay, dayNumber(), grownUpSum(), KID_QUESTIONS (+89 more)
+### Community 92 - "Paths.svelte"
+Cohesion: 0.08
+Nodes (36): activePath(), answer, art, bookPath(), {
+    books,
+    go,
+    opened = null,
+    step = null,
+    onopen,
+  }, chooseBook(), choosing, failed (+28 more)
 
 ### Community 93 - "person_profile.dart"
-Cohesion: 0.04
-Nodes (46): article, _ask, body, _bookName, books, build, canonBooks, createState (+38 more)
+Cohesion: 0.03
+Nodes (69): ChartTable, FamilyTree, build, chartPassage, chartReference, ChartsScreen, _ChartsScreenState, ChartTableScreen (+61 more)
 
 ### Community 94 - "greek_sound.dart"
 Cohesion: 0.05
 Nodes (36): contains, diaeresis, _front, _glide, here, join, key, keys (+28 more)
 
-### Community 95 - "saving"
-Cohesion: 0.04
-Nodes (50): choices(), coverage(), TRACED, answer(), asked, { books, go, opened = null, onopen }, cards, due() (+42 more)
+### Community 95 - "Learn.svelte"
+Cohesion: 0.08
+Nodes (26): answer(), asked, { books, go, opened = null, onopen }, cards, due(), fresh(), GAPS, hebrew (+18 more)
 
 ### Community 96 - "with"
 Cohesion: 0.06
@@ -1001,15 +1029,15 @@ Nodes (35): 0.19: new look, story books, art, offline downloads, footnotes, poet
 
 ### Community 100 - "Search.svelte"
 Cohesion: 0.03
-Nodes (107): placeOf(), Feeling, feelings, Helpline, helplineDirectory, helplineFor(), helplines, matchFeelings() (+99 more)
+Nodes (108): Feeling, feelings, Helpline, helplineDirectory, helplineFor(), helplines, matchFeelings(), { books, go, country = null, openPray } (+100 more)
 
 ### Community 101 - "gravel.dart"
-Cohesion: 0.03
-Nodes (63): AndroidSpeech, _channel, close, _maker, _store, got, Gravel, heard (+55 more)
+Cohesion: 0.06
+Nodes (32): AndroidSpeech, _channel, close, _maker, _store, got, heard, hush (+24 more)
 
-### Community 102 - "tools.ts"
-Cohesion: 0.12
-Nodes (39): check(), Checked, fits(), nameOf(), norm(), kindOf(), bookIntro(), bookLists (+31 more)
+### Community 102 - "live_page.dart"
+Cohesion: 0.05
+Nodes (38): _allow, back, _back, build, controller, createState, device, failed (+30 more)
 
 ### Community 103 - "paths_content.dart"
 Cohesion: 0.06
@@ -1017,15 +1045,15 @@ Nodes (33): book, _bookPath, chapter, CompareLook, findPath, first, from, group 
 
 ### Community 104 - "told_pages.dart"
 Cohesion: 0.02
-Nodes (109): _alarm, AlarmPage, _AlarmPageState, build, _busy, content, createState, _entries (+101 more)
+Nodes (122): _at, build, createState, openPath, path, PathsPage, StepPage, _StepPageState (+114 more)
 
 ### Community 105 - "Manna.svelte"
-Cohesion: 0.04
-Nodes (38): friday, got, hour, kept, left, now, off, one (+30 more)
+Cohesion: 0.03
+Nodes (68): at, begin(), busy, dim, go, h, left, now (+60 more)
 
 ### Community 106 - "_"
-Cohesion: 0.04
-Nodes (54): _, _cell, chapter, ChartCell, ChartGroup, ChartPlace, ChartTable, chips (+46 more)
+Cohesion: 0.05
+Nodes (38): _, _cell, chapter, ChartCell, ChartGroup, ChartPlace, Charts, chips (+30 more)
 
 ### Community 107 - "topics.dart"
 Cohesion: 0.06
@@ -1035,17 +1063,17 @@ Nodes (34): about, _all, at, available, book, chapter, _db, depth (+26 more)
 Cohesion: 0.06
 Nodes (24): address, asked, back, behindHeadphones, close, closed, directory, entry (+16 more)
 
-### Community 109 - "t"
-Cohesion: 0.11
-Nodes (49): ark(), clear(), finish(), home(), goods(), start(), cards(), book() (+41 more)
+### Community 109 - "h"
+Cohesion: 0.07
+Nodes (64): ark(), clear(), finish(), home(), goods(), start(), begin(), jericho() (+56 more)
 
-### Community 110 - "meaning.dart"
+### Community 110 - "journal.dart"
+Cohesion: 0.05
+Nodes (38): Answer, busy, changing, createState, day, _days, didChangeAppLifecycleState, dispose (+30 more)
+
+### Community 111 - "my_studies.dart"
 Cohesion: 0.06
-Nodes (32): _accented, _chinese, _control, _cut, dims, embedAll, embedAllInSteps, _embedRows (+24 more)
-
-### Community 111 - "dart:math"
-Cohesion: 0.02
-Nodes (104): build, centre, color, ConnectScreen, _ConnectScreenState, _count, createState, _label (+96 more)
+Nodes (32): at, copyWith, dropStudy, followed, from, fromJson, id, intro (+24 more)
 
 ### Community 112 - "Connections.svelte"
 Cohesion: 0.09
@@ -1055,33 +1083,33 @@ Nodes (24): New in 0.29.0, ARC_BACKGROUND, ARC_KINDS, ArcBook, ArcData, drawArcs
 Cohesion: 0.04
 Nodes (48): backends, cpu_profile, dependencies, crypto, flutter, flutter_tts, flutter_webrtc, image_picker (+40 more)
 
-### Community 114 - "part-sheets.svelte-EjgT7d3F.js"
-Cohesion: 0.02
+### Community 114 - "part-sheets.svelte-BI-TcJte.js"
+Cohesion: 0.01
 Nodes (21): sheet(), sheet(), sheet(), sheet(), note(), sheet(), words(), sheet() (+13 more)
 
 ### Community 115 - "ArtStudio.svelte"
-Cohesion: 0.06
-Nodes (39): backdrop, BACKDROP_LIST, bright, busy, canvas, design, dialog, face (+31 more)
+Cohesion: 0.07
+Nodes (37): backdrop, BACKDROP_LIST, bright, busy, canvas, design, dialog, face (+29 more)
 
-### Community 116 - "gallery_screen.dart"
-Cohesion: 0.03
-Nodes (57): _asked, _bookName, build, _c, child, createState, delay, dispose (+49 more)
+### Community 116 - "build_page.py"
+Cohesion: 0.08
+Nodes (22): consonants(), gloss_of(), main(), example(), letters(), words(), open_db(), part_of_speech() (+14 more)
 
 ### Community 117 - "listen_pages.dart"
 Cohesion: 0.04
 Nodes (52): _Battle, _Beats, _book, build, cardName, _changed, children, _Commute (+44 more)
 
-### Community 118 - "keep.test.ts"
-Cohesion: 0.08
-Nodes (32): big(), ID, idOf(), mended(), cues(), number(), Part, read() (+24 more)
+### Community 118 - "webm.ts"
+Cohesion: 0.27
+Nodes (10): big(), ID, idOf(), mended(), cues(), number(), Part, read() (+2 more)
 
 ### Community 119 - "things.ts"
 Cohesion: 0.10
-Nodes (36): setup(), api(), token(), BIBLE, add(), body(), checked(), daily() (+28 more)
+Nodes (34): setup(), api(), token(), add(), body(), checked(), Data, groupPage() (+26 more)
 
-### Community 120 - "plans_screen.dart"
+### Community 120 - "today_screen.dart"
 Cohesion: 0.01
-Nodes (166): BackupWay, Translation, UserData, book, BookDetails, build, onChapter, onGo (+158 more)
+Nodes (221): UserData, book, BookshelfScreen, build, onTap, _open, read, repository (+213 more)
 
 ### Community 121 - "build_web_data.py"
 Cohesion: 0.12
@@ -1089,11 +1117,11 @@ Nodes (19): export_cited(), export_credits(), export_feasts(), export_page(), ex
 
 ### Community 122 - "lyric_text.dart"
 Cohesion: 0.06
-Nodes (28): at, box, build, colors, direction, end, filled, glow (+20 more)
+Nodes (29): at, box, build, colors, direction, end, filled, glow (+21 more)
 
-### Community 123 - "pdf.ts"
-Cohesion: 0.13
-Nodes (17): GLOW, INK, Marked, RULE, RUST, Size, SIZES, SOFT (+9 more)
+### Community 123 - "plain.ts"
+Cohesion: 0.04
+Nodes (68): book, BOOKS, busy, chapters, count, done, fonts, locked (+60 more)
 
 ### Community 124 - "prayer_journal_screen.dart"
 Cohesion: 0.04
@@ -1109,7 +1137,7 @@ Nodes (42): asked, at, close, closed, fetch, going, here, hold (+34 more)
 
 ### Community 127 - "Wall.svelte"
 Cohesion: 0.05
-Nodes (42): all, arts, at(), box, busy, byId, down, faint (+34 more)
+Nodes (39): all, arts, at(), box, busy, byId, down, faint (+31 more)
 
 ### Community 128 - "apk-to-r2.yml"
 Cohesion: 0.06
@@ -1117,15 +1145,15 @@ Nodes (30): concurrency, cancel-in-progress, group, env, runs-on, steps, BUCKET,
 
 ### Community 129 - "siege_engine.dart"
 Cohesion: 0.03
-Nodes (58): ask, _askMicrophone, behind, close, _close, controller, earsGot, earsKept (+50 more)
+Nodes (54): ask, _askMicrophone, behind, close, _close, controller, earsGot, earsKept (+46 more)
 
-### Community 130 - "part-poster-BacHHgxD.js"
+### Community 130 - "part-poster-B2cH6rdf.js"
 Cohesion: 0.03
 Nodes (65): at(), ee(), ne(), te(), C(), draw(), label(), name() (+57 more)
 
-### Community 131 - "package:flutter/foundation.dart"
+### Community 131 - "dart:convert"
 Cohesion: 0.02
-Nodes (96): _at, _for, on, refresh, verses, Voices, _address, _fetch (+88 more)
+Nodes (81): _accented, _chinese, _control, _cut, dims, embedAll, embedAllInSteps, _embedRows (+73 more)
 
 ### Community 132 - "Passkeys.kt"
 Cohesion: 0.10
@@ -1139,9 +1167,9 @@ Nodes (5): InstallReceiver, AudioChannel, Playback, BroadcastReceiver, PlaybackS
 Cohesion: 0.07
 Nodes (27): accent, colours, dark, edge, end, engravingAccent, engravingMuted, engravingPage (+19 more)
 
-### Community 135 - "learn_screen.dart"
+### Community 135 - "Flyer.svelte"
 Cohesion: 0.05
-Nodes (34): _again, AlphabetScreen, _answer, asked, build, _byStrong, _card, cards (+26 more)
+Nodes (36): art, draw, drawn, f, file, look, MORE, NAMES (+28 more)
 
 ### Community 136 - "tyndale_text.dart"
 Cohesion: 0.07
@@ -1155,33 +1183,33 @@ Nodes (29): Every connection (0.29.0), Every word, your Bible at a glance and le
 Cohesion: 0.08
 Nodes (28): ALL, box, busy, count, id, item, last, look() (+20 more)
 
-### Community 139 - "extras.ts"
-Cohesion: 0.05
-Nodes (42): Courses, Weigh it in Scripture and argue with me (phase 9: B13, B2, B9), Follow-up chips (2026-12-15), History holds sermon plans, How Siege describes itself, Ko-fi gifts unlock on their own, Rules every step keeps, Siege, Siege lite and offline Siege (+34 more)
+### Community 139 - "call"
+Cohesion: 0.08
+Nodes (37): acceptInvite(), create(), err(), follow(), invites(), land(), last(), messagePerson() (+29 more)
 
 ### Community 140 - "StatelessWidget"
 Cohesion: 0.01
-Nodes (233): CollectText, Unread, after, _Arriving, AskField, at, _books, _broken (+225 more)
+Nodes (322): CollectText, Unread, aside, AsideRow, asides, AsideSheet, askSiegeThis, at (+314 more)
 
 ### Community 142 - "Desk.svelte"
-Cohesion: 0.03
-Nodes (87): engravings(), Debate, DEBATES, HOUR, Plan, PLANS, Side, { books, go, open } (+79 more)
+Cohesion: 0.02
+Nodes (101): goLive(), engravings(), token(), Debate, DEBATES, HOUR, Plan, PLANS (+93 more)
 
 ### Community 143 - "theme.dart"
 Cohesion: 0.06
 Nodes (33): appTheme, bar, bark, base, birch, black, clearFont, contrast (+25 more)
 
 ### Community 144 - "messages_screen.dart"
-Cohesion: 0.02
-Nodes (82): account, _api, _back, build, close, controller, createState, dispose (+74 more)
+Cohesion: 0.03
+Nodes (55): account, _accountChanged, accountColours, _Action, api, _ask, Avatar, _blocked (+47 more)
 
 ### Community 145 - "Maps.svelte"
 Cohesion: 0.10
 Nodes (25): BOUNDS, debuts(), LANDMARKS, MapLines, mapLines(), MappedPlace, NARROW, paths() (+17 more)
 
-### Community 146 - "doors.ts"
-Cohesion: 0.08
-Nodes (27): Door, DoorKey, ICON, leaves, MORE, OLD, openDoor(), OUTSIDE (+19 more)
+### Community 146 - "Call.svelte"
+Cohesion: 0.09
+Nodes (30): begin(), handle(), camera, clock, connect(), { convo, title, video: wantVideo, done, psalm: startPsalm = null, giveUp = 0 }, drop(), facing (+22 more)
 
 ### Community 147 - "siege_answer.dart"
 Cohesion: 0.07
@@ -1208,44 +1236,44 @@ Cohesion: 0.07
 Nodes (6): Clips, Packet, Page, Setting, Stage, Word
 
 ### Community 153 - "render_widget_looks.py"
-Cohesion: 0.10
-Nodes (27): main(), plain(), background(), beside_engraving(), box_css(), children(), clamp(), colour() (+19 more)
+Cohesion: 0.18
+Nodes (21): background(), beside_engraving(), box_css(), children(), clamp(), colour(), drawable(), fills() (+13 more)
 
-### Community 154 - "part-Recorder-BW4lICzW.js"
-Cohesion: 0.05
-Nodes (17): T(), label(), A(), O(), by(), label(), label(), D() (+9 more)
+### Community 154 - "part-Recorder-DLFunW5w.js"
+Cohesion: 0.04
+Nodes (21): T(), label(), A(), O(), H(), label(), U(), z() (+13 more)
 
-### Community 155 - "Quizmaker.svelte"
+### Community 155 - "sheets.svelte.ts"
 Cohesion: 0.01
-Nodes (299): adding, bring, list, make(), more, needs, note, title (+291 more)
+Nodes (240): adding, bring, make(), more, needs, note, title, who (+232 more)
 
 ### Community 156 - "problems.dart"
-Cohesion: 0.07
-Nodes (26): debugUse, debugUse, _app, build, child, createState, _device, dispose (+18 more)
+Cohesion: 0.08
+Nodes (23): _app, build, child, createState, _device, dispose, _errors, initState (+15 more)
 
 ### Community 157 - "sermon_presenter.dart"
-Cohesion: 0.03
-Nodes (55): book, build, chapter, createState, dispose, _go, _last, PeshittaScreen (+47 more)
+Cohesion: 0.06
+Nodes (31): at, body, build, createState, dispose, hashCode, _index, initState (+23 more)
 
 ### Community 158 - "worker/shares.ts"
-Cohesion: 0.12
-Nodes (22): study, allowed(), checkedShare(), Env, esc(), json(), Kind, KINDS (+14 more)
+Cohesion: 0.07
+Nodes (39): body, bucket(), setup(), call(), list(), study, FilmsEnv, ProblemsEnv (+31 more)
 
-### Community 159 - "import_writings.py"
-Cohesion: 0.10
-Nodes (18): _Book, ccel(), gospels_net(), hone(), _join(), lightfoot(), _number_notes(), other_gospels() (+10 more)
+### Community 159 - "Ink.svelte"
+Cohesion: 0.08
+Nodes (28): bare(), clean(), FACE, Inked, inked(), isHebrew(), meant(), stencil() (+20 more)
 
 ### Community 160 - "backup.dart"
-Cohesion: 0.05
-Nodes (28): active, damaged, data, jsonEncode, known, makeBackup, mergePrayers, mine (+20 more)
+Cohesion: 0.08
+Nodes (17): active, damaged, data, jsonEncode, known, makeBackup, mergePrayers, mine (+9 more)
 
 ### Community 161 - "shelf_room.dart"
 Cohesion: 0.04
 Nodes (44): arrange, _boardAt, _boardThick, book, books, build, canon, createState (+36 more)
 
-### Community 162 - "timeline_screen.dart"
-Cohesion: 0.05
-Nodes (39): _along, bar, behind, _bins, books, build, canon, colour (+31 more)
+### Community 162 - "tv/Play.svelte"
+Cohesion: 0.07
+Nodes (32): bible, canvas, drawing, going, haze, it, { item, books, engravings, big, done }, last (+24 more)
 
 ### Community 163 - "station.dart"
 Cohesion: 0.07
@@ -1253,39 +1281,39 @@ Nodes (26): bitrate, branded, codec, country, detail, english, fromDirectory, fr
 
 ### Community 164 - "sync_service.dart"
 Cohesion: 0.02
-Nodes (105): AccountException, MessagesException, ExtraProblem, EngineLost, StudioError, PictureProblem, SyncCodeException, at (+97 more)
+Nodes (117): AccountException, MessagesException, ExtraProblem, EngineLost, StudioError, PictureProblem, SyncCodeException, _active (+109 more)
 
 ### Community 165 - "audio.dart"
 Cohesion: 0.08
 Nodes (25): AudioState, CarItem, carMenu, _channel, duration, _hear, hold, id (+17 more)
 
 ### Community 166 - "voice/voices.dart"
-Cohesion: 0.07
-Nodes (27): about, barry, bella, bob, byId, cast, castBooks, choices (+19 more)
+Cohesion: 0.04
+Nodes (44): applyTo, days, groups, Kept, links, listed, names, none (+36 more)
 
 ### Community 167 - "Courses.svelte"
-Cohesion: 0.05
-Nodes (60): TRANSLATION_LANG, { byCode, nameOf, open, back, talkOver }, eye, look(), small(), answered(), build(), { byCode, nameOf, open, country, back } (+52 more)
+Cohesion: 0.04
+Nodes (72): Phase 9 in the app (2026-12-23), TRANSLATION_LANG, f, { byCode, nameOf, open, back, talkOver }, eye, look(), small(), all (+64 more)
 
-### Community 168 - "threads.ts"
-Cohesion: 0.12
-Nodes (29): Area, ASKS, DIFFER, FEELS, holes(), SAYS, Message, agreed() (+21 more)
+### Community 168 - "locale"
+Cohesion: 0.08
+Nodes (31): when(), whenTime(), { books, go }, coming, dayOf(), daysUntil(), failed, feastDate() (+23 more)
 
 ### Community 169 - "gzip"
-Cohesion: 0.02
-Nodes (78): unpack(), database(), opened(), align(), Likeness, main(), read_greek(), stem() (+70 more)
+Cohesion: 0.03
+Nodes (75): length(), reference(), unpack(), verses(), verses_by_book(), words(), agrees(), main() (+67 more)
 
 ### Community 170 - "films/kit.ts"
-Cohesion: 0.10
-Nodes (40): c0(), Film, film(), tear(), word(), put(), spell(), write() (+32 more)
+Cohesion: 0.15
+Nodes (20): dust(), embers(), flash(), gusts(), H, light(), Line, rainfall() (+12 more)
 
 ### Community 171 - "Source report: 19 additional texts"
 Cohesion: 0.08
 Nodes (23): 10. 2 Baruch, 11. 4 Baruch (Paraleipomena of Jeremiah), 12. 2 Enoch, 13. Apocalypse of Abraham, 14. Psalms of Solomon, 15. Sibylline Oracles, 16. Odes of Solomon, 5. Epistle of the Apostles (+15 more)
 
 ### Community 172 - "build_charts.py"
-Cohesion: 0.15
-Nodes (11): chain_tree(), check_name(), check_range(), flatten(), luke_tree(), main(), ref(), table() (+3 more)
+Cohesion: 0.14
+Nodes (12): chain_tree(), check_name(), check_range(), flatten(), luke_tree(), main(), open_db(), ref() (+4 more)
 
 ### Community 173 - "manifest.json"
 Cohesion: 0.08
@@ -1295,85 +1323,85 @@ Nodes (23): action, default_icon, default_popup, default_title, content_scripts,
 Cohesion: 0.04
 Nodes (49): _bare, build, checked, _choose, count, createState, dispose, due (+41 more)
 
-### Community 175 - "roomstate.ts"
-Cohesion: 0.11
-Nodes (19): LiveRoom, apply(), cleanName(), CODE, Duel, MODES, MOST_LINES, MOST_PEOPLE (+11 more)
+### Community 175 - "push.ts"
+Cohesion: 0.06
+Nodes (49): RFC-8291, RFC-8292, good, books, LiveRoom, Account, b64(), Device (+41 more)
 
 ### Community 176 - "streak.dart"
 Cohesion: 0.11
 Nodes (17): all, best, bestRunIn, current, day, dayKey, days, noteReadingDay (+9 more)
 
-### Community 177 - "ShareProvider"
+### Community 177 - "File"
 Cohesion: 0.15
 Nodes (3): ShareProvider, New in 0.33.0, Study
 
 ### Community 178 - "listen.svelte.ts"
-Cohesion: 0.01
-Nodes (241): allEngravings(), book, bookOf(), { books, go, opened = null, onopen }, d(), Data, data, page (+233 more)
-
-### Community 179 - "at"
 Cohesion: 0.02
-Nodes (221): engine, open(), askSiege(), { books, go, openStory, openTapes }, Data, data, hour, still (+213 more)
+Nodes (147): again(), begin(), books, CAST, close(), connectListen(), decodeTimes(), filled() (+139 more)
+
+### Community 179 - "Siege.svelte"
+Cohesion: 0.02
+Nodes (223): engine, askSiege(), { books, go, openStory, openTapes }, Data, data, hour, still, Story (+215 more)
 
 ### Community 180 - "Push.kt"
 Cohesion: 0.09
 Nodes (13): DeclineCall, Push, PushChannel, PushService, ring(), Ringer, API, How it works (+5 more)
 
-### Community 181 - "dart:async"
-Cohesion: 0.01
-Nodes (126): _beat, build, _close, createState, dispose, _ended, _here, _i (+118 more)
+### Community 181 - "radio_screen.dart"
+Cohesion: 0.02
+Nodes (83): _again, _ask, BrandedStation, _BrandedStationState, build, client, createState, _Desert (+75 more)
 
 ### Community 182 - "page-away.js"
 Cohesion: 0.04
-Nodes (19): B(), R(), z(), name(), C(), name(), T(), w() (+11 more)
+Nodes (20): B(), R(), z(), name(), C(), name(), T(), w() (+12 more)
 
 ### Community 183 - "chapter_map.dart"
 Cohesion: 0.06
 Nodes (29): area, build, _caption, center, ChapterMap, _ChapterMapState, _ChapterPainter, createState (+21 more)
 
-### Community 184 - "dart:convert"
-Cohesion: 0.05
-Nodes (27): ask, close, main, now, ran, repository, run, settings (+19 more)
+### Community 184 - "daily_test.dart"
+Cohesion: 0.06
+Nodes (23): _PhoneWindow, RoomsWindow, ask, close, main, now, ran, repository (+15 more)
 
 ### Community 185 - "grammar.ts"
 Cohesion: 0.12
 Nodes (20): aspects, cases, describeGrammar(), genders, greekGrammar(), nominal(), greekParts, hebrewGrammar() (+12 more)
 
-### Community 186 - "brain.ts"
-Cohesion: 0.04
-Nodes (70): along(), apart(), AreaCode, AREAS, areasAt(), Branch, canvas, fade() (+62 more)
+### Community 186 - "brainGL.ts"
+Cohesion: 0.15
+Nodes (17): along(), areasAt(), neurons(), place(), random(), curve(), guessQuality(), kept (+9 more)
 
 ### Community 187 - "games/kit.ts"
 Cohesion: 0.04
-Nodes (67): asked, HERO, waiting, Bank, BANK, byCode, Dice, HEROES (+59 more)
+Nodes (71): asked, HERO, waiting, Bank, BANK, byCode, Dice, HEROES (+63 more)
 
 ### Community 188 - "studybible/MainActivity.kt"
-Cohesion: 0.06
+Cohesion: 0.08
 Nodes (5): MainActivity, Shake, Every day (phase 12 of the ideas list), How it works, Tracker
 
 ### Community 189 - "env"
 Cohesion: 0.07
 Nodes (27): BRANCH, CALLS_TURN_KEY_ID, CALLS_TURN_TOKEN, CLOUDFLARE_ACCOUNT_ID, CLOUDFLARE_API_TOKEN, EMAIL_API_KEY, FACEBOOK_APP_ID, FACEBOOK_APP_SECRET (+19 more)
 
-### Community 190 - "part-heart-Cy1OIyXS.js"
-Cohesion: 0.06
-Nodes (45): F(), I(), L(), C(), w(), b(), D(), O() (+37 more)
+### Community 190 - "ref_part_host_cllxj_30_js"
+Cohesion: 0.03
+Nodes (55): v(), y(), F(), I(), L(), N(), r(), C() (+47 more)
 
-### Community 191 - "paths_screen.dart"
+### Community 191 - "vault.dart"
 Cohesion: 0.06
-Nodes (30): answer, build, _chooseBook, createState, dispose, done, findPlace, index (+22 more)
+Nodes (29): answer, answered, answers, at, begin, changePin, _draw, entries (+21 more)
 
 ### Community 192 - "guide.dart"
 Cohesion: 0.03
 Nodes (60): _also, art, ask, _asks, _bare, _cards, cardsOf, changes (+52 more)
 
-### Community 193 - "svelte"
+### Community 193 - "Bigscreen.svelte"
 Cohesion: 0.02
-Nodes (104): Books, books(), dollars(), Entry, Sent, sentIn(), ask(), smaller() (+96 more)
+Nodes (102): Books, books(), dollars(), Entry, Sent, sentIn(), ask(), smaller() (+94 more)
 
-### Community 194 - "Tonight.svelte"
-Cohesion: 0.03
-Nodes (68): at, count, full, mins, PARTS, reading, s, send() (+60 more)
+### Community 194 - "Recorder.svelte"
+Cohesion: 0.06
+Nodes (32): at, count, full, mins, PARTS, reading, s, send() (+24 more)
 
 ### Community 195 - "Callback"
 Cohesion: 0.10
@@ -1381,31 +1409,31 @@ Nodes (4): Car, CarService, Callback, Listen in the car, Android Auto (1.1.0)
 
 ### Community 196 - "keep"
 Cohesion: 0.01
-Nodes (165): Easy for everyone (stage 4 of the 100 ideas), dial(), Easy, easy(), Friend, openUp(), packUp(), SetUp (+157 more)
+Nodes (139): Easy for everyone (stage 4 of the 100 ideas), dial(), Easy, easy(), Friend, openUp(), packUp(), SetUp (+131 more)
 
 ### Community 197 - "g/rooms.ts"
-Cohesion: 0.14
-Nodes (29): arrive(), finish(), collapse(), cave(), clock(), den(), easy(), enter() (+21 more)
+Cohesion: 0.12
+Nodes (31): arrive(), finish(), seams(), collapse(), cave(), clock(), den(), easy() (+23 more)
 
-### Community 198 - "word_screen.dart"
-Cohesion: 0.06
-Nodes (25): replaceAllMapped, said, sayIt, soundOf, sounds, stress, _syllable, syllables (+17 more)
+### Community 198 - "pronounce.dart"
+Cohesion: 0.18
+Nodes (9): replaceAllMapped, said, sayIt, soundOf, sounds, stress, _syllable, syllables (+1 more)
 
 ### Community 199 - "person.dart"
-Cohesion: 0.07
-Nodes (28): api, askAPerson, askKey, build, busy, _byKey, convos, createState (+20 more)
+Cohesion: 0.04
+Nodes (51): _ask, _back, build, changed, closing, createState, dispose, _do (+43 more)
 
 ### Community 200 - "listen_screen.dart"
-Cohesion: 0.07
-Nodes (23): build, _changed, chooseVoice, _close, _controls, createState, dispose, _filled (+15 more)
+Cohesion: 0.05
+Nodes (31): build, _changed, chooseVoice, _close, _controls, createState, dispose, _filled (+23 more)
 
 ### Community 201 - "share_links.dart"
 Cohesion: 0.06
 Nodes (30): _base, body, books, client, data, deleteShare, _error, fetchShare (+22 more)
 
-### Community 202 - "at"
-Cohesion: 0.01
-Nodes (240): at(), BASE, begin(), handle(), camera, clock, connect(), { convo, title, video: wantVideo, done, psalm: startPsalm = null, giveUp = 0 } (+232 more)
+### Community 202 - "Messages.svelte"
+Cohesion: 0.03
+Nodes (60): about, attach(), blocked, blockedOpen, busy, calling, closeConvo(), convo (+52 more)
 
 ### Community 203 - "page-wall.js"
 Cohesion: 0.12
@@ -1417,7 +1445,7 @@ Nodes (24): if, runs-on, steps, description, required, type, EVERYTHING, GH_TOKE
 
 ### Community 205 - "rooms_page.dart"
 Cohesion: 0.02
-Nodes (122): _allow, back, _back, build, controller, createState, device, failed (+114 more)
+Nodes (76): all, answerDeed, claims, dailyAsks, dailyFound, Deed, deedNow, deedsIn (+68 more)
 
 ### Community 206 - "New Testament-era writings in the app"
 Cohesion: 0.11
@@ -1439,21 +1467,21 @@ Nodes (31): after, all, at, box, dragging, end(), fingers, free (+23 more)
 Cohesion: 0.04
 Nodes (48): at, _began, box, build, c, chapters, _clock, Cluster (+40 more)
 
-### Community 211 - "part-aloud-BgBZLKSG.js"
-Cohesion: 0.07
-Nodes (28): A(), D(), k(), n(), O(), B(), G(), H() (+20 more)
+### Community 211 - "part-aloud-Celh96F5.js"
+Cohesion: 0.06
+Nodes (30): A(), D(), k(), n(), O(), b(), x(), B() (+22 more)
 
 ### Community 212 - "listening.dart"
-Cohesion: 0.05
-Nodes (41): arrive, battle, BattleCry, Beat, beats, beds, code, _fade (+33 more)
+Cohesion: 0.02
+Nodes (80): arrive, battle, BattleCry, Beat, beats, beds, code, _fade (+72 more)
 
 ### Community 213 - "build_rooms.py"
 Cohesion: 0.05
-Nodes (9): name, on, verse(), layer(), ref(), rows(), service(), span() (+1 more)
+Nodes (10): name, on, verse(), layer(), ref(), rows(), service(), span() (+2 more)
 
 ### Community 214 - "kids_home.dart"
 Cohesion: 0.03
-Nodes (49): build, _card, _check, _cream, createState, didChangeDependencies, dispose, _enter (+41 more)
+Nodes (51): build, _card, _check, _cream, createState, didChangeDependencies, dispose, _enter (+43 more)
 
 ### Community 215 - "page-paintings.js"
 Cohesion: 0.18
@@ -1472,12 +1500,12 @@ Cohesion: 0.10
 Nodes (23): bookOf(), nameOf(), openRef(), wordsOf(), bookOf(), busy, claims, copied (+15 more)
 
 ### Community 219 - "build_tyndale.py"
-Cohesion: 0.23
-Nodes (3): Converter, escape(), split_subnotes()
+Cohesion: 0.18
+Nodes (5): Converter, escape(), main(), sidebar(), split_subnotes()
 
-### Community 220 - "today_screen.dart"
+### Community 220 - "clip.dart"
 Cohesion: 0.02
-Nodes (98): art, ArtBlock, build, _build, compact, onGo, _open, repository (+90 more)
+Nodes (86): art, ArtBlock, build, _build, compact, onGo, _open, repository (+78 more)
 
 ### Community 221 - "carousel.dart"
 Cohesion: 0.05
@@ -1496,20 +1524,16 @@ Cohesion: 0.03
 Nodes (61): back, main, open, run, settings, store, view, back (+53 more)
 
 ### Community 225 - "station/index.ts"
-Cohesion: 0.11
-Nodes (36): rec(), show(), station, aired(), Block, DAY, dayOf(), put() (+28 more)
+Cohesion: 0.12
+Nodes (35): rec(), show(), station, aired(), Block, DAY, dayOf(), put() (+27 more)
 
 ### Community 226 - "sling"
 Cohesion: 0.22
 Nodes (22): sling(), again(), beasts(), fight(), foe(), goliath(), hand(), hunt() (+14 more)
 
 ### Community 227 - "part-keep.svelte-a8ErnAvb.js"
-Cohesion: 0.02
-Nodes (27): note(), words(), label(), at(), D(), E(), O(), T() (+19 more)
-
-### Community 228 - "push.ts"
-Cohesion: 0.05
-Nodes (75): RFC-8291, RFC-8292, Open, Road groups, good, ask(), currentSession(), fail() (+67 more)
+Cohesion: 0.03
+Nodes (19): C(), w(), D(), E(), O(), T(), alt(), path() (+11 more)
 
 ### Community 229 - "siege_see.dart"
 Cohesion: 0.04
@@ -1521,7 +1545,7 @@ Nodes (27): body, bold, booklet, bookletPage, count, document, format, _gold (+1
 
 ### Community 231 - "siege_pages.dart"
 Cohesion: 0.01
-Nodes (149): aside, AsideRow, asides, AsideSheet, askSiegeThis, at, build, child (+141 more)
+Nodes (147): bottom, build, _burn, BurnPage, _BurnPageState, _climb, _clock, _colours (+139 more)
 
 ### Community 232 - "page-roar.js"
 Cohesion: 0.08
@@ -1532,12 +1556,8 @@ Cohesion: 0.05
 Nodes (40): beside, besideName, build, createState, dispose, _friend, highlighted, _icon (+32 more)
 
 ### Community 234 - "RoomNotes.kt"
-Cohesion: 0.17
-Nodes (7): Reminder, ReminderReceiver, answer(), onDue(), scheduleAll(), set(), turned()
-
-### Community 235 - "VerseAlarm.kt"
-Cohesion: 0.10
-Nodes (10): AlarmService, VerseAlarm, Clip that and verse to reel, In the app, On the website, Sound (phase 2 of the owner's ideas list), The Listen room, The sound layer (+2 more)
+Cohesion: 0.11
+Nodes (8): Reminder, ReminderReceiver, answer(), onDue(), scheduleAll(), set(), turned(), StayAway
 
 ### Community 236 - "Draw.svelte"
 Cohesion: 0.06
@@ -1545,11 +1565,11 @@ Nodes (34): book, id, ink, INKS, kept, page, s, save() (+26 more)
 
 ### Community 237 - "host"
 Cohesion: 0.02
-Nodes (39): host, HOUSE, list, most, open, reign(), sort, who (+31 more)
+Nodes (37): host, all, open, rand(), stars, year, years, LIST (+29 more)
 
 ### Community 238 - "prayer.ts"
 Cohesion: 0.08
-Nodes (36): New in 0.34.0, adventDays(), appointment(), cache, ChurchDay, churchDay(), churchDayOf(), make() (+28 more)
+Nodes (36): Daily prayer and the Book of Common Prayer (0.23.0), New in 0.34.0, adventDays(), appointment(), cache, ChurchDay, churchDay(), churchDayOf() (+28 more)
 
 ### Community 239 - "with"
 Cohesion: 0.06
@@ -1561,15 +1581,15 @@ Nodes (3): DeviceChannel, NoteLock, AuthenticationCallback
 
 ### Community 241 - "Tv.svelte"
 Cohesion: 0.07
-Nodes (34): paint(), tick(), turn(), back(), behind, bible, book, books (+26 more)
+Nodes (30): behind, bible, book, books, chap, chapterOf(), chosen, cols (+22 more)
 
 ### Community 242 - "tidy-pr.yml"
 Cohesion: 0.14
 Nodes (13): jobs, tidy, name, on, pull_request, permissions, pull-requests, types (+5 more)
 
 ### Community 243 - "GroupPanel.svelte"
-Cohesion: 0.03
-Nodes (123): dialog, fresh, { id, title, day = null, onclose }, last(), list, loaded, messages, name (+115 more)
+Cohesion: 0.04
+Nodes (82): dialog, fresh, { id, title, day = null, onclose }, last(), list, loaded, messages, name (+74 more)
 
 ### Community 244 - "cover_screen.dart"
 Cohesion: 0.05
@@ -1579,25 +1599,25 @@ Nodes (38): _book, BookCoverScreen, _BookCoverScreenState, build, centre, _close
 Cohesion: 0.14
 Nodes (13): chapter, code, early, inApp, later, note, show, skippedIntro (+5 more)
 
-### Community 246 - "package.json"
-Cohesion: 0.15
-Nodes (17): @breezystack/lamejs, idb, phonemizer, @simplewebauthn/browser, @simplewebauthn/server, three, dependencies, @breezystack/lamejs@^1.2.7 (+9 more)
+### Community 246 - "dependencies"
+Cohesion: 0.11
+Nodes (17): @breezystack/lamejs, idb, phonemizer, qrcode-generator, @simplewebauthn/server, three, dependencies, @breezystack/lamejs@^1.2.7 (+9 more)
 
 ### Community 247 - "Optional accounts, share links and talking in groups: design"
 Cohesion: 0.14
 Nodes (13): 10. Order of work (small stacked PRs), 11. Things the owner does from a phone, 1. Sign-in methods, 2. What runs where (all on the current Cloudflare account), 3. What an account holds, 4. Accounts and encrypted sync, 5. Share links on branded4life.net (replaces older study codes), 6. What an account lets people do together (+5 more)
 
-### Community 248 - "part-sober-CvxpyO7K.js"
+### Community 248 - "part-sober-B50fL2ct.js"
 Cohesion: 0.03
 Nodes (18): B(), ce(), label(), F(), I(), L(), P(), A() (+10 more)
 
-### Community 249 - "page-deed.js"
-Cohesion: 0.48
-Nodes (5): F(), j(), M(), N(), P()
+### Community 249 - "page-begin.js"
+Cohesion: 0.07
+Nodes (18): f(), G(), H(), L(), m(), oe(), p(), R() (+10 more)
 
-### Community 250 - "keep"
+### Community 250 - "Onebutton.svelte"
 Cohesion: 0.03
-Nodes (83): chime(), finish(), listen(), Said, wakeEar(), b, i, play() (+75 more)
+Nodes (93): chime(), finish(), listen(), Said, wakeEar(), b, i, play() (+85 more)
 
 ### Community 251 - "load_bible"
 Cohesion: 0.18
@@ -1617,7 +1637,7 @@ Nodes (12): american(), arcs(), build(), changelog(), credits(), esc(), fill(), 
 
 ### Community 255 - "Lock.svelte"
 Cohesion: 0.10
-Nodes (23): DAY, hashOf(), hex(), Lock, newSalt(), NO_LOCK, opened, again (+15 more)
+Nodes (22): DAY, hashOf(), hex(), Lock, newSalt(), opened, again, changing (+14 more)
 
 ### Community 256 - "compilerOptions"
 Cohesion: 0.15
@@ -1628,8 +1648,8 @@ Cohesion: 0.20
 Nodes (3): cloudflare:workers, DurableObject, Storage
 
 ### Community 258 - "Roar.svelte"
-Cohesion: 0.07
-Nodes (31): all, at, bad, bits, clock, close(), form, go() (+23 more)
+Cohesion: 0.04
+Nodes (53): toWav(), wav(), join(), all, at, bad, bits, clock (+45 more)
 
 ### Community 259 - "web_screen.dart"
 Cohesion: 0.06
@@ -1637,11 +1657,11 @@ Nodes (30): book, build, _clear, controller, _count, createState, _data, _detail
 
 ### Community 260 - "ref_part_msg_durml7mp_js"
 Cohesion: 0.04
-Nodes (6): k(), O(), p(), a(), i(), p()
+Nodes (6): k(), O(), wait(), note(), p(), d()
 
-### Community 261 - "build_prayerbook.py"
-Cohesion: 0.29
-Nodes (9): clean_cite(), day_key(), lectionary_data(), main(), norm_title(), readings(), split_readings(), tidy() (+1 more)
+### Community 261 - "Quizmaker.svelte"
+Cohesion: 0.08
+Nodes (28): add(), at, begin(), best, board, d, fix, mix() (+20 more)
 
 ### Community 262 - "compilerOptions"
 Cohesion: 0.17
@@ -1651,9 +1671,9 @@ Nodes (11): compilerOptions, lib, module, moduleResolution, noEmit, resolveJsonM
 Cohesion: 0.18
 Nodes (9): Every connection, In your browser, Install, Questions, Recently added, See it move, The books, What you get (+1 more)
 
-### Community 264 - "cards.dart"
-Cohesion: 0.02
-Nodes (110): ask, _asked, _asking, build, child, close, createState, hides (+102 more)
+### Community 264 - "List"
+Cohesion: 0.01
+Nodes (160): all, at, d, date, deleteService, fromJson, generate, id (+152 more)
 
 ### Community 265 - "clean.dart"
 Cohesion: 0.05
@@ -1673,39 +1693,39 @@ Nodes (26): _, about, BookGuide, BookGuides, _byCode, chapter, end, _guide (+18 
 
 ### Community 269 - "RoomSenses.kt"
 Cohesion: 0.08
-Nodes (4): RoomSenses, LocationListener, StepCount, StayAway
+Nodes (3): RoomSenses, LocationListener, StepCount
 
-### Community 270 - "atlas_screen.dart"
-Cohesion: 0.05
-Nodes (39): _AtlasPainter, AtlasScreen, _AtlasScreenState, build, createState, dispose, _east, lines (+31 more)
+### Community 270 - "woodsy_test.dart"
+Cohesion: 0.07
+Nodes (17): HeatLayout, main, repository, contrast, hi, _light, lo, main (+9 more)
 
 ### Community 271 - "Feature list build (started 2026-12-15)"
 Cohesion: 0.29
 Nodes (6): Current step, Feature list build (started 2026-12-15), Open questions for the owner, Order and status, Pushing, Rules for whoever picks this up
 
-### Community 272 - "App.svelte"
-Cohesion: 0.01
-Nodes (234): svelte, addressOf(), allBooks, ALONE, atHome, book, books, chosen (+226 more)
+### Community 272 - "svelte"
+Cohesion: 0.02
+Nodes (162): svelte, placeEmber(), { base, glow }, colours, RGB, countUp(), TRANSLATIONS, { open = $bindable(false), held, room = false } (+154 more)
 
 ### Community 273 - "voices"
 Cohesion: 0.15
 Nodes (13): default, description, books, voices, on, push, workflow_dispatch, paths (+5 more)
 
-### Community 274 - "Pulse.svelte"
-Cohesion: 0.10
-Nodes (23): at, bpm, buzz, byHand, drum(), finger, first, i (+15 more)
+### Community 274 - "daily_prayer_screen.dart"
+Cohesion: 0.07
+Nodes (24): build, createState, daily, DailyPrayerScreen, _DailyPrayerScreenState, date, _days, isToday (+16 more)
 
 ### Community 275 - "group_chat.dart"
 Cohesion: 0.06
 Nodes (29): at, _call, ChatApi, ChatMessage, fromJson, _host, iPray, messages (+21 more)
 
-### Community 276 - "share_study.dart"
-Cohesion: 0.02
-Nodes (85): british, _countries, network, phoneSeemsInUk, seemsInUk, sim, ukHeldTranslations, _zones (+77 more)
+### Community 276 - "your_year_screen.dart"
+Cohesion: 0.03
+Nodes (74): answered, answeredPrayers, build, byBook, chapters, createState, days, didChangeDependencies (+66 more)
 
-### Community 277 - "page-mynotes.js"
-Cohesion: 0.08
-Nodes (3): wait(), note(), d()
+### Community 277 - "siege_lite.dart"
+Cohesion: 0.07
+Nodes (27): articles, best, book, chapter, _clip, close, code, cut (+19 more)
 
 ### Community 278 - "steps"
 Cohesion: 0.08
@@ -1723,37 +1743,41 @@ Nodes (29): _About, book, build, bytes, _choose, _cinema, createState, dispose (
 Cohesion: 0.25
 Nodes (7): a, b, i, _key, lengths, shared, words
 
-### Community 282 - ".prepare"
-Cohesion: 0.05
-Nodes (82): MONDAY, setup(), api(), direct(), token(), GIF, JPEG, readBody() (+74 more)
+### Community 282 - "media.ts"
+Cohesion: 0.06
+Nodes (34): files(), GIF, JPEG, setup(), call(), json(), CallRoom, Env (+26 more)
 
 ### Community 283 - "path_builder.dart"
-Cohesion: 0.02
-Nodes (76): answered, answeredPrayers, build, byBook, chapters, createState, days, didChangeDependencies (+68 more)
+Cohesion: 0.04
+Nodes (48): _beat, book, build, _build, _building, BuildProblem, builtNote, chapter (+40 more)
 
 ### Community 284 - "Store listing"
 Cohesion: 0.25
 Nodes (7): Category, Contact and links, Full description, Name, Screenshots to use, Short description, Store listing
+
+### Community 285 - "LetterCourse.svelte"
+Cohesion: 0.10
+Nodes (24): choices(), coverage(), TRACED, canvas, down(), font(), hear(), index (+16 more)
 
 ### Community 286 - "retold.dart"
 Cohesion: 0.29
 Nodes (6): first, group, Retold, retoldGroups, title, under
 
 ### Community 287 - "bible.dart"
-Cohesion: 0.02
-Nodes (75): about, after, all, art, before, Bible, Book, books (+67 more)
+Cohesion: 0.05
+Nodes (33): about, after, all, art, before, Bible, Book, books (+25 more)
 
 ### Community 288 - "siege_talk.dart"
-Cohesion: 0.05
-Nodes (34): Vault, Account, Downloads, Settings, Asks, Courses, SiegeEngine, Siege (+26 more)
+Cohesion: 0.07
+Nodes (23): _answer, asked, build, createState, dispose, e, engine, initState (+15 more)
 
 ### Community 289 - "lib/look.dart"
 Cohesion: 0.06
 Nodes (30): art, bible, build, children, deep, ember, gold, height (+22 more)
 
-### Community 290 - "Ref.svelte"
-Cohesion: 0.02
-Nodes (87): artPath(), wordsOf(), markPicture(), all, open, rand(), stars, year (+79 more)
+### Community 290 - "rooms/host.ts"
+Cohesion: 0.01
+Nodes (176): LIBROS, artPath(), LARGE, openRef(), state, year(), markPicture(), day (+168 more)
 
 ### Community 291 - "worker/groups.ts"
 Cohesion: 0.19
@@ -1784,12 +1808,12 @@ Cohesion: 0.13
 Nodes (12): available, books, chapter, chapters, close, _db, english, number (+4 more)
 
 ### Community 298 - "PlanBuilder.svelte"
-Cohesion: 0.08
-Nodes (21): { books, done }, chapters, chosenBooks, days, finish, length, list, listChapters (+13 more)
+Cohesion: 0.09
+Nodes (19): { books, done }, chapters, chosenBooks, days, finish, length, list, listChapters (+11 more)
 
-### Community 299 - "pulpit.svelte.ts"
+### Community 299 - "msg"
 Cohesion: 0.02
-Nodes (151): Phase 9 in the app (2026-12-23), Moment, moments(), placePoints(), Said, stems(), tight(), weigher() (+143 more)
+Nodes (162): books(), placeOf(), msg(), Moment, moments(), placePoints(), Said, stems() (+154 more)
 
 ### Community 300 - "analysis_options.yaml"
 Cohesion: 0.50
@@ -1799,27 +1823,21 @@ Nodes (3): analyzer, exclude, include
 Cohesion: 0.50
 Nodes (3): dateNote, editorLinkNote, sectionNotes
 
-### Community 304 - "build_db.py"
-Cohesion: 0.03
-Nodes (57): years(), canons(), add_books(), add_cross_references(), add_other_writings(), add_study_data(), clean(), greek_verses() (+49 more)
+### Community 304 - "build_writings.py"
+Cohesion: 0.04
+Nodes (38): years(), canons(), add_study_data(), commentary(), dictionary(), main(), add_core_extras(), add_links() (+30 more)
 
-### Community 305 - "PersonProfile.svelte"
-Cohesion: 0.09
-Nodes (21): CANON, all, article, {
-    books,
-    go,
-    opened = null,
-    onopen,
-    openChart,
-  }, failed, kind, query, shown (+13 more)
-
-### Community 306 - "Prayer.svelte"
-Cohesion: 0.07
-Nodes (24): Daily prayer and the Book of Common Prayer (0.23.0), appt, { books, go, openFeasts, openBook }, date, day, DayAppointment, failed, isToday (+16 more)
-
-### Community 307 - "List"
+### Community 305 - "data.ts"
 Cohesion: 0.01
-Nodes (126): count, denial, Feeling, feelings, matchFeelings, name, named, needsUrgentHelp (+118 more)
+Nodes (208): Tyndale Open Study Notes (0.23.0), failed, list, { page, open }, PHONE_ONLY, WEB_ONLY, allEngravings(), allNames() (+200 more)
+
+### Community 306 - "messages.svelte.ts"
+Cohesion: 0.10
+Nodes (23): saveGroup(), Ask, Asked, change(), inviteLink(), linkify(), linkImageUrl(), mediaUrl() (+15 more)
+
+### Community 307 - "group_plans.dart"
+Cohesion: 0.06
+Nodes (34): _base, _call, chapters, clean, client, connectGroups, data, dayOn (+26 more)
 
 ### Community 308 - "verses.ts"
 Cohesion: 0.10
@@ -1837,43 +1855,35 @@ Nodes (31): agreed, ask, _begin, bible, build, busy, createState, engine (+23 mo
 Cohesion: 0.07
 Nodes (29): runs-on, steps, strategy, timeout-minutes, GH_TOKEN, LINES, lines, jobs (+21 more)
 
-### Community 320 - "Packs.svelte"
-Cohesion: 0.13
-Nodes (22): {
-    books,
-    go,
-    opened = null,
-    onopen,
-    openPlan,
-    openTheme,
-    openMemory,
-  }, busy, chapterName(), findPack(), look(), name(), PACKS, planKey() (+14 more)
+### Community 320 - "offline/extras.dart"
+Cohesion: 0.08
+Nodes (23): _address, _fetch, _fetching, file, _fileFor, _get, getSounds, hasSound (+15 more)
 
-### Community 321 - "sky.dart"
-Cohesion: 0.07
-Nodes (24): _Bit, _bits, _BitsPainter, build, createState, dark, dispose, _flash (+16 more)
+### Community 321 - "Streetcards.svelte"
+Cohesion: 0.08
+Nodes (18): ART, i, k, l, last, TAG, ART, BOOKS (+10 more)
 
 ### Community 323 - "page-onebutton.js"
 Cohesion: 0.12
 Nodes (17): b(), C(), E(), f(), g(), h(), l(), m() (+9 more)
 
-### Community 334 - "static const"
-Cohesion: 0.02
-Nodes (77): AboutScreen, build, _credits, _ask, channel, Push, register, session (+69 more)
+### Community 334 - "daily_light_screen.dart"
+Cohesion: 0.09
+Nodes (20): _body, build, createState, DailyLightScreen, _DailyLightScreenState, date, evening, eveningAt (+12 more)
 
 ### Community 337 - "care.ts"
 Cohesion: 0.14
-Nodes (20): afterQuiet(), Bin, binned(), drawn(), KEEPERS, Kept, LEFT, locked() (+12 more)
+Nodes (21): afterQuiet(), Bin, binned(), drawn(), KEEPERS, Kept, LEFT, locked() (+13 more)
 
-### Community 338 - "dart:io"
-Cohesion: 0.02
-Nodes (61): SkyLayer, main, _verse, main, measure, moments, repository, settings (+53 more)
+### Community 338 - "offline_extras_test.dart"
+Cohesion: 0.04
+Nodes (34): main, open, repository, asked, bible, damaged, extras, fetch (+26 more)
 
 ### Community 339 - "page-remembered.js"
-Cohesion: 0.09
-Nodes (8): A(), M(), note(), H(), label(), U(), z(), n()
+Cohesion: 0.17
+Nodes (3): A(), M(), note()
 
-### Community 340 - "page-pack.js"
+### Community 340 - "part-road-Q7FLA-dA.js"
 Cohesion: 0.07
 Nodes (7): k(), O(), h(), i(), p(), r(), c()
 
@@ -1887,19 +1897,19 @@ Nodes (13): at(), under(), I(), L(), M(), R(), l(), A() (+5 more)
 
 ### Community 344 - "Week.svelte"
 Cohesion: 0.11
-Nodes (21): addDays(), easter(), season(), ART, clock, DAYS, e, i (+13 more)
+Nodes (20): addDays(), easter(), season(), ART, clock, DAYS, e, i (+12 more)
 
 ### Community 345 - "sea"
-Cohesion: 0.12
-Nodes (30): sea(), borne(), build(), bump(), calmed(), chase(), crash(), down() (+22 more)
+Cohesion: 0.13
+Nodes (28): sea(), borne(), build(), bump(), calmed(), chase(), crash(), down() (+20 more)
 
 ### Community 346 - "siege_spar.dart"
 Cohesion: 0.07
 Nodes (28): _begin, bible, build, busy, _choose, createState, dispose, _down (+20 more)
 
-### Community 347 - "startGravel"
-Cohesion: 0.22
-Nodes (3): startBefore(), startGravel(), wake()
+### Community 347 - "film.ts"
+Cohesion: 0.18
+Nodes (19): c0(), Film, film(), tear(), word(), put(), spell(), write() (+11 more)
 
 ### Community 348 - "_"
 Cohesion: 0.09
@@ -1910,20 +1920,20 @@ Cohesion: 0.12
 Nodes (14): bass(), check(), clap(), guitar(), in_time(), kick(), lines(), main() (+6 more)
 
 ### Community 350 - "fakeD1"
-Cohesion: 0.06
-Nodes (29): setup(), call(), setup(), api(), fakeD1(), Statement, Value, files() (+21 more)
+Cohesion: 0.03
+Nodes (61): note(), setup(), call(), raw(), setup(), api(), direct(), token() (+53 more)
 
 ### Community 351 - "steps"
 Cohesion: 0.05
 Nodes (36): defaults, runs-on, steps, run, GH_TOKEN, VERSION, WEB_EXT_API_KEY, WEB_EXT_API_SECRET (+28 more)
 
-### Community 352 - "aramaic_screen.dart"
+### Community 352 - "tell-search.yml"
 Cohesion: 0.09
-Nodes (21): about, aramaic, AramaicPassage, aramaicPassages, AramaicScreen, AramaicWord, build, gospel (+13 more)
+Nodes (21): KINDS, kinds, jobs, tell, default, description, name, on (+13 more)
 
-### Community 353 - "page-begin.js"
-Cohesion: 0.03
-Nodes (34): f(), G(), H(), L(), m(), oe(), p(), R() (+26 more)
+### Community 353 - "page-bigscreen.js"
+Cohesion: 0.05
+Nodes (13): note(), words(), label(), foot(), label(), at(), note(), words() (+5 more)
 
 ### Community 354 - "Campfire.svelte"
 Cohesion: 0.09
@@ -1945,9 +1955,9 @@ Nodes (31): async, bytes, extension, _genuine, HandOver, here, id, items (+23 mo
 Cohesion: 0.09
 Nodes (23): all, ART, minutes(), open, all, ART, minutes(), open (+15 more)
 
-### Community 360 - "pairs.dart"
-Cohesion: 0.04
-Nodes (41): _ask, _back, build, changed, closing, createState, dispose, _do (+33 more)
+### Community 360 - "report_sheet.dart"
+Cohesion: 0.09
+Nodes (18): build, busy, createState, dispose, errors, openReport, page, _pick (+10 more)
 
 ### Community 361 - "Chords.svelte"
 Cohesion: 0.09
@@ -1957,25 +1967,25 @@ Nodes (29): bits(), chordIn(), easy(), FLAT, FLATS, HANDS, KEYS, move() (+21 mor
 Cohesion: 0.17
 Nodes (11): App vs website: layout and feature gaps (v1.7.5, 2026-12-16), Bible (reader), Everywhere (shell), Explore, Keeping it smooth, Menus and sub-menus, Status (2026-12-16), Still different (+3 more)
 
-### Community 363 - "together.test.ts"
-Cohesion: 0.11
-Nodes (27): check(), checkedPresence(), hex(), MAGIC, newRoomCode(), parseRoomCode(), Presence, RoomCodeError (+19 more)
+### Community 363 - "TogetherSheet.svelte"
+Cohesion: 0.05
+Nodes (68): busy, check(), checkedPresence(), hex(), lockPresence(), MAGIC, newRoomCode(), parseRoomCode() (+60 more)
 
 ### Community 364 - "open_book.dart"
 Cohesion: 0.10
 Nodes (21): book, bottom, build, _controller, createState, dispose, _extend, has (+13 more)
 
 ### Community 365 - "list.ts"
-Cohesion: 0.09
-Nodes (20): dads, daily, easy, giveback, giveout, heart, home, life (+12 more)
+Cohesion: 0.10
+Nodes (19): dads, daily, easy, giveback, giveout, heart, home, life (+11 more)
 
 ### Community 367 - "Mynotes.svelte"
 Cohesion: 0.11
 Nodes (17): bare(), chunks(), nearest(), all, at, one, pasted, q (+9 more)
 
-### Community 368 - "Daybreak.svelte"
-Cohesion: 0.10
-Nodes (16): at, begin(), busy, dim, go, h, left, now (+8 more)
+### Community 368 - "report.svelte.ts"
+Cohesion: 0.15
+Nodes (21): fix(), busy, errors, pick(), problem, send(), sent, shot (+13 more)
 
 ### Community 369 - "compare.yml"
 Cohesion: 0.08
@@ -1985,7 +1995,7 @@ Nodes (23): env, runs-on, steps, timeout-minutes, ELEVENLABS_API_KEY, GH_REPO, G
 Cohesion: 0.13
 Nodes (13): A(), D(), k(), label(), O(), high(), label(), strokes() (+5 more)
 
-### Community 371 - "brand.py"
+### Community 371 - "make_site_art.py"
 Cohesion: 0.04
 Nodes (36): art(), banner(), button(), icons(), screen(), shrink_fonts(), small_hero(), Type (+28 more)
 
@@ -1998,8 +2008,8 @@ Cohesion: 0.09
 Nodes (21): arrived, cam, chips, height, here, intro, { journey, lines, books, go }, last (+13 more)
 
 ### Community 374 - "siege/memory.ts"
-Cohesion: 0.14
-Nodes (16): allowedFact(), convAt(), deletePrefix(), json(), KINDS, MEMORIES_IN_CONTEXT, MemoryFiles, memoryRoutes() (+8 more)
+Cohesion: 0.08
+Nodes (26): allowedFact(), convAt(), deletePrefix(), exportUser(), json(), KINDS, MEMORIES_IN_CONTEXT, MemoryFiles (+18 more)
 
 ### Community 375 - "Audio of the original languages"
 Cohesion: 0.29
@@ -2017,34 +2027,29 @@ Nodes (16): description, name, runs, steps, using, id, if, run (+8 more)
 Cohesion: 0.06
 Nodes (29): add, b, _cut, _digits, inWords, last, Lookups, _most (+21 more)
 
-### Community 379 - "variants_screen.dart"
-Cohesion: 0.07
-Nodes (24): OmittedText, omittedVerses, source, text, build, createState, found, number (+16 more)
+### Community 379 - "omitted_note.dart"
+Cohesion: 0.14
+Nodes (12): OmittedText, omittedVerses, source, text, build, createState, found, number (+4 more)
 
 ### Community 380 - "steps"
 Cohesion: 0.39
 Nodes (9): steps, steps, steps, steps, id, if, run, uses (+1 more)
 
-### Community 381 - "PrayerBook.svelte"
-Cohesion: 0.07
-Nodes (26): officeSummary(), parsePsalm(), PRAYER_BOOK_CREDIT, psalm(), psalmLabel(), PsalmVerse, Service, ServiceItem (+18 more)
+### Community 381 - "Prayer.svelte"
+Cohesion: 0.04
+Nodes (50): appt, { books, go, openFeasts, openBook }, date, day, DayAppointment, failed, isToday, LONG_DAYS (+42 more)
 
-### Community 382 - "sounds.dart"
+### Community 382 - "Coloring.svelte"
+Cohesion: 0.11
+Nodes (20): r, { books, go }, color, COLORS, down(), erase, failed, lines (+12 more)
+
+### Community 383 - "Then.svelte"
+Cohesion: 0.11
+Nodes (18): around(), LAND, path(), all, land, line, now, open (+10 more)
+
+### Community 384 - "car.dart"
 Cohesion: 0.09
-Nodes (23): _again, AndroidSounds, beds, _blend, _channel, Cinema, extras, FetchedSounds (+15 more)
-
-### Community 383 - "restoreBackup"
-Cohesion: 0.14
-Nodes (16): Not done, One-time setup on a phone (owner), Putting the add-on in the stores (owner, on a phone), Running it, To check on a phone, Web version: where it stands, alpha(), byFirst() (+8 more)
-
-### Community 384 - "lib/Doors.svelte"
-Cohesion: 0.14
-Nodes (18): cardsOf(), here, kept, Leaf, leaf(), names, {
-    open,
-    opened = null,
-    onopen,
-    hidden = () => false,
-  }, pagesOf() (+10 more)
+Nodes (18): AudioOut, audio, carItems, CarMenu, carStations, chapters, kept, last (+10 more)
 
 ### Community 385 - "inside/pubspec.yaml"
 Cohesion: 0.08
@@ -2063,20 +2068,20 @@ Cohesion: 0.33
 Nodes (10): apply(), fill(), hide(), makeCard(), place(), scan(), show(), skipped() (+2 more)
 
 ### Community 389 - "store.ts"
-Cohesion: 0.05
-Nodes (77): add(), added, addNew(), { book, chapter = 0, verse = 0 }, mine, name, keep(), added (+69 more)
+Cohesion: 0.02
+Nodes (155): add(), added, addNew(), { book, chapter = 0, verse = 0 }, mine, name, check(), days (+147 more)
 
-### Community 390 - "Desk.svelte"
-Cohesion: 0.08
-Nodes (41): live, ALSO, digits(), named(), NTH, ONES, pairs(), readAloud() (+33 more)
+### Community 390 - "tongue.svelte.ts"
+Cohesion: 0.05
+Nodes (55): phone(), ALSO, digits(), named(), NTH, ONES, pairs(), readAloud() (+47 more)
 
 ### Community 391 - "page/look.dart"
 Cohesion: 0.08
 Nodes (23): best, bins, c, count, page, f, fromARGB, _hsl (+15 more)
 
-### Community 392 - "Walk.svelte"
-Cohesion: 0.02
-Nodes (111): project(), viewAround(), around(), LAND, path(), year(), all, asked (+103 more)
+### Community 392 - "Stand.svelte"
+Cohesion: 0.10
+Nodes (24): by, Ev, far, follow(), labelled, list, names, person (+16 more)
 
 ### Community 393 - "inputs"
 Cohesion: 0.11
@@ -2094,37 +2099,37 @@ Nodes (4): How it is built, Quick wins (phase 1 of the owner's ideas list), Wher
 Cohesion: 0.29
 Nodes (6): A smarter page (phase 3 of the owner's ideas list), How it works, In the app, On the website, To try on a phone, Where things come from
 
-### Community 397 - "siege-voice.test.ts"
-Cohesion: 0.05
-Nodes (53): clean(), COS, EDGE, gaps(), hiss(), join(), loud(), SIN (+45 more)
+### Community 397 - "gravel.worker.ts"
+Cohesion: 0.12
+Nodes (23): clean(), COS, EDGE, gaps(), hiss(), join(), loud(), SIN (+15 more)
 
 ### Community 398 - "Aloud.svelte"
-Cohesion: 0.08
-Nodes (30): LIBROS, book, books, done(), reader, s, step(), { at, to, lang, voice, speed = $bindable(1), under, done } (+22 more)
+Cohesion: 0.11
+Nodes (23): { at, to, lang, voice, speed = $bindable(1), under, done }, box, code, first, last, lit, on, open() (+15 more)
 
 ### Community 399 - "ears.ts"
-Cohesion: 0.17
-Nodes (18): onnxruntime-web, onnxruntime-web@^1.31.1, LANGUAGE, letters, Make, picture(), prepare(), RATE (+10 more)
+Cohesion: 0.18
+Nodes (17): onnxruntime-web, LANGUAGE, letters, Make, picture(), prepare(), RATE, readPieces() (+9 more)
 
 ### Community 400 - "steps"
 Cohesion: 0.08
 Nodes (23): runs-on, steps, strategy, timeout-minutes, GH_TOKEN, jobs, draft, part (+15 more)
 
-### Community 401 - "h"
+### Community 401 - "sea.ts"
 Cohesion: 0.06
-Nodes (69): today(), O, GAME_LIST, GIFT_WORDS, missions(), taskRow(), todays(), WHO (+61 more)
+Nodes (79): today(), O, camp(), open(), paint(), turn(), want(), GIFT_WORDS (+71 more)
 
 ### Community 402 - "v"
 Cohesion: 0.08
 Nodes (32): a(), c(), b(), x(), ct(), d(), D(), E() (+24 more)
 
-### Community 403 - "Print.svelte"
+### Community 403 - "gravel_maker.dart"
 Cohesion: 0.10
-Nodes (19): book, BOOKS, busy, chapters, count, done, fonts, locked (+11 more)
+Nodes (13): close, _from, GravelMaker, _isolate, _lost, make, open, PhoneGravel (+5 more)
 
-### Community 404 - "bool get"
-Cohesion: 0.09
-Nodes (18): needsDevice, restore, runBackup, saved, say, title, all, _catalogue (+10 more)
+### Community 404 - "scripture_ref.dart"
+Cohesion: 0.10
+Nodes (20): add, book, chapter, code, _codes, end, first, found (+12 more)
 
 ### Community 405 - "read.dart"
 Cohesion: 0.07
@@ -2139,12 +2144,12 @@ Cohesion: 0.29
 Nodes (5): between(), even(), Letter, LETTERS, Line
 
 ### Community 408 - "Safe.svelte"
-Cohesion: 0.11
-Nodes (27): flush(), again, code, erase(), go(), mb(), refresh(), s (+19 more)
+Cohesion: 0.14
+Nodes (16): again, code, erase(), go(), mb(), refresh(), s, said (+8 more)
 
 ### Community 409 - "speech.dart"
-Cohesion: 0.06
-Nodes (28): AndroidAudio, HouseSpeech, Heard, said, say, sayGuide, speakableHebrew, speakableOriginal (+20 more)
+Cohesion: 0.11
+Nodes (18): AndroidAudio, HouseSpeech, canSpeak, _language, locale, name, PhoneSpeech, PhoneVoice (+10 more)
 
 ### Community 411 - "strategy"
 Cohesion: 0.33
@@ -2167,16 +2172,16 @@ Cohesion: 0.40
 Nodes (4): How it works, In the app, People beside you (phase 11 of the ideas list), Tracker
 
 ### Community 416 - "meaning.ts"
-Cohesion: 0.22
-Nodes (4): MeaningIndex, file, fixture, root
+Cohesion: 0.15
+Nodes (12): chinese(), control(), dartLower(), MeaningDocs, MeaningHit, MeaningIndex, punctuation(), space() (+4 more)
 
 ### Community 417 - "Sight and sound (phase 13 of the owner's ideas list)"
 Cohesion: 0.29
 Nodes (6): Pages, Pictures, Sight and sound (phase 13 of the owner's ideas list), Sound, Voices, Word films
 
-### Community 418 - "scenes.dart"
+### Community 418 - "sync_screen.dart"
 Cohesion: 0.11
-Nodes (16): at, _bed, has, _Hit, _kinds, lead, Levels, load (+8 more)
+Nodes (16): at, build, _busy, codeFrom, _copy, createState, dispose, _error (+8 more)
 
 ### Community 421 - "Tap.svelte"
 Cohesion: 0.10
@@ -2192,39 +2197,39 @@ Nodes (18): add(), at, busy, day, from, INK, known, list (+10 more)
 
 ### Community 424 - "rooms/Rooms.svelte"
 Cohesion: 0.11
-Nodes (14): joinedWith(), BY_KEY, FILES, loadPage(), fixing, got, help, helping (+6 more)
+Nodes (15): OPEN_FOR, joinedWith(), BY_KEY, FILES, loadPage(), fixing, got, help (+7 more)
 
-### Community 425 - "dictionary_screen.dart"
-Cohesion: 0.12
-Nodes (13): DictionaryEntry, build, createState, DictionaryEntryScreen, DictionaryScreen, _DictionaryScreenState, entries, entry (+5 more)
+### Community 425 - "brain.ts"
+Cohesion: 0.13
+Nodes (17): AreaCode, Branch, fade(), groove(), INDEX, inside(), JOINED, mix() (+9 more)
 
-### Community 426 - "devDependencies"
-Cohesion: 0.11
-Nodes (18): @browsermt/bergamot-translator, @cloudflare/workers-types, svelte-check, @types/node, @types/three, typescript, wrangler, devDependencies (+10 more)
+### Community 426 - "package.json"
+Cohesion: 0.09
+Nodes (28): @browsermt/bergamot-translator, @cloudflare/workers-types, sharp, svelte-check, @sveltejs/vite-plugin-svelte, @types/node, @types/three, typescript (+20 more)
 
 ### Community 427 - "steps"
 Cohesion: 0.12
 Nodes (16): run, jobs, web, working-directory, continue-on-error, if, name, run (+8 more)
 
-### Community 428 - "Homebound.svelte"
+### Community 428 - "Sendbible.svelte"
 Cohesion: 0.10
-Nodes (19): adding, every, helpers, HOW, late(), list, name, note (+11 more)
+Nodes (19): abroad, b, card(), copied, FREE, from, g, HOW (+11 more)
 
 ### Community 429 - "_"
-Cohesion: 0.09
-Nodes (20): _, all, book, chapter, kind, load, _loaded, oldTestament (+12 more)
+Cohesion: 0.07
+Nodes (24): _, all, book, chapter, kind, load, _loaded, oldTestament (+16 more)
 
 ### Community 430 - "wall.ts"
 Cohesion: 0.14
-Nodes (20): Given, pinsOf(), KINDS, lean(), MOST_PINS, Pin, PinKind, readWall() (+12 more)
+Nodes (20): Given, fit(), onLine(), path(), picture(), bounds(), hang(), KINDS (+12 more)
 
 ### Community 431 - "Live together (phase 6 of the ideas list)"
 Cohesion: 0.29
 Nodes (6): How it works, Left to do, Live together (phase 6 of the ideas list), Setting up Firebase (once), The sermon in my language (K18, phase 15), What there is
 
-### Community 432 - "sheets"
-Cohesion: 0.26
-Nodes (3): sheets(), call(), known()
+### Community 432 - "Prayerdesk.svelte"
+Cohesion: 0.08
+Nodes (25): all, ask(), bad, box, busy, hand(), id, look() (+17 more)
 
 ### Community 433 - "Pt"
 Cohesion: 0.10
@@ -2232,19 +2237,19 @@ Nodes (7): c(), n(), Pt(), l(), o(), t(), X()
 
 ### Community 434 - "State"
 Cohesion: 0.01
-Nodes (182): Answer, busy, changing, createState, day, _days, didChangeAppLifecycleState, dispose (+174 more)
+Nodes (191): _KeptState, _ShellState, build, CompareScreen, _CompareScreenState, comparisons, createState, first (+183 more)
 
 ### Community 435 - "steps"
 Cohesion: 0.10
 Nodes (20): runs-on, steps, timeout-minutes, jobs, iphone, name, on, workflow_dispatch (+12 more)
 
 ### Community 436 - "rooms/app.ts"
-Cohesion: 0.16
-Nodes (12): api(), ask(), From, keep(), packed(), send(), sight(), tell() (+4 more)
+Cohesion: 0.15
+Nodes (15): Recipe, Stored, ThemeName, api(), ask(), From, keep(), packed() (+7 more)
 
 ### Community 437 - "shelves.ts"
-Cohesion: 0.09
-Nodes (26): bible, all, Frame, next(), { shelves, engravings, books, big }, Shown, shown, time (+18 more)
+Cohesion: 0.15
+Nodes (17): art(), Base, engravingFor(), Item, nameOf(), Painting, Photo, picture() (+9 more)
 
 ### Community 438 - "season.dart"
 Cohesion: 0.22
@@ -2256,35 +2261,35 @@ Nodes (14): all(), He(), J(), je(), Ke(), Le(), m(), Me() (+6 more)
 
 ### Community 440 - "json"
 Cohesion: 0.03
-Nodes (72): jobs, name, on, workflow_dispatch, permissions, contents, main(), voice() (+64 more)
+Nodes (60): jobs, name, on, workflow_dispatch, permissions, contents, database(), main() (+52 more)
 
 ### Community 441 - "Rooms (phases 7 and 8 of the owner's ideas list)"
 Cohesion: 0.25
 Nodes (7): Care, Content, Grandma reads tonight, One set of pages, two places, Rooms (phases 7 and 8 of the owner's ideas list), What is kept, and where, What the phone does (Kotlin)
 
 ### Community 442 - "Films.svelte"
-Cohesion: 0.14
-Nodes (19): after, all, at, canvas, draw(), end(), ended, going (+11 more)
+Cohesion: 0.10
+Nodes (22): Ctx, FilmData, Scene, after, all, at, canvas, draw() (+14 more)
 
-### Community 443 - "account.ts"
-Cohesion: 0.05
-Nodes (67): b64url(), cat(), cbor(), der(), int(), mailbox(), makePasskey(), setup() (+59 more)
+### Community 443 - "worker/index.ts"
+Cohesion: 0.02
+Nodes (219): WINGS, mailbox(), MONDAY, setup(), call(), ask(), account(), ANDROID_PACKAGE (+211 more)
 
 ### Community 444 - "chapter"
 Cohesion: 0.18
 Nodes (11): name, needs, runs-on, timeout-minutes, jobs, chapter, plan, chapters (+3 more)
 
 ### Community 445 - "Arena"
-Cohesion: 0.07
-Nodes (37): daily(), close(), color(), done(), grid(), marks(), paint(), press() (+29 more)
+Cohesion: 0.08
+Nodes (21): daily(), close(), color(), done(), grid(), marks(), paint(), press() (+13 more)
 
 ### Community 446 - "Captain.svelte"
 Cohesion: 0.12
 Nodes (15): day, dry, EMPTY, gap, miles(), Rider, s, sent (+7 more)
 
-### Community 448 - "downloads.dart"
-Cohesion: 0.04
-Nodes (46): active, bibleId, done, Download, extras, fetchBible, _fetchExtras, fetchPictures (+38 more)
+### Community 448 - "flashcards.dart"
+Cohesion: 0.11
+Nodes (18): answer, box, CardState, dayOf, due, Flashcards, fresh, gaps (+10 more)
 
 ### Community 450 - "AccountServer"
 Cohesion: 0.50
@@ -2298,9 +2303,9 @@ Nodes (9): BOOK, CHAPTER, CHAPTERS, EARLIER, GH_TOKEN, PART, RELEASE, WHAT (+1 m
 Cohesion: 0.67
 Nodes (3): ChannelPasskeys, PasskeyDevice, FakePasskeys
 
-### Community 453 - "Tour.svelte"
-Cohesion: 0.04
-Nodes (62): day, Kept, kept, mine, { open }, small, today, ASK (+54 more)
+### Community 453 - "index.svelte.ts"
+Cohesion: 0.02
+Nodes (121): { books, go }, byCode, d, Devotional, devotional(), nameOf(), ODB, open() (+113 more)
 
 ### Community 454 - "dart_value"
 Cohesion: 0.24
@@ -2318,9 +2323,9 @@ Nodes (12): Fn(), In(), Pn(), rn(), d(), f(), g(), h() (+4 more)
 Cohesion: 0.40
 Nodes (4): Make it and keep it (phase 14), Rules, Where it stands, Where things are
 
-### Community 459 - "calendar_kinds_test.dart"
-Cohesion: 0.12
-Nodes (8): day, main, open, popped, pumpAndSettle, pumpWidget, repository, tap
+### Community 459 - "stories_test.dart"
+Cohesion: 0.03
+Nodes (28): SkyLayer, day, main, open, popped, pumpAndSettle, pumpWidget, repository (+20 more)
 
 ### Community 460 - "Golive.svelte"
 Cohesion: 0.13
@@ -2331,56 +2336,56 @@ Cohesion: 0.40
 Nodes (5): Screens, Study, Study material for the Apocrypha, 1 Enoch and Jubilees, Texts, Working now
 
 ### Community 462 - "share.ts"
-Cohesion: 0.14
-Nodes (19): fake-indexeddb, share(), shareNotes(), HIGHLIGHTS, entryName(), fromBase64Url(), notStudy(), pipe() (+11 more)
+Cohesion: 0.16
+Nodes (17): shareIdFrom(), HIGHLIGHTS, entryName(), fromBase64Url(), notStudy(), pipe(), readStudy(), STUDY_CODE_START (+9 more)
 
-### Community 463 - "siege_tools.dart"
-Cohesion: 0.12
-Nodes (15): about, build, createState, dispose, _go, moments, onQuestion, siegeQuestion (+7 more)
+### Community 463 - "build_apocrypha_greek.py"
+Cohesion: 0.16
+Nodes (7): align(), labels_in(), Likeness, main(), read_greek(), stem(), tokens()
 
 ### Community 464 - "on-the-air.yml"
 Cohesion: 0.11
 Nodes (18): concurrency, GH_TOKEN, jobs, people, name, on, schedule, workflow_dispatch (+10 more)
 
-### Community 466 - "profile.ts"
-Cohesion: 0.21
-Nodes (13): Tyndale Open Study Notes (0.23.0), isNew(), Moment, momentsOf(), Profile, profileOf(), treesNaming(), whoOf() (+5 more)
+### Community 466 - "Tide.svelte"
+Cohesion: 0.14
+Nodes (16): project(), viewAround(), dots, under, d(), Frame, live, middle() (+8 more)
 
 ### Community 467 - "backdrop.dart"
 Cohesion: 0.10
 Nodes (16): animate, Backdrop, base, build, child, createState, didChangeDependencies, dispose (+8 more)
 
 ### Community 468 - "Gone.svelte"
-Cohesion: 0.17
-Nodes (14): restore(), everything(), back(), bin, bring(), empty(), from(), kinds (+6 more)
+Cohesion: 0.16
+Nodes (12): everything(), bin, bring(), empty(), from(), kinds, load(), notes (+4 more)
 
 ### Community 469 - "web.yml"
 Cohesion: 0.14
 Nodes (11): concurrency, cancel-in-progress, group, name, permissions, contents, file, [name, id] (+3 more)
 
 ### Community 470 - "AppDelegate"
-Cohesion: 0.15
+Cohesion: 0.12
 Nodes (6): Flutter, AppDelegate, SceneDelegate, RunnerTests, Testing, UIKit
 
 ### Community 471 - "Ownrally.svelte"
 Cohesion: 0.13
 Nodes (12): all, at, BEFORE, due, JOBS, left, open, print() (+4 more)
 
-### Community 472 - "package:flutter/material.dart"
+### Community 472 - "package:flutter_test/flutter_test.dart"
 Cohesion: 0.01
-Nodes (136): db, mergeWritings, Vocab, VerseTile, fresh, main, main, repository (+128 more)
+Nodes (140): db, mergeWritings, ReadingPlan, Vocab, main, repository, verse, main (+132 more)
 
-### Community 474 - "jericho"
-Cohesion: 0.23
-Nodes (12): jericho(), at(), blast(), dawn(), lose(), mark(), miss(), seventh() (+4 more)
+### Community 474 - "Shirt.svelte"
+Cohesion: 0.12
+Nodes (16): art(), ARTS, CLOTH, dark, draw, half, large, name (+8 more)
 
 ### Community 475 - "Known issues"
 Cohesion: 0.29
 Nodes (7): App, Known issues, Not tried on a phone, Safety, Study data, Texts, Wording and facts that need the owner's review
 
-### Community 477 - "daily"
-Cohesion: 0.16
-Nodes (4): daily(), pick(), today(), memories()
+### Community 477 - "games_test.dart"
+Cohesion: 0.11
+Nodes (13): close, closed, inside, main, ran, run, tell, view (+5 more)
 
 ### Community 478 - "dart:ui"
 Cohesion: 0.13
@@ -2398,21 +2403,21 @@ Nodes (16): along(), at(), camera(), control(), dist(), JOURNEYS, legPath(), leg
 Cohesion: 0.17
 Nodes (11): Phase 10. Reach further, Phase 1. Ride together, Phase 2. Stay clean, Phase 3. Coming home, Phase 4. Walk with someone, Phase 5. Rallies and gatherings, Phase 6. Play and compete, Phase 7. Siege goes further (+3 more)
 
-### Community 482 - "Guides.svelte"
-Cohesion: 0.13
-Nodes (13): book, { books, go, opened = null, onopen }, full, Guide, guide, guides, query, sections (+5 more)
+### Community 482 - "voice/sounds.ts"
+Cohesion: 0.18
+Nodes (13): CIENS, ids(), LIGHT, MOST_SOUNDS, numero(), Phonemize, sonidos(), sounds() (+5 more)
 
 ### Community 483 - "WalkPray.svelte"
 Cohesion: 0.16
 Nodes (11): aloud, look(), lost, metres(), now, p, prayed, s (+3 more)
 
 ### Community 484 - "page-then.js"
-Cohesion: 0.06
-Nodes (14): at(), label(), name(), size(), label(), I(), L(), view() (+6 more)
+Cohesion: 0.12
+Nodes (11): label(), name(), size(), I(), L(), view(), a(), i() (+3 more)
 
-### Community 485 - "maps_screen.dart"
+### Community 485 - "Services.svelte"
 Cohesion: 0.15
-Nodes (10): _atlas, build, createState, _journeys, MapsScreen, _MapsScreenState, _open, _places (+2 more)
+Nodes (15): ART, fill(), Kind, NAMES, order, pair, parts, pick() (+7 more)
 
 ### Community 486 - "page-scenes.js"
 Cohesion: 0.12
@@ -2422,41 +2427,37 @@ Nodes (3): m(), D(), O()
 Cohesion: 0.14
 Nodes (11): at, _bible, _books, _channel, has, load, play, playing (+3 more)
 
-### Community 488 - "room_test.dart"
-Cohesion: 0.06
-Nodes (15): main, newData, press, repository, show, today, verse, main (+7 more)
-
 ### Community 489 - "lib/keep.dart"
 Cohesion: 0.15
 Nodes (11): _all, erase, _file, Keep, kjv, lastPath, reading, _set (+3 more)
 
-### Community 490 - "make_widget_art.py"
-Cohesion: 0.26
-Nodes (8): cut(), engraving(), gold(), main(), noise(), ramp(), rounded(), save()
+### Community 490 - "Court.svelte"
+Cohesion: 0.14
+Nodes (14): add(), adding, days(), drop(), form, KINDS, list, next (+6 more)
 
-### Community 492 - "worker/index.ts"
-Cohesion: 0.06
-Nodes (40): config, routes, goLiveApi(), theHost(), apk(), APK_KINDS, Env, fetch() (+32 more)
+### Community 492 - "seo.ts"
+Cohesion: 0.10
+Nodes (36): openDoor(), slug(), config, routes, about(), addressOf(), kept(), NAMED (+28 more)
 
-### Community 493 - "Timeline.svelte"
-Cohesion: 0.19
-Nodes (12): bars, { books, go }, canon, CANONS, current, groups, headings, included() (+4 more)
+### Community 493 - "Walk.svelte"
+Cohesion: 0.15
+Nodes (15): add(), counts, days, done, km(), lengths(), look(), me (+7 more)
 
 ### Community 494 - "Branded 4 Life Inside (I15): prisons and recovery houses"
 Cohesion: 0.33
 Nodes (5): Before anyone inside gets it, Branded 4 Life Inside (I15): prisons and recovery houses, Making it, On paper, What is in it
 
-### Community 495 - "tyndale.ts"
-Cohesion: 0.19
-Nodes (11): Block, BlockKind, bookOf(), ENTITY, intro(), isRange(), noteLabel(), notesAt() (+3 more)
+### Community 495 - "peshitta_screen.dart"
+Cohesion: 0.13
+Nodes (14): book, build, chapter, createState, dispose, _go, _last, PeshittaScreen (+6 more)
 
-### Community 496 - "widget_look.dart"
-Cohesion: 0.40
-Nodes (4): id, title, WidgetKind, WidgetLook
+### Community 496 - "looks_screen.dart"
+Cohesion: 0.11
+Nodes (15): HomeWidgets, _add, build, _choice, createState, homeWidgets, _howToAdd, kind (+7 more)
 
-### Community 497 - "Altar.svelte"
-Cohesion: 0.09
-Nodes (18): day, done(), k, l, MIN, move, PARTS, s (+10 more)
+### Community 497 - "support_card_test.dart"
+Cohesion: 0.10
+Nodes (7): body, main, main, main, now, main, show
 
 ### Community 498 - "publish"
 Cohesion: 0.18
@@ -2466,21 +2467,21 @@ Nodes (11): publish, on, pull_request, push, workflow_dispatch, default, descrip
 Cohesion: 0.21
 Nodes (8): concurrency, cancel-in-progress, group, name, pack_assets.sh script, kinds(), make_one(), split_apk.sh script
 
-### Community 500 - "shelves_small_test.dart"
-Cohesion: 0.16
-Nodes (7): main, open, repository, touch, width, main, repository
+### Community 500 - "sync_wrap.dart"
+Cohesion: 0.13
+Nodes (12): b64url, cipher, codeCheck, fromB64url, _gcm, _key, lockCode, nonce (+4 more)
 
 ### Community 501 - "Phase 15: Everywhere"
 Cohesion: 0.50
 Nodes (3): Pass it phone to phone (J15), Phase 15: Everywhere, The big screen (J18)
 
-### Community 502 - "heartbeat.dart"
-Cohesion: 0.12
-Nodes (14): beats, build, color, Heartbeat, _height, _last, _LinePainter, onGo (+6 more)
+### Community 502 - "games.test.ts"
+Cohesion: 0.24
+Nodes (10): GAME_LIST, codeOf(), LOOKS, SHOP, wear(), hsl(), lookCode(), lookFrom() (+2 more)
 
-### Community 503 - "Bells.svelte"
-Cohesion: 0.17
-Nodes (10): Bells, NO_BELLS, b, daily, flip(), HOURS, list, said (+2 more)
+### Community 503 - "put"
+Cohesion: 0.12
+Nodes (24): Bells, NO_BELLS, flush(), put(), recall(), b, daily, flip() (+16 more)
 
 ### Community 504 - "Radio Branded"
 Cohesion: 0.50
@@ -2495,24 +2496,28 @@ Cohesion: 0.28
 Nodes (13): d(), A(), C(), D(), j(), k(), M(), O() (+5 more)
 
 ### Community 509 - "films.ts"
-Cohesion: 0.08
-Nodes (20): files(), up(), Coming, Film, FilmFiles, films(), filmsApi(), forget() (+12 more)
+Cohesion: 0.07
+Nodes (38): Ko-fi gifts unlock on their own, Unlocking (supporters), Coming, Film, FilmFiles, films(), filmsApi(), forget() (+30 more)
 
-### Community 510 - "widthOf"
-Cohesion: 0.27
-Nodes (11): runsOf(), setBook(), close(), lineOf(), middle(), noteLines(), open(), page() (+3 more)
+### Community 510 - "BrainRenderer"
+Cohesion: 0.25
+Nodes (4): Fired, Stage, BrainRenderer, tick()
 
 ### Community 512 - "Spanish"
 Cohesion: 0.29
 Nodes (6): Open, Siege in Spanish, Spanish, The rooms in Spanish, The Spanish Bible, Two languages (wing `tongues`)
 
-### Community 514 - "Temples.svelte"
-Cohesion: 0.18
-Nodes (9): at, big, centre(), FILL, mid, near, Part, picked (+1 more)
+### Community 513 - "return"
+Cohesion: 0.14
+Nodes (12): changes, date, false, heading, isNewerVersion, left, parseChangelog, parts (+4 more)
+
+### Community 514 - "my_studies_test.dart"
+Cohesion: 0.14
+Nodes (8): fresh, main, sample, website, withKept, backup, main, study
 
 ### Community 515 - "ref_node_fs"
-Cohesion: 0.05
-Nodes (40): base, names, src, targets, web, dist, tooBig, walk() (+32 more)
+Cohesion: 0.04
+Nodes (56): base, names, src, targets, web, dist, tooBig, walk() (+48 more)
 
 ### Community 516 - "Give back"
 Cohesion: 0.50
@@ -2522,57 +2527,53 @@ Nodes (3): Give back, Open, Send a Bible
 Cohesion: 0.25
 Nodes (12): l(), C(), f(), g(), h(), m(), p(), S() (+4 more)
 
-### Community 518 - "vitest"
-Cohesion: 0.08
-Nodes (28): vitest, b64url(), codeCheck(), enc, fromB64url(), lockCode(), PRF_SALT, unlockCode() (+20 more)
+### Community 518 - "kids.ts"
+Cohesion: 0.25
+Nodes (11): dayNumber(), grownUpSum(), KID_QUESTIONS, KID_VERSES, storyOfDay(), verseOfDay(), check, flip() (+3 more)
 
 ### Community 520 - "vn"
 Cohesion: 0.19
 Nodes (7): vn(), b(), C(), E(), T(), w(), x()
 
-### Community 521 - "String? get"
-Cohesion: 0.18
-Nodes (9): Engraving, engravings, hero, heroNumbers, key, number, passage, thumbnail (+1 more)
+### Community 521 - "Vault.svelte"
+Cohesion: 0.14
+Nodes (11): all, b, books, facts, HUE, open, own, SECT (+3 more)
 
-### Community 522 - "room.svelte.ts"
-Cohesion: 0.27
-Nodes (10): connect(), keyOf(), leads(), myName(), onPress(), peek(), read(), Line (+2 more)
+### Community 522 - "original_speech.dart"
+Cohesion: 0.15
+Nodes (10): Heard, said, say, sayGuide, speakableHebrew, speakableOriginal, speech, speechLanguage (+2 more)
 
 ### Community 523 - "The complete build plan, stage by stage"
 Cohesion: 0.14
 Nodes (12): Said aloud, Stage 10, more phones, Stage 11, money and partners, Stage 2, get noticed, Stage 3, stay clean (wing sober), Stage 4, coming home (wing giveout, door section "Coming home"), Stage 5, ride together (wing riders, door section "While you ride"), Stage 6, walk with someone (wing parish, door section "Your group") (+4 more)
 
-### Community 524 - "uri"
-Cohesion: 0.12
-Nodes (3): PersonWidget, PorchWidget, VerseTileService
+### Community 525 - "Whatwas.svelte"
+Cohesion: 0.17
+Nodes (10): has(), live, look(), lost, now, Piece, s, toggle() (+2 more)
 
-### Community 525 - "sync.ts"
-Cohesion: 0.14
-Nodes (13): deleteAll(), json(), MAGIC, MAX_SIZE, serveCopy(), sha256(), sync(), SyncBody (+5 more)
-
-### Community 526 - "Working log (keep this current)"
-Cohesion: 0.40
-Nodes (5): 2026-12-15: Android project committed, 2026-12-15: Siege, 2026-12-15: website and app redesign ("Candlelit, taken further"), 2026-12-16: Messages (groups and private messages), Working log (keep this current)
+### Community 526 - "siege-brain.test.ts"
+Cohesion: 0.18
+Nodes (8): 2026-12-15: Siege, PAIRS, Place, stageOf(), SURFACE, LIT, run(), AREAS_OF
 
 ### Community 527 - "t"
-Cohesion: 0.04
-Nodes (21): g(), label(), v(), v(), C(), w(), name(), I() (+13 more)
+Cohesion: 0.03
+Nodes (31): g(), label(), v(), v(), note(), words(), name(), I() (+23 more)
 
 ### Community 528 - "page-walkpray.js"
 Cohesion: 0.32
 Nodes (3): C(), T(), w()
 
-### Community 529 - "writePdf"
-Cohesion: 0.24
-Nodes (8): make(), ascii(), hex(), n2(), wide(), writePdf(), object(), put()
+### Community 529 - "voice.ts"
+Cohesion: 0.23
+Nodes (10): COMPUTERS, fromCache(), Index, index(), packed(), PEOPLE, ranged(), RECORDED (+2 more)
 
-### Community 530 - "path.ts"
-Cohesion: 0.22
-Nodes (9): books, BuiltPath, LANGS, LANGUAGE_NAMES, parsePath(), PathBody, pathNote(), PathStep (+1 more)
+### Community 530 - "refs.dart"
+Cohesion: 0.17
+Nodes (11): book, coded, josephus, name, passage, plain, range, reference (+3 more)
 
-### Community 532 - "lite.ts"
-Cohesion: 0.38
-Nodes (7): meaningIndex(), meaningKept(), clip(), liteAnswer(), personIn(), tokenOf(), articles()
+### Community 532 - "guide_content.dart"
+Cohesion: 0.17
+Nodes (11): count, denial, Feeling, feelings, matchFeelings, name, named, needsUrgentHelp (+3 more)
 
 ### Community 533 - "rows.dart"
 Cohesion: 0.22
@@ -2582,49 +2583,49 @@ Nodes (8): _p, roomChannels, roomDoors, RoomPage, roomPageOf, RoomRow, roomRows,
 Cohesion: 0.17
 Nodes (12): env, runs-on, steps, timeout-minutes, GH_REPO, GH_TOKEN, build, name (+4 more)
 
-### Community 535 - "meaning.ts"
-Cohesion: 0.36
-Nodes (8): chinese(), control(), dartLower(), MeaningDocs, MeaningHit, punctuation(), space(), words()
+### Community 535 - "reveal_words.dart"
+Cohesion: 0.17
+Nodes (10): build, createState, didUpdateWidget, dispose, initState, _run, _start, style (+2 more)
 
-### Community 538 - "siege/devotional.ts"
-Cohesion: 0.42
-Nodes (7): dayOfYear(), Devotional, devotionalNote(), LANGUAGE_NAMES, passageFor(), PASSAGES, splitTitle()
+### Community 538 - "prayerbook_test.dart"
+Cohesion: 0.18
+Nodes (4): main, on, prayer, repository
 
-### Community 544 - "setup"
-Cohesion: 0.31
-Nodes (5): b64(), setup(), call(), raw(), viaGoogle()
+### Community 544 - "Bookshelf.svelte"
+Cohesion: 0.22
+Nodes (9): { books, go }, finished, noted, opened, read, readIn(), sections, seen (+1 more)
 
-### Community 546 - "FilmData"
-Cohesion: 0.36
-Nodes (3): Ctx, FilmData, Scene
+### Community 546 - "RingBanner.svelte"
+Cohesion: 0.20
+Nodes (10): declineCall(), Ringing, unread, answer(), decline(), gone, inCall(), { open } (+2 more)
 
-### Community 547 - "mini_player.dart"
-Cohesion: 0.25
-Nodes (6): build, MiniPlayer, _music, onOpen, player, ReadingPlayer
-
-### Community 548 - "readFont"
-Cohesion: 0.33
-Nodes (4): sheet(), readFont(), find(), load()
+### Community 548 - "Shelter.svelte"
+Cohesion: 0.14
+Nodes (16): ASK, draw, hours, name, SHEETS, site, size, spanish (+8 more)
 
 ### Community 549 - "Coins"
 Cohesion: 0.40
 Nodes (4): Coins, Leaderboard, Not built yet, Where things are
 
-### Community 551 - "add"
-Cohesion: 0.17
-Nodes (14): add(), away(), copy(), fit(), heart(), look(), photo(), picture() (+6 more)
+### Community 551 - "readWall"
+Cohesion: 0.16
+Nodes (15): add(), away(), copy(), heart(), look(), photo(), pinsOf(), say() (+7 more)
+
+### Community 552 - "Mind"
+Cohesion: 0.27
+Nodes (3): keyOf(), Mind, route()
 
 ### Community 553 - "SiegeServer"
 Cohesion: 0.50
 Nodes (4): HttpSiegeServer, SiegeServer, FakeServer, _Offline
 
-### Community 554 - "make_site_data.py"
-Cohesion: 0.28
-Nodes (5): length(), reference(), verses(), verses_by_book(), words()
+### Community 554 - "Voicemsg.svelte"
+Cohesion: 0.22
+Nodes (8): bad, busy, make(), secs, sent, text, url, plain()
 
-### Community 555 - "RoomLine"
-Cohesion: 0.67
-Nodes (3): RoomLine, _Socket, FakeLine
+### Community 555 - "cat"
+Cohesion: 0.36
+Nodes (7): b64url(), cat(), cbor(), der(), int(), makePasskey(), sha()
 
 ### Community 556 - "publish"
 Cohesion: 0.33
@@ -2639,40 +2640,76 @@ Cohesion: 0.36
 Nodes (7): { beats, verse, go }, last, path, peaks, tap(), x(), y()
 
 ### Community 559 - "changed"
-Cohesion: 0.36
-Nodes (8): changed(), drop(), keys(), leave(), lift(), tap(), tie(), write()
+Cohesion: 0.27
+Nodes (10): changed(), drop(), keys(), leave(), lift(), tap(), tie(), write() (+2 more)
 
-### Community 569 - "giveback.ts"
-Cohesion: 0.07
-Nodes (35): Kinds added in stage 7, Kinds added in stages 6 to 8 of the complete plan, Sign-up sheets, ask(), files(), JPG, CLOSED, evening() (+27 more)
+### Community 561 - "Sound (phase 2 of the owner's ideas list)"
+Cohesion: 0.22
+Nodes (8): Clip that and verse to reel, In the app, On the website, Sound (phase 2 of the owner's ideas list), The Listen room, The sound layer, The verse alarm (app), Things said a line at a time
 
-### Community 573 - "vite.config.ts"
+### Community 562 - "VoiceRecord.svelte"
+Cohesion: 0.28
+Nodes (8): busy, { convo, prayer, sent, failed }, on, seconds, send(), start(), stop(), Message
+
+### Community 563 - "variants_test.dart"
 Cohesion: 0.29
-Nodes (6): @sveltejs/vite-plugin-svelte, vite, @sveltejs/vite-plugin-svelte@^7.3.3, vite@^8.4.2, filesIn(), serviceWorker()
+Nodes (3): book, main, repository
+
+### Community 566 - "page-plain.js"
+Cohesion: 0.53
+Nodes (4): D(), O(), T(), w()
+
+### Community 567 - "tracts"
+Cohesion: 0.40
+Nodes (4): apart(), tracts(), curve(), at()
+
+### Community 569 - "Sign-up sheets"
+Cohesion: 0.50
+Nodes (3): Kinds added in stage 7, Kinds added in stages 6 to 8 of the complete plan, Sign-up sheets
+
+### Community 570 - "palabra"
+Cohesion: 0.80
+Nodes (5): palabra(), glide(), silent(), vowel(), weak()
+
+### Community 571 - "@visibleForTesting"
+Cohesion: 0.50
+Nodes (3): debugUse, debugUse, plain
+
+### Community 572 - "LiveWindow"
+Cohesion: 0.50
+Nodes (4): LiveWindow, _PhoneWindow, _Window, _Window
 
 ### Community 574 - "siege/daily.ts"
-Cohesion: 0.06
-Nodes (52): The church kit (stage 7: ideas 24.1 to 24.8), Memorize it (stage 2 of the 100 ideas), books, run(), around(), bridge(), checkTeaching(), Claim (+44 more)
+Cohesion: 0.03
+Nodes (124): The church kit (stage 7: ideas 24.1 to 24.8), Memorize it (stage 2 of the 100 ideas), Step 1: the Bible database, books, run(), HELD_PATHS, UK_COUNTRIES, Checked (+116 more)
+
+### Community 575 - "EngineWindow"
+Cohesion: 0.50
+Nodes (4): EngineWindow, _PhoneEngine, _Broken, FakeWindow
+
+### Community 577 - "MessagesApi"
+Cohesion: 0.67
+Nodes (3): MessagesApi, SiteMessages, FakeMessages
 
 ## Knowledge Gaps
-- **8592 isolated node(s):** `appVersion`, `appBuild`, `updates`, `RoomFile`, `host` (+8587 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 17148 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **61 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **8544 isolated node(s):** `ArtFrame`, `ArtLayout`, `ArtFace`, `ArtPaint`, `ArtBackdrop` (+8539 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 17125 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **63 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `t()` connect `api.ts` to `Today.svelte`, `books`, `Studies.svelte`, `Pack.svelte`, `Radio.svelte`, `isoDay`, `lib/Mine.svelte`, `AccountPanel.svelte`, `poster.ts`, `keep`, `House.svelte`, `Recap.svelte`, `index.svelte.ts`, `sync.svelte.ts`, `dads.ts`, `Reader.svelte`, `Begin.svelte`, `Memory.svelte`, `Jericho.svelte`, `Ref.svelte`, `feasts.ts`, `Today.svelte`, `saving`, `Search.svelte`, `Manna.svelte`, `Connections.svelte`, `ArtStudio.svelte`, `Wall.svelte`, `Crew.svelte`, `Desk.svelte`, `Maps.svelte`, `Quizmaker.svelte`, `Courses.svelte`, `listen.svelte.ts`, `at`, `brain.ts`, `svelte`, `Tonight.svelte`, `keep`, `at`, `Paintings.svelte`, `Check.svelte`, `Draw.svelte`, `host`, `GroupPanel.svelte`, `keep`, `Lock.svelte`, `Roar.svelte`, `Near.svelte`, `App.svelte`, `Pulse.svelte`, `Ref.svelte`, `pulpit.svelte.ts`, `PersonProfile.svelte`, `Prayer.svelte`, `Packs.svelte`, `Week.svelte`, `Campfire.svelte`, `Hear.svelte`, `Chords.svelte`, `Mynotes.svelte`, `Daybreak.svelte`, `Serving.svelte`, `JourneyPlayer.svelte`, `lib/Doors.svelte`, `Sky.svelte`, `store.ts`, `Desk.svelte`, `Walk.svelte`, `Aloud.svelte`, `Print.svelte`, `Safe.svelte`, `Smallvoice.svelte`, `Tap.svelte`, `Log.svelte`, `rooms/Rooms.svelte`, `Homebound.svelte`, `sheets`, `Films.svelte`, `Captain.svelte`, `Tour.svelte`, `Golive.svelte`, `share.ts`, `Gone.svelte`, `Ownrally.svelte`, `ThankYou.svelte`, `Guides.svelte`, `WalkPray.svelte`, `Timeline.svelte`, `Altar.svelte`, `Bells.svelte`, `Temples.svelte`, `ref_node_fs`, `writePdf`, `lite.ts`, `readFont`, `add`, `Heartbeat.svelte`?**
-  _High betweenness centrality (0.155) - this node is a cross-community bridge._
+- **Why does `t()` connect `t` to `Today.svelte`, `Sermons.svelte`, `Studies.svelte`, `Pack.svelte`, `Radio.svelte`, `isoDay`, `App.svelte`, `AccountPanel.svelte`, `Coin.svelte`, `named`, `Bridge.svelte`, `Recap.svelte`, `Book`, `sync.svelte.ts`, `poster.ts`, `dads.ts`, `Reader.svelte`, `Begin.svelte`, `Memory.svelte`, `Lie.svelte`, `Paper.svelte`, `feasts.ts`, `Paths.svelte`, `Learn.svelte`, `Search.svelte`, `Manna.svelte`, `Connections.svelte`, `ArtStudio.svelte`, `plain.ts`, `Wall.svelte`, `Flyer.svelte`, `Crew.svelte`, `call`, `Desk.svelte`, `Maps.svelte`, `Call.svelte`, `sheets.svelte.ts`, `Ink.svelte`, `Courses.svelte`, `locale`, `listen.svelte.ts`, `Siege.svelte`, `Bigscreen.svelte`, `Recorder.svelte`, `keep`, `Messages.svelte`, `Paintings.svelte`, `Check.svelte`, `Draw.svelte`, `host`, `GroupPanel.svelte`, `Onebutton.svelte`, `Lock.svelte`, `Roar.svelte`, `Quizmaker.svelte`, `Near.svelte`, `svelte`, `LetterCourse.svelte`, `rooms/host.ts`, `msg`, `data.ts`, `Streetcards.svelte`, `Week.svelte`, `Campfire.svelte`, `Hear.svelte`, `Chords.svelte`, `TogetherSheet.svelte`, `Mynotes.svelte`, `report.svelte.ts`, `Serving.svelte`, `JourneyPlayer.svelte`, `Prayer.svelte`, `Coloring.svelte`, `Then.svelte`, `Sky.svelte`, `store.ts`, `tongue.svelte.ts`, `Stand.svelte`, `Aloud.svelte`, `Safe.svelte`, `Smallvoice.svelte`, `Tap.svelte`, `Log.svelte`, `rooms/Rooms.svelte`, `Sendbible.svelte`, `wall.ts`, `Prayerdesk.svelte`, `Films.svelte`, `Captain.svelte`, `index.svelte.ts`, `Golive.svelte`, `Tide.svelte`, `Gone.svelte`, `Ownrally.svelte`, `Shirt.svelte`, `ThankYou.svelte`, `WalkPray.svelte`, `Services.svelte`, `Court.svelte`, `Walk.svelte`, `put`, `ref_node_fs`, `kids.ts`, `Vault.svelte`, `Whatwas.svelte`, `Bookshelf.svelte`, `RingBanner.svelte`, `Shelter.svelte`, `readWall`, `Voicemsg.svelte`, `Heartbeat.svelte`, `VoiceRecord.svelte`?**
+  _High betweenness centrality (0.186) - this node is a cross-community bridge._
 - **Are the 2 inferred relationships involving `t()` (e.g. with `Games.svelte` and `send()`) actually correct?**
   _`t()` has 2 INFERRED edges - model-reasoned connections that need verification._
-- **What connects `appVersion`, `appBuild`, `updates` to the rest of the system?**
-  _8592 weakly-connected nodes found - possible documentation gaps or missing edges._
-- **Should `scenery.dart` be split into smaller, more focused modules?**
-  _Cohesion score 0.03918722786647315 - nodes in this community are weakly interconnected._
-- **Why does `Open decisions` connect `books` to `Studies.svelte`, `Branded 4 Life Study Bible handoff`, `Widgets.kt`, `studybible/MainActivity.kt`, `Callback`, `Packs.svelte`, `uri`?**
-  _High betweenness centrality (0.147) - this node is a cross-community bridge._
+- **What connects `ArtFrame`, `ArtLayout`, `ArtFace` to the rest of the system?**
+  _8544 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **Should `static const` be split into smaller, more focused modules?**
+  _Cohesion score 0.01015531660692951 - nodes in this community are weakly interconnected._
+- **Why does `New in 0.33.0` connect `File` to `Branded 4 Life Study Bible handoff`, `meaning.ts`?**
+  _High betweenness centrality (0.149) - this node is a cross-community bridge._
 - **Should `Today.svelte` be split into smaller, more focused modules?**
-  _Cohesion score 0.0438969764837626 - nodes in this community are weakly interconnected._
-- **Why does `New in 0.33.0` connect `ShareProvider` to `Branded 4 Life Study Bible handoff`, `meaning.ts`?**
-  _High betweenness centrality (0.123) - this node is a cross-community bridge._
+  _Cohesion score 0.027147520101902713 - nodes in this community are weakly interconnected._
+- **Why does `ShareProvider` connect `File` to `.onMethodCall`?**
+  _High betweenness centrality (0.149) - this node is a cross-community bridge._

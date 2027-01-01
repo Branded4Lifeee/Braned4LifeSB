@@ -8,7 +8,7 @@ import { stationApi } from './station';
 import { heardApi, tallyIn } from './station/heard';
 import { goLiveApi, theHost } from './golive';
 import type { OnAir } from './onair';
-import { appPage, chapterPage, sitemap, robots } from './seo';
+import { appPage, chapterPage, entryPage, guidePage, namedBook, picture, sitemap, robots } from './seo';
 import { embed, passage, today } from './verses';
 import { account, assetLinks, overLimit, type D1Database as AccountDb } from './account';
 import { ROOM_ID } from './together';
@@ -145,6 +145,12 @@ export default {
 
     if (path === '/.well-known/assetlinks.json') return assetLinks();
     if (path === '/download/android' || path === '/download/branded-4-life.apk') return apk(request, env);
+    if (path === '/download/android/check') {
+      // The SHA-256 of each file, written by apk-to-r2.yml when it copies a release.
+      const latest = await env.FILES.get('android/latest.json');
+      const { tag, sha256 } = latest ? ((await latest.json().catch(() => ({}))) as { tag?: string; sha256?: Record<string, string> }) : {};
+      return sha256 ? Response.json({ version: tag, sha256 }, { headers: { 'cache-control': 'public, max-age=600' } }) : new Response('Not found', { status: 404 });
+    }
     if (path.startsWith('/download/android/') && Object.hasOwn(APK_KINDS, path.slice(18))) return apk(request, env, APK_KINDS[path.slice(18)]);
     if (path.startsWith('/download/')) return new Response('Not found', { status: 404 });
 
@@ -206,7 +212,7 @@ export default {
     if (path === '/tv' || path === '/tv/') return Response.redirect(`${url.origin}${APP}tv`, 302);
     if (path === '/radio' || path === '/radio/') return Response.redirect(`${url.origin}${APP}radio`, 302);
     if (path.startsWith('/t/')) return tap(request, path.slice(3));
-    if (path.startsWith('/s/')) return sharePage(request, path.slice(3).replace(/\/$/, ''), env as never);
+    if (path.startsWith('/s/')) return sharePage(request, path.slice(3).replace(/\/$/, ''), env as never, (book, chapter) => picture(env, url.origin, book, chapter));
     if (path.startsWith(`${APP}api/together/`)) {
       const id = path.slice(`${APP}api/together/`.length);
       if (!ROOM_ID.test(id)) return new Response('Not found', { status: 404 });
@@ -221,10 +227,14 @@ export default {
     if (path.startsWith(`${APP}api/sync/`)) return sync(request, path.slice(`${APP}api/sync`.length), env as unknown as SyncEnv);
     if (path.startsWith(`${APP}api/`)) return new Response('Not found', { status: 404 });
 
-    if (path === `${APP}sitemap.xml`) return sitemap(request, env);
+    if (/^\/StudyBible\/sitemap(-[a-z]+)?\.xml$/.test(path)) return sitemap(request, env);
     if (path === '/robots.txt') return robots();
     if (path.startsWith(`${APP}read/`)) {
-      const page = await chapterPage(request, env);
+      const page = (await chapterPage(request, env)) ?? (await namedBook(request, env));
+      if (page) return page;
+    }
+    if (path.startsWith(`${APP}guides/`) || path.startsWith(`${APP}dictionary/`)) {
+      const page = (await guidePage(request, env)) ?? (await entryPage(request, env));
       if (page) return page;
     }
 
